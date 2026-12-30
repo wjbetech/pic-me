@@ -1,3 +1,4 @@
+import { guideByGameName } from "../data/wildlife";
 import { useEffect, useState } from "react";
 import type { Animal } from "../game-core/animal";
 import { combineAnimalModules } from "../game-core/data";
@@ -29,7 +30,14 @@ export function useAnimals(): Animal[] | null {
     Promise.all(Object.values(modules).map((load) => load()))
       .then((results) => {
         if (cancelled) return;
-        cache = combineAnimalModules(results);
+        cache = combineAnimalModules(results).map((animal) => {
+          const local = guideByGameName.get(animal.commonName)?.src;
+          if (local) return { ...animal, images: [{ url: local }] };
+          const standard = animal.images.filter((image) =>
+            image.url.startsWith("https://images.unsplash.com/"),
+          );
+          return standard.length ? { ...animal, images: standard } : animal;
+        });
         setAnimals(cache);
       })
       .catch(() => {

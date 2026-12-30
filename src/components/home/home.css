@@ -1,0 +1,204 @@
+.field-guide {
+  --display: var(--font-display);
+  --ink: var(--color-base-content);
+  --muted: #445d55;
+  --paper: #fffdf5;
+  --wash: var(--color-base-200);
+  --accent: var(--color-primary);
+  --action: #ffda56;
+  --on-action: #24392e;
+  --line: color-mix(in oklab, var(--ink) 16%, transparent);
+  background: var(--paper);
+  color: var(--ink);
+  font: 600 1rem/1.5 var(--font-body);
+  overflow: clip;
+
+}
+
+@media (prefers-color-scheme: dark) {
+.field-guide {
+  --muted: #bdd4ce;
+  --paper: #0f2522;
+}
+}
+
+.field-guide .wrap { width: min(83%, 1152px); margin-inline: auto; }
+
+.field-guide a { font-weight: 800; }
+.field-guide :focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+.field-guide :is(h1, h2, strong) {
+  font-family: var(--display);
+  font-weight: 620;
+  letter-spacing: -.025em;
+  line-height: 1.08;
+}
+.field-guide h2 { font-size: clamp(2rem, 3.2vw, 2.9rem); }
+.field-guide .home-header nav, .field-guide .wordmark,
+.field-guide .benefits, .field-guide .benefits li, .field-guide .home-footer > a {
+  display: flex;
+  align-items: center;
+}
+.field-guide .home-header nav {
+  width: min(86%, 1216px);
+  padding-block: 1.5rem;
+  gap: clamp(1.25rem, 3vw, 2.75rem);
+}
+.field-guide .wordmark {
+  margin-right: auto;
+  gap: .23em;
+  font: 680 1rem/1.18 var(--display);
+  font-size: clamp(2rem, 3vw, 2.55rem);
+  letter-spacing: -.045em;
+  white-space: nowrap;
+}
+.wordmark svg { color: var(--accent); transform: rotate(-15deg); font-size: .93em; }
+.field-guide .nav-link { padding: 10px 0; font-size: 1.03rem; }
+.field-guide .nav-link:hover, .field-guide .home-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.field-guide .play-button {
+  background: var(--action);
+  color: var(--on-action);
+  gap: .65em;
+  min-height: 3.9rem;
+  padding: .3em 1.55em .4em;
+  font: 615 1rem/1.2 var(--display);
+  font-size: 1.4rem;
+  box-shadow: inset 0 -4px 0 #0002, 0 5px 0 #49320a0d;
+}
+.field-guide .play-button svg { font-size: .75em; }
+.field-guide .play-button:focus-visible { outline: 3px solid var(--ink); }
+.field-guide .benefits {
+  color: var(--muted);
+  flex-wrap: wrap;
+  gap: .4em 1.35em;
+  margin-top: 1.5rem;
+  font-size: .96rem;
+  font-weight: 750;
+}
+.benefits li { gap: .35em; }
+.benefits svg { color: var(--accent); width: 1.12em; height: 1.12em; }
+
+/* Mode Cards */
+.field-guide .games { background: var(--wash); padding-block: 3.5rem 4.5rem; }
+.games h2 { text-align: center; margin-bottom: 2.25rem; }
+.mode-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.mode-card {
+  --sticker: #d3f5df;
+  display: flex;
+  align-items: center;
+  gap: clamp(.75rem, 1.3vw, 1.2rem);
+  padding: 1.65rem 1.3rem;
+  background: var(--color-base-100);
+  border: 1px solid color-mix(in oklab, var(--ink) 9%, transparent);
+  border-radius: 24px;
+  text-align: left;
+  box-shadow: 0 5px 0 color-mix(in oklab, var(--ink) 8%, transparent);
+  transition: transform 200ms ease-out;
+}
+.mode-card:nth-child(2) { --sticker: #ffebc4; }
+.mode-card:nth-child(3) { --sticker: #ebe1ff; }
+.mode-art {
+  width: clamp(4rem, 5.6vw, 5.25rem);
+  flex-shrink: 0;
+  background: var(--sticker);
+  border-radius: 50%;
+  padding: .34rem;
+  transition: transform 200ms ease-out;
+}
+.mode-card strong { display: block; font-size: clamp(1.28rem, 1.65vw, 1.55rem); letter-spacing: -.01em; }
+.mode-card span span { display: block; line-height: 1.35; margin-top: .45rem; color: var(--muted); }
+@media (hover: hover) {
+  .games .mode-card:hover { transform: translateY(-4px); }
+  .mode-card:hover .mode-art { transform: rotate(-7deg) scale(1.06); }
+}
+.games .mode-card:active { transform: scale(.98); }
+
+.field-guide .grown-ups {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 9%;
+  padding-block: clamp(3.5rem, 7vw, 6.5rem);
+}
+.grown-ups p { color: var(--muted); font-size: 1.1rem; max-width: 48ch; }
+.grown-ups h2 { margin-bottom: 1rem; }
+.grown-ups details { border-block-start: 1px solid var(--line); }
+.grown-ups details:last-child { border-bottom: 1px solid var(--line); }
+.grown-ups details p { padding-bottom: 1.35rem; }
+.field-guide summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  padding-block: 1.3rem;
+  font: 570 1rem/1.2 var(--display);
+  font-size: 1.3rem;
+}
+.field-guide summary::-webkit-details-marker { display: none; }
+.field-guide summary svg { flex-shrink: 0; transition: transform 160ms ease-out; }
+.field-guide details[open] summary svg { transform: rotate(180deg); }
+.field-guide .home-footer {
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+.home-footer a, .field-guide .home-footer summary {
+  font: 750 1rem/1.5 var(--font-body);
+  padding-block: .85rem;
+  gap: .4rem;
+  white-space: nowrap;
+  width: max-content;
+}
+.home-footer details { max-width: 60%; }
+.home-footer details div { display: flex; gap: 0 1.1rem; flex-wrap: wrap; text-decoration: underline; }
+
+@media (max-width: 1170px) and (min-width: 851px) {
+  .games .mode-card { display: grid; grid-template-columns: auto 1fr; align-items: center; padding: 1.3rem; }
+  .mode-card > span:not(.mode-play) { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (max-width: 960px) {
+  .field-guide .wrap, .field-guide .home-header nav { width: 90%; }
+  .field-guide .grown-ups { gap: 5%; }
+  .field-guide .benefits { font-size: .87rem; gap: .8em; }
+}
+@media (max-width: 850px) {
+  .field-guide .home-header nav { padding-block: 1rem; }
+  .mode-list { grid-template-columns: 1fr; max-width: 540px; margin: auto; gap: 1rem; }
+  .mode-card { padding: 1.25rem; gap: 1rem; }
+  .field-guide .grown-ups { grid-template-columns: 1fr; gap: 2rem; max-width: 540px; }
+  .field-guide .nav-link { font-size: .95rem; }
+}
+@media (max-width: 690px) {
+  .field-guide .home-header nav { gap: .9rem; padding-block: .9rem; }
+  .field-guide .wordmark { font-size: 1.85rem; }
+  .field-guide .play-button { font-size: 1.23rem; min-height: 3.45rem; }
+  .field-guide .benefits { font-size: clamp(.77rem, 3.5vw, .93rem); }
+  .field-guide .games { padding-block: 2.6rem 3.1rem; }
+  .games h2 { margin-bottom: 1.7rem; }
+  .mode-card { padding: 1.05rem .9rem; gap: .8rem; border-radius: 20px; }
+  .mode-art { width: 3.7rem; }
+  .mode-card span span { font-size: .93rem; }
+  .field-guide summary { font-size: 1.17rem; }
+  .home-footer a, .field-guide .home-footer summary { font-size: .88rem; }
+}
+@media (max-width: 380px) {
+  .field-guide .home-header nav { gap: .5rem; }
+  .field-guide .wordmark { font-size: 1.63rem; }
+  .field-guide .benefits { gap: .62em; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .field-guide .guide-intro {
+    animation: arrive 260ms cubic-bezier(.2,.75,.3,1);
+  }
+  @keyframes arrive {
+    from { opacity: 0; }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .field-guide *, .field-guide *::before, .field-guide *::after { transition: none !important; animation: none !important; }
+  .field-guide :is(.play-button, .mode-card):is(:hover, :active),
+  .field-guide .mode-card:hover .mode-art { transform: none; }
+}

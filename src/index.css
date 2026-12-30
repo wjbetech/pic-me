@@ -1,14 +1,8 @@
 @import "tailwindcss";
-/* DaisyUI themes are provided via the Tailwind plugin in tailwind.config.js.
-   If you define custom themes here, ensure the token name matches DaisyUI's theme name 'cmyk'. */
 @plugin "daisyui" {
-  themes:
-    light --cymk,
-    dark --dracula;
+  themes: light --default, dark --prefersdark;
 }
 
-/* Homepage type system (docs/HOMEPAGE-BRIEF.md — sticker-book playful).
-   Self-hosted variable fonts via @fontsource; no Google Fonts <link>. */
 @theme {
   --font-display: "Baloo 2 Variable", "Fredoka Variable", "Trebuchet MS", ui-rounded, sans-serif;
   --font-body: "Nunito Variable", ui-rounded, system-ui, sans-serif;
@@ -35,176 +29,69 @@
   }
 }
 
-/* Photo marquee (homepage signature texture — the page's ONE perpetual
-   motion). Only animates when the user allows motion; otherwise the track is
-   a plain scrollable row. */
-@keyframes picme-marquee {
-  to {
-    transform: translateX(-50%);
-  }
+:root {
+  color-scheme: light;
+  --color-base-100: #fff;
+  --color-base-200: #edf1df;
+  --color-base-300: #d7e1ce;
+  --color-base-content: #163c36;
+  --color-primary: #24634c;
+  --color-primary-content: white;
+  --color-success: #166645;
+  --color-error: #9a3827;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .marquee-track {
-    animation: picme-marquee 45s linear infinite;
-  }
-
-  .marquee:hover .marquee-track {
-    animation-play-state: paused;
-  }
+@media (prefers-color-scheme: dark) {
+:root {
+  color-scheme: dark;
+  --color-base-100: #21443e;
+  --color-base-200: #17332c;
+  --color-base-300: #34564b;
+  --color-base-content: #f1f6ee;
+  --color-primary: #8adeb5;
+  --color-primary-content: #103e34;
+  --color-success: #a5e8b6;
+  --color-error: #ffb099;
+}
 }
 
-a {
-  font-weight: 500;
-  text-decoration: inherit;
+:root {
+  --color-accent: #ffda56;
+  --color-accent-content: #143b31;
 }
 
-/* Navbar edge spacing. In this build daisyUI's component layers are
-   declared after Tailwind's utilities layer, so padding utilities on
-   the bar silently lose to component styles. This unlayered author
-   rule wins the cascade outright. Generous, viewport-aware gutter:
-   20px on phones up to 40px on wide screens, honoring iPhone notches. */
-.navbar-edge {
-  padding-inline: max(clamp(1.25rem, 4vw, 2.5rem), env(safe-area-inset-left))
-    max(clamp(1.25rem, 4vw, 2.5rem), env(safe-area-inset-right));
-}
+/* Full games scroll within the board. Reserve only the active scrollbar. */
+html:has(.home), .board-scroll, .setup-scroll { scrollbar-gutter: stable; }
+body { margin: 0; }
+button:not(:disabled), summary { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.scrollbar-hidden { scrollbar-width: none; }
+.scrollbar-hidden::-webkit-scrollbar { display: none; }
 
-/* ---- btn-pop: modern-playful button scheme -------------------------
-   Replaces the thick-outline "sticker" buttons (read as 2015 edu-site).
-   Same friendly tokens, modern depth: pill shape, inner top sheen, tonal
-   squish edge, colored halo instead of hard borders. Unlayered so it
-   wins over daisyUI component styles; token-driven so both themes work.
-   Variants: .btn-pop-accent (accent fill), .btn-pop-ghost (tonal). */
 .btn-pop {
-  --pop-bg: var(--color-primary);
-  --pop-fg: var(--color-primary-content);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
-  border: none;
-  border-radius: 9999px;
+  gap: .55em;
+  padding: .5em 1.45em;
   min-height: 3rem;
-  padding-inline: 1.5rem;
-  font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  cursor: pointer;
-  user-select: none;
-  background-color: var(--pop-bg);
-  color: var(--pop-fg);
-  box-shadow:
-    inset 0 1px 0 color-mix(in oklab, white 30%, transparent),
-    inset 0 -3px 0 color-mix(in oklab, black 16%, transparent),
-    0 10px 24px -8px color-mix(in oklab, var(--pop-bg) 70%, transparent);
-  transition:
-    transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1),
-    box-shadow 0.18s ease,
-    filter 0.18s ease;
+  font: 720 1.17rem/1.2 var(--font-display);
+  border-radius: 100px;
+  color: var(--color-accent-content);
+  background: var(--color-accent);
+  box-shadow: inset 0 -4px 0 #492e001f;
+  transition: transform 160ms ease-out, filter 160ms ease-out;
 }
-.btn-pop:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.05) saturate(1.06);
-}
-.btn-pop:active {
-  transform: translateY(1px) scale(0.97);
-  filter: brightness(0.96);
-}
-.btn-pop:focus-visible {
-  outline: none;
-  box-shadow:
-    inset 0 1px 0 color-mix(in oklab, white 30%, transparent),
-    inset 0 -3px 0 color-mix(in oklab, black 16%, transparent),
-    0 10px 24px -8px color-mix(in oklab, var(--pop-bg) 70%, transparent),
-    0 0 0 3px var(--color-base-100),
-    0 0 0 6px color-mix(in oklab, var(--pop-bg) 60%, transparent);
-}
-.btn-pop-accent {
-  --pop-bg: var(--color-accent);
-  --pop-fg: var(--color-accent-content);
-}
+.btn-pop:focus-visible { outline-color: var(--color-primary); }
 .btn-pop-ghost {
-  background-color: color-mix(in oklab, var(--color-base-content) 6%, transparent);
+  background: var(--color-base-200);
   color: var(--color-base-content);
-  box-shadow:
-    inset 0 0 0 1px color-mix(in oklab, var(--color-base-content) 14%, transparent),
-    0 6px 16px -8px color-mix(in oklab, var(--color-base-content) 25%, transparent);
+  box-shadow: inset 0 0 0 1px var(--line);
 }
-.btn-pop-ghost:hover {
-  background-color: color-mix(in oklab, var(--color-base-content) 10%, transparent);
-  filter: none;
+@media (hover: hover) {
+  .btn-pop:not(:disabled):hover { filter: brightness(1.05); }
 }
-.btn-pop-ghost:focus-visible {
-  box-shadow:
-    inset 0 0 0 1px color-mix(in oklab, var(--color-base-content) 14%, transparent),
-    0 6px 16px -8px color-mix(in oklab, var(--color-base-content) 25%, transparent),
-    0 0 0 3px var(--color-base-100),
-    0 0 0 6px color-mix(in oklab, var(--color-base-content) 35%, transparent);
-}
-body {
-  margin: 0;
-  min-height: 100vh;
-}
-
-/* Hide scrollbars while preserving scroll (used for horizontal tab scrollers) */
-.scrollbar-hidden {
-  -ms-overflow-style: none; /* IE and Edge */
-  scrollbar-width: none; /* Firefox */
-}
-
-.scrollbar-hidden::-webkit-scrollbar {
-  display: none; /* Chrome, Safari, Opera */
-}
-
-/* Pulsing ring that animates multi-layer RGB box-shadow only (does not affect child opacity) */
-.ring-glow {
-  /* Slow the RGB cycle for a calmer effect */
-  -webkit-animation: ringGlow 4s ease-in-out infinite;
-  animation: ringGlow 4s ease-in-out infinite;
-}
-
-@-webkit-keyframes ringGlow {
-  0% {
-    box-shadow:
-      0 0 34px 14px rgba(255, 0, 0, 0.42),
-      0 0 8px 2px rgba(255, 0, 0, 0.18);
-  }
-  33% {
-    box-shadow:
-      0 0 34px 14px rgba(0, 255, 0, 0.42),
-      0 0 8px 2px rgba(0, 255, 0, 0.18);
-  }
-  66% {
-    box-shadow:
-      0 0 34px 14px rgba(0, 0, 255, 0.42),
-      0 0 8px 2px rgba(0, 0, 255, 0.18);
-  }
-  100% {
-    box-shadow:
-      0 0 34px 14px rgba(255, 0, 0, 0.42),
-      0 0 8px 2px rgba(255, 0, 0, 0.18);
-  }
-}
-
-@keyframes ringGlow {
-  0% {
-    box-shadow:
-      0 0 34px 14px rgba(255, 0, 0, 0.42),
-      0 0 8px 2px rgba(255, 0, 0, 0.18);
-  }
-  33% {
-    box-shadow:
-      0 0 34px 14px rgba(0, 255, 0, 0.42),
-      0 0 8px 2px rgba(0, 255, 0, 0.18);
-  }
-  66% {
-    box-shadow:
-      0 0 34px 14px rgba(0, 0, 255, 0.42),
-      0 0 8px 2px rgba(0, 0, 255, 0.18);
-  }
-  100% {
-    box-shadow:
-      0 0 34px 14px rgba(255, 0, 0, 0.42),
-      0 0 8px 2px rgba(255, 0, 0, 0.18);
-  }
+@media (prefers-reduced-motion: no-preference) {
+  .btn-pop:not(:disabled):active { transform: scale(.97); }
 }

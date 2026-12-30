@@ -16,14 +16,14 @@ export default function ConfirmBackModal({
   isOpen,
   onClose,
   onHome,
-  onSettings,
+  onGames,
   title = "Leave this game?",
-  description = "You can return to settings or go back to the home page.",
+  description = "You can pick another game or go back to the field guide.",
 }: {
   isOpen: boolean;
   onClose: () => void;
   onHome?: () => void;
-  onSettings?: () => void;
+  onGames?: () => void;
   title?: string;
   description?: string;
 }) {
@@ -99,18 +99,18 @@ export default function ConfirmBackModal({
 
   return (
     <div className="fixed inset-0 flex items-center justify-center z-50">
-      <div className="absolute inset-0 bg-black/50" onClick={onClose} />
+      <div className="absolute inset-0 bg-[#092b23]/70" onClick={onClose} />
       <div
         ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby="confirm-back-title"
         tabIndex={-1}
-        className="bg-base-100 text-base-content rounded-2xl border-4 border-base-content p-6 sm:p-8 z-10 w-11/12 max-w-lg relative outline-none"
+        className="bg-base-100 text-base-content rounded-3xl shadow-xl p-6 sm:p-8 z-10 w-11/12 max-w-lg relative outline-none"
       >
         <button
           aria-label="Close"
-          className="absolute top-3 right-3 btn btn-ghost btn-sm"
+          className="absolute top-3 right-3 btn-pop btn-pop-ghost !p-0 !min-h-11 w-11"
           onClick={onClose}
         >
           ×
@@ -118,15 +118,15 @@ export default function ConfirmBackModal({
 
         <h3
           id="confirm-back-title"
-          className="font-display text-2xl font-semibold mb-3 pr-8"
+          className="font-display text-3xl font-bold mb-3 pr-8"
         >
           {title}
         </h3>
-        <p className="mb-6 text-sm opacity-80">{description}</p>
+        <p className="mb-6 text-base opacity-90">{description}</p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <button
             data-testid="modal-home"
-            className="btn-pop btn-pop-accent min-h-12 px-6 text-base"
+            className="btn-pop flex-1 !px-2"
             onClick={() => {
               onClose();
               if (onHome) onHome();
@@ -135,14 +135,14 @@ export default function ConfirmBackModal({
             Back to Home
           </button>
           <button
-            data-testid="modal-settings"
-            className="btn-pop btn-pop-ghost min-h-12 px-6 text-base"
+            data-testid="modal-games"
+            className="btn-pop btn-pop-ghost flex-1 !px-2"
             onClick={() => {
               onClose();
-              if (onSettings) onSettings();
+              if (onGames) onGames();
             }}
           >
-            Back to Settings
+            Pick a game
           </button>
         </div>
       </div>

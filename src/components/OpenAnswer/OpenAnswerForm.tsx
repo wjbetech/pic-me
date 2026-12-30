@@ -1,104 +1,77 @@
-import { motion } from "framer-motion";
-import { FaArrowRight } from "react-icons/fa";
-import type { MutableRefObject } from "react";
+import { useEffect, useRef, useState } from "react";
+import { FiArrowRight } from "react-icons/fi";
 
 export default function OpenAnswerForm({
-  inputRef,
-  nextButtonRef,
-  inputValue,
-  setInputValue,
-  flashState,
-  feedback,
-  isCorrect,
-  completed = false,
+  answer,
+  solved,
   onSubmit,
-  onNext,
+  onReveal,
 }: {
-  inputRef: MutableRefObject<HTMLInputElement | null>;
-  nextButtonRef: MutableRefObject<HTMLButtonElement | null>;
-  inputValue: string;
-  setInputValue: (v: string) => void;
-  /** Drives the correct/wrong border-flash animation on the input. */
-  flashState: "correct" | "wrong" | null;
-  feedback: string | null;
-  isCorrect: boolean;
-  /** All rounds played — locks the input and hides the Next control. */
-  completed?: boolean;
-  onSubmit: () => void;
-  onNext: () => void;
+  answer: string;
+  solved: boolean;
+  onReveal: () => void;
+  onSubmit: (value: string) => boolean;
 }) {
+  const input = useRef<HTMLInputElement>(null);
+  const [feedback, setFeedback] = useState("");
+  const [value, setValue] = useState("");
+
+  useEffect(() => {
+    // Avoid covering the photo with an on-screen keyboard on arrival.
+    if (!solved && window.matchMedia?.("(pointer: fine)").matches) {
+      input.current?.focus({ preventScroll: true });
+    }
+  }, [solved]);
+
   return (
-    <div className="bg-base-100 rounded-lg p-6">
-      <form
-        className="flex flex-col gap-4 items-center"
-        onSubmit={(e) => {
-          e.preventDefault();
-          if (completed) return;
-          if (isCorrect) onNext();
-          else onSubmit();
+    <form
+      className="name-form"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (solved || onSubmit(value)) return;
+        setFeedback(
+          value.trim()
+            ? `Try again! The name starts with ${answer[0]}.`
+            : "Type a name first.",
+        );
+        input.current?.focus();
+      }}
+    >
+      <input
+        ref={input}
+        value={solved ? answer : value}
+        aria-label="Animal name"
+        placeholder="Type the animal name"
+        disabled={solved}
+        onChange={(event) => {
+          setFeedback("");
+          setValue(event.target.value);
         }}
-      >
-        <label className="text-sm font-semibold text-center w-full">
-          Your answer
-        </label>
-
-        <div className="relative w-full">
-          <input
-            ref={inputRef}
-            value={inputValue}
-            onChange={(e) => setInputValue(e.target.value)}
-            className={`input w-full text-lg text-center open-answer-input border-2 border-base-content/20 rounded-md px-3 py-0 h-8 focus:border-primary focus:ring-0 ${
-              flashState ? `flash-${flashState}` : ""
-            }`}
-            placeholder="Type the animal name"
-            disabled={isCorrect || completed}
-            aria-invalid={feedback?.startsWith("Incorrect") || false}
-          />
-          {!completed && (
+        autoComplete="off"
+        spellCheck={false}
+        aria-invalid={!!feedback && !solved}
+      />
+      {!solved && (
+        <>
+          <p role="status" className="answer-note">
+            {feedback}
+          </p>
+          <div className="submit-choices">
             <button
+              className="btn-pop"
               type="submit"
-              aria-label={isCorrect ? "Next animal" : "Submit answer"}
-              className="absolute right-0 top-0 bottom-0 btn btn-success btn-xs w-12 p-0 h-8 rounded-l-none rounded-r-md border-l-0"
+              aria-label="Submit answer"
             >
-              <FaArrowRight className="text-white" />
+              Submit answer <FiArrowRight aria-hidden />
             </button>
-          )}
-        </div>
-
-        {feedback && (
-          <motion.div
-            key={feedback}
-            initial={{ opacity: 0, y: -6 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ type: "spring", stiffness: 400, damping: 30 }}
-          >
-            <p
-              className={`text-sm font-semibold text-center w-full ${
-                feedback.startsWith("Correct")
-                  ? "text-success"
-                  : feedback.startsWith("Incorrect")
-                    ? "text-error"
-                    : "text-warning"
-              }`}
-            >
-              {feedback}
-            </p>
-          </motion.div>
-        )}
-
-        {isCorrect && !completed && (
-          <div className="relative z-10 inline-block rounded-full p-2 overflow-visible">
-            <button
-              ref={nextButtonRef}
-              type="button"
-              onClick={onNext}
-              className="btn-pop min-h-12 px-7 text-base ring-2 ring-primary ring-offset-2 ring-glow rounded-full"
-            >
-              Next Animal
-            </button>
+            {feedback && (
+              <button className="board-back" type="button" onClick={onReveal}>
+                Show name
+              </button>
+            )}
           </div>
-        )}
-      </form>
-    </div>
+        </>
+      )}
+    </form>
   );
 }

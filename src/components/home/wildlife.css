@@ -1,0 +1,110 @@
+.field-guide .home-header .nav-link, .guide-actions, .wildlife .text-button, .actions button {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+}
+.field-guide .home-header .nav-link svg { color: var(--accent); width: 1.25em; height: 1.25em; }
+.guide-actions { flex-wrap: wrap; gap: .6rem 1.65rem; }
+.guide-actions .text-button { min-width: 7.3em; }
+.wildlife .text-button {
+  min-height: 44px;
+  color: #fffdf1;
+  font: 650 1.17rem/1.2 var(--display);
+}
+.wildlife .text-button svg { color: #abdfba; width: 1.25rem; height: 1.25rem; }
+.wildlife .text-button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.wildlife .guide-feature .play-button svg { font-size: 1em; stroke-width: 2.7; }
+.protect { background: var(--wash); }
+.protect .wrap {
+  display: grid;
+  grid-template-columns: 42% 50%;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: clamp(3rem, 5vw, 5rem);
+}
+.protect h2 { font-weight: 720; }
+.protect p { margin: .6rem 0 1.6rem; color: var(--muted); font-size: 1.15rem; }
+.actions { display: grid; gap: .72rem; }
+.actions button {
+  text-align: left;
+  border-radius: 16px;
+  min-height: 62px;
+  padding: .8rem 1.15rem;
+  background: var(--color-base-100);
+  font: 650 1.28rem/1.25 var(--display);
+  gap: .95rem;
+  transition: transform 150ms ease-out;
+}
+.actions button[aria-pressed="true"] { background: #ffda56; color: #173b2e; }
+.actions button svg { flex-shrink: 0; font-size: 1.4rem; }
+.actions button svg:last-child { margin-left: auto; }
+.actions button:focus-visible { outline-color: var(--accent); }
+.protect figure { overflow: hidden; border-radius: 26px; background: #103e34; color: #fffdf1; }
+.protect img { width: 100%; aspect-ratio: 2.12; object-fit: cover; }
+.protect figcaption {
+  line-height: 1.45;
+  display: flex;
+  gap: .8rem;
+  padding: 1.2rem 1.55rem;
+  min-height: 7em;
+  font-size: 1.08rem;
+}
+.protect figcaption svg { width: 1.4rem; height: 1.4rem; margin-top: 2px; color: #ffda56; flex-shrink: 0; }
+.wildlife .games { background: var(--paper); padding-bottom: 2rem; }
+.wildlife .mode-card { background: var(--wash); }
+.wildlife .grown-ups { border-top: 1px solid var(--line); margin-top: 2rem; padding-block: 3rem; }
+.guide-sources { padding-bottom: 1.25rem; color: var(--muted); }
+.guide-sources a { display: inline-block; padding-block: .65rem; text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .actions button:hover { transform: translateX(3px); }
+}
+@media (max-width: 1050px) {
+  .wildlife .guide-actions { gap: .5rem .9rem; }
+  .wildlife .guide-intro .play-button { padding-inline: 1.1em; font-size: 1.2rem; }
+  .wildlife .text-button { font-size: 1.04rem; }
+  .protect .wrap { grid-template-columns: 46% 49%; }
+  .protect img { aspect-ratio: 1.55; }
+}
+@media (min-width: 721px) and (max-width: 850px) {
+  .wildlife .guide-intro .play-button { padding-inline: 1em; font-size: 1.1rem; }
+  .wildlife .guide-actions { gap: .45rem; }
+}
+@media (max-width: 760px) {
+  .protect .wrap { display: block; max-width: 530px; padding-block: 2.6rem; }
+  .protect figure { margin-top: 1.2rem; border-radius: 18px; }
+  .protect figcaption { font-size: 1rem; padding: 1rem; min-height: 0; }
+  .protect img { aspect-ratio: 1.92; }
+  .actions button { font-size: 1.13rem; min-height: 54px; }
+  .protect p { font-size: 1.05rem; margin-bottom: 1.2rem; }
+}
+@media (max-width: 560px) {
+  .field-guide .home-header .nav-link { font-size: .9rem; }
+  .field-guide .home-header nav { gap: .8rem; }
+  .field-guide .wordmark { font-size: 1.7rem; }
+}
+
+.field-guide .mode-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 2rem; }
+.field-guide .mode-heading h2 { margin: 0; }
+.field-guide .quick-start { min-height: 46px; padding-inline: 1.15em; }
+.quick-start svg { fill: currentColor; }
+.field-guide .home-header nav { gap: clamp(1.25rem, 2.55vw, 2.4rem); }
+@media (max-width: 750px) {
+  .field-guide .home-header .nav-link[href="#protect"] { display: none; }
+  .field-guide .home-header nav { gap: .75rem; }
+  .field-guide .quick-start { font-size: 1rem; min-height: 44px; }
+  .field-guide .mode-heading { flex-direction: column; margin-bottom: 1.4rem; }
+}
+@media (max-width: 405px) {
+  .field-guide .home-header nav { gap: .45rem; width: 94%; }
+  .field-guide .quick-start { padding-inline: .75em; gap: .38em; white-space: nowrap; }
+  .field-guide .wordmark { font-size: 1.58rem; }
+}
+@media (max-width: 365px) {
+  .wildlife .guide-actions { gap: .5rem; }
+  .wildlife .guide-intro .play-button { font-size: 1.1rem; padding-inline: .88em; }
+  .wildlife .guide-actions .text-button { font-size: .98rem; gap: .35rem; }
+}
+@media (max-width: 345px) {
+  .quick-start svg { display: none; }
+  .field-guide .home-header .nav-link { gap: .25rem; }
+}

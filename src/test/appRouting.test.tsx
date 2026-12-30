@@ -39,7 +39,9 @@ describe("App routing", () => {
   it("fresh visit lands on Home", () => {
     render(<App />);
 
-    expect(screen.getByRole("button", { name: /start playing/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /quiz me/i }),
+    ).toBeInTheDocument();
   });
 
   it("stale navigation (>10 min) is discarded and falls back to Home", () => {
@@ -50,7 +52,9 @@ describe("App routing", () => {
     // Home renders, not the Hangman screen the stale envelope pointed at.
     // (The homepage legitimately *mentions* Hangman as a mode tile, so
     // assert on the game screen's unique "Lives" counter instead.)
-    expect(screen.getByRole("button", { name: /start playing/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /quiz me/i }),
+    ).toBeInTheDocument();
     expect(screen.queryByText(/Lives:/i)).toBeNull();
 
     // Stale progress for games must not survive either (same TTL group).
@@ -62,60 +66,34 @@ describe("App routing", () => {
 
     render(<App />);
 
-    expect(screen.getByRole("heading", { name: /^Hangman/ })).toBeInTheDocument();
-  });
-
-  it("options route restores the previously selected mode tab", () => {
-    persistence.progress.save<string>("mode", "open-answer");
-    seedNavigation({ route: "options", mode: "open-answer" });
-
-    render(<App />);
-
-    const tab = screen.getByRole("button", { name: /^Open Answer/ });
-    expect(tab.getAttribute("aria-pressed")).toBe("true");
-  });
-
-  it("Start Playing advances Home → Options", () => {
-    render(<App />);
-
-    fireEvent.click(screen.getByRole("button", { name: /start playing/i }));
-
-    expect(screen.getByText(/pick a game mode/i)).toBeInTheDocument();
-  });
-
-  it("Hangman config page drills in, returns, and Play starts Hangman", async () => {
-    render(<App />);
-
-    fireEvent.click(screen.getByRole("button", { name: /start playing/i }));
-    fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
-    // mode="wait": the hangman panel mounts after MC's exit finishes.
-    fireEvent.click(
-      await screen.findByTestId("hangman-more-options"),
-    );
-    expect(
-      screen.getByRole("heading", { name: /hangman setup/i }),
-    ).toBeInTheDocument();
-
-    // Back returns to the configure page.
-    fireEvent.click(screen.getByRole("button", { name: /go back/i }));
-    expect(screen.getByText(/pick a game mode/i)).toBeInTheDocument();
-
-    // Drill in again; Play starts the Hangman game directly.
-    fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
-    fireEvent.click(await screen.findByTestId("hangman-more-options"));
-    fireEvent.click(screen.getByTestId("hangman-config-play"));
     expect(
       screen.getByRole("heading", { name: /^Hangman/ }),
     ).toBeInTheDocument();
   });
 
-  it("hangman-config is a valid persisted route (refresh restores it)", () => {
-    seedNavigation({ route: "hangman-config", mode: "hangman" });
-
+  it("restores the selector without starting a game or showing settings", () => {
+    seedNavigation({ route: "options", mode: "open-answer" });
     render(<App />);
+    expect(screen.getByRole("heading", { name: "Pick a game!" })).toBeVisible();
+    expect(screen.getByRole("button", { name: /^Open Answer/ })).toBeEnabled();
+    expect(screen.queryByRole("combobox")).toBeNull();
+    expect(screen.queryByRole("button", { name: "Continue" })).toBeNull();
+  });
 
-    expect(
-      screen.getByRole("heading", { name: /hangman setup/i }),
-    ).toBeInTheDocument();
+  it("recovers old Hangman setup sessions at the new game picker", () => {
+    seedNavigation({ route: "hangman-config", mode: "hangman" });
+    render(<App />);
+    expect(screen.getByRole("heading", { name: "Pick a game!" })).toBeVisible();
+    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
+    expect(screen.getByLabelText("Starting lives")).toHaveValue(5);
+  });
+
+  it("returns to the picker after leaving a game", () => {
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
+    fireEvent.click(screen.getByRole("button", { name: "Back" }));
+    fireEvent.click(screen.getByRole("button", { name: "Pick a game" }));
+    expect(screen.getByRole("heading", { name: "Pick a game!" })).toBeVisible();
+    expect(screen.queryByRole("dialog")).toBeNull();
   });
 });

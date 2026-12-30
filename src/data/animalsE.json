@@ -6,7 +6,7 @@
     "animalClass": "Mammal",
     "species": "Elephant",
     "description": [
-      "The African elephant is the largest land animal on Earth, known for its large ears and tusks."
+      "This is the largest land animal on Earth. Look for big ears, tusks and a long trunk."
     ],
     "habitat": ["Savannah", "Forest", "Bush"],
     "difficulty": "Medium",

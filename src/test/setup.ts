@@ -1,17 +1,14 @@
 import "@testing-library/jest-dom/vitest";
-import { vi } from "vitest";
 
-// jsdom has no IntersectionObserver; framer-motion's whileInView needs one.
-class IntersectionObserverStub {
-  observe() {}
-  unobserve() {}
-  disconnect() {}
-  takeRecords() {
-    return [];
-  }
-  root = null;
-  rootMargin = "";
-  thresholds = [];
+// jsdom has a dialog element but doesn't yet implement native modal methods.
+if (
+  typeof HTMLDialogElement !== "undefined" &&
+  !HTMLDialogElement.prototype.showModal
+) {
+  HTMLDialogElement.prototype.showModal = function () {
+    this.open = true;
+  };
+  HTMLDialogElement.prototype.close = function () {
+    this.open = false;
+  };
 }
-
-vi.stubGlobal("IntersectionObserver", IntersectionObserverStub);

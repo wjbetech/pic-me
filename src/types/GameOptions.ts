@@ -1,3 +1,4 @@
+import type { GameModeId } from "../constants/gameModes";
 import type { HintPreference } from "../game-core/hints";
 import type { DifficultyFilter } from "../game-core/difficulty";
 
@@ -20,11 +21,11 @@ export type Settings = {
   hangmanHints?: HintPreference;
 };
 
-export interface GameOptionsProps {
-  onBack?: () => void;
-  onConfirm?: (mode: string, settings?: Settings) => void;
-  /** Mode preselected by the home card tap; falls back to persisted value. */
-  initialMode?: string;
-  /** Drill in to the dedicated hangman setup page. */
-  onOpenHangmanConfig?: () => void;
+export interface GameSettingsProps {
+  settings: Settings;
+  onChange: (settings: Settings) => void;
+}
+
+export interface GameOptionsProps extends GameSettingsProps {
+  onPlay: (mode: GameModeId) => void;
 }

@@ -1,6 +1,6 @@
 # pic-me Homepage Redesign — Design Brief
 
-**Status: IMPLEMENTED** (PRs #36–#38). Visual sign-off pending owner browser pass.
+This August 2026 brief is historical. The [Field Guide](FREE-LAUNCH.md) supersedes it. The current homepage leads with children’s activities and keeps guidance for grown-ups below the games.
 
 ## Design Read
 Dual-audience landing page (kids play / parents approve) for a free, no-signup browser

@@ -1,6 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from "react";
-import BackButton from "../BackButton/BackButton";
-import ConfirmBackModal from "../ConfirmBackModal/ConfirmBackModal";
+import GameBoard from "../common/GameBoard";
 import { persistence } from "../../game-core/persistence";
 import type { Animal } from "../../game-core/animal";
 import { MathRandom } from "../../game-core/random";
@@ -8,13 +7,9 @@ import { createRotation } from "../../game-core/rotation";
 import { filterByDifficulty } from "../../game-core/difficulty";
 import { isExhausted } from "../../game-core/rounds";
 import { useAnimals } from "../../hooks/useAnimals";
-import HintLine from "../common/HintLine";
 import type { HangmanSettings, GameState } from "../../types/Hangman";
 import LetterBoxes from "./LetterBoxes";
 import Keyboard from "./Keyboard";
-import Header from "./Header";
-import GameMessages from "./GameMessages";
-import AnimalImage from "./AnimalImage";
 
 // Hangman progress now lives in the session persistence module (TTL'd, key: "hangman").
 // LEGACY_STORAGE_KEY is the pre-module localStorage blob, swept once on load below.
@@ -29,9 +24,7 @@ export default function Hangman({
   onHome?: () => void;
   settings?: HangmanSettings;
 }) {
-  const [showBackModal, setShowBackModal] = useState(false);
   const [currentAnimal, setCurrentAnimal] = useState<Animal | null>(null);
-  const [wonAnimalName, setWonAnimalName] = useState<string | null>(null);
   const [guessedLetters, setGuessedLetters] = useState<Set<string>>(new Set());
   const [wrongLetters, setWrongLetters] = useState<Set<string>>(new Set());
   const [livesRemaining, setLivesRemaining] = useState(settings.lives ?? 5);
@@ -42,12 +35,11 @@ export default function Hangman({
   const [roundsTotal, setRoundsTotal] = useState<number | "all" | undefined>(
     settings.rounds ?? "all",
   );
-  const [allRoundsCompleted, setAllRoundsCompleted] = useState(false);
+  const allRoundsCompleted =
+    gameState !== "playing" && isExhausted(roundsTotal, roundsPlayed);
 
   const animalQueueRef = useRef<Animal[]>([]);
   const queueIndexRef = useRef(0);
-  const nextButtonRef = useRef<HTMLButtonElement | null>(null);
-  const nextRoundTimeoutRef = useRef<number | null>(null);
 
   // Dataset arrives via the shared loader (cached app-wide).
   const animals = useAnimals();
@@ -104,7 +96,6 @@ export default function Hangman({
               : undefined;
           const savedRoundsTotal =
             parsed.roundsTotal ?? settings.rounds ?? "all";
-          const savedAllCompleted = Boolean(parsed.allRoundsCompleted);
           const savedGameState =
             parsed.gameState === "won" ||
             parsed.gameState === "lost" ||
@@ -112,25 +103,17 @@ export default function Hangman({
               ? (parsed.gameState as "won" | "lost" | "playing")
               : "playing";
 
-          // Prefer restoring the full saved animal object if present
+          // A changed difficulty may have removed the saved animal from the pool.
           const savedAnimal = parsed.currentAnimal as Animal | undefined;
-          if (savedAnimal) {
-            // Ensure the saved animal exists in the queue; if not, put it at the front.
-            let foundIndex = queue.findIndex(
-              (a) => a.commonName === savedAnimal.commonName,
-            );
-            if (foundIndex < 0) {
-              queue.unshift(savedAnimal);
-              foundIndex = 0;
-            }
-
+          const foundIndex = queue.findIndex(
+            (a) => a.commonName === savedAnimal?.commonName,
+          );
+          if (foundIndex >= 0) {
             animalQueueRef.current = queue;
 
             const found = queue[foundIndex];
             setCurrentAnimal(found);
-            setWonAnimalName(
-              savedGameState === "won" ? found.commonName : null,
-            );
+
             setGuessedLetters(
               new Set((savedGuessed || []).map((s) => s.toUpperCase())),
             );
@@ -143,7 +126,6 @@ export default function Hangman({
             if (typeof savedRoundsPlayed === "number")
               setRoundsPlayed(savedRoundsPlayed);
             setRoundsTotal(savedRoundsTotal as number | "all" | undefined);
-            setAllRoundsCompleted(savedAllCompleted);
             queueIndexRef.current = (foundIndex + 1) % queue.length;
 
             didRestore = true;
@@ -181,7 +163,6 @@ export default function Hangman({
 
     // If rounds is a number and we've already completed the requested rounds, stop here
     if (isExhausted(roundsTotal, roundsPlayed)) {
-      setAllRoundsCompleted(true);
       return;
     }
 
@@ -226,7 +207,6 @@ export default function Hangman({
         const allGuessed = allLetters.every((c) => newGuessed.has(c));
 
         if (allGuessed) {
-          setWonAnimalName(currentAnimal?.commonName ?? null);
           setGameState("won");
           setScore((s) => s + 1);
         }
@@ -234,90 +214,6 @@ export default function Hangman({
     },
     [gameState, guessedLetters, wrongLetters, livesRemaining, currentAnimal],
   );
-
-  const handleNextRound = useCallback(() => {
-    if (nextRoundTimeoutRef.current) {
-      window.clearTimeout(nextRoundTimeoutRef.current);
-      nextRoundTimeoutRef.current = null;
-    }
-
-    setGameState("transition");
-    nextRoundTimeoutRef.current = window.setTimeout(() => {
-      loadNewAnimal();
-      nextRoundTimeoutRef.current = null;
-    }, 180);
-  }, [loadNewAnimal]);
-
-  // Allow pressing Enter to advance when the round is won.
-  // Inert while the exit modal is open so dialog keystrokes never advance rounds.
-  useEffect(() => {
-    const onEnter = (e: KeyboardEvent) => {
-      if (showBackModal) return;
-      if (gameState === "won" && (e.key === "Enter" || e.key === "Return")) {
-        e.preventDefault();
-        handleNextRound();
-      }
-    };
-    window.addEventListener("keydown", onEnter);
-    return () => window.removeEventListener("keydown", onEnter);
-  }, [gameState, handleNextRound, showBackModal]);
-
-  // Cleanup any pending next-round timer on unmount
-  useEffect(() => {
-    return () => {
-      if (nextRoundTimeoutRef.current) {
-        window.clearTimeout(nextRoundTimeoutRef.current);
-        nextRoundTimeoutRef.current = null;
-      }
-    };
-  }, []);
-
-  // Keep the won animal name stable while the win message animates out.
-  // Capture during render (React's sanctioned "adjust state on state change"
-  // pattern — no setState inside effect bodies), then clear on a timer once
-  // the round leaves the won state.
-  if (gameState === "won" && currentAnimal && !wonAnimalName) {
-    setWonAnimalName(currentAnimal.commonName);
-  }
-
-  useEffect(() => {
-    if (gameState === "won" || !wonAnimalName) return;
-    const timeout = window.setTimeout(() => setWonAnimalName(null), 320);
-    return () => window.clearTimeout(timeout);
-  }, [gameState, wonAnimalName]);
-
-  // Focus the Next button when round is won
-  useEffect(() => {
-    if (gameState === "won" && nextButtonRef.current) {
-      try {
-        nextButtonRef.current.focus();
-      } catch (error) {
-        console.debug("Failed to focus next button:", error);
-      }
-    }
-  }, [gameState]);
-
-  // Keyboard input: allow players to type letters to guess.
-  // Inert while the exit modal is open — typing behind the dialog must not
-  // burn guesses (HANDOFF debt #9).
-  useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (showBackModal) return;
-      // Ignore if game is not playing or modifier keys are pressed
-      if (gameState !== "playing") return;
-      if (e.ctrlKey || e.altKey || e.metaKey) return;
-
-      const key = e.key.toUpperCase();
-      if (/^[A-Z]$/.test(key)) {
-        // Prevent unintended scrolling or other side-effects
-        e.preventDefault();
-        handleLetterGuess(key);
-      }
-    };
-
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [gameState, handleLetterGuess, showBackModal]);
 
   // Persist relevant game state so reloads don't lose progress
   useEffect(() => {
@@ -356,74 +252,35 @@ export default function Hangman({
     gameState,
   ]);
 
-  // render helpers moved to separate components in ./
-
   return (
-    <div className="h-full w-full flex items-start md:items-center justify-center p-4 overflow-y-auto scrollbar-hidden">
-      <div className="max-w-4xl w-full flex flex-col gap-6">
-        <Header lives={livesRemaining} score={score} round={roundsPlayed} />
-
-        <AnimalImage animal={currentAnimal} />
-
-        <HintLine animal={currentAnimal} pref={settings.hangmanHints} />
-
-        <LetterBoxes
-          currentAnimal={currentAnimal}
+    <GameBoard
+      title="Hangman"
+      prompt="Guess the letters"
+      round={roundsPlayed}
+      total={roundsTotal}
+      score={score}
+      lives={livesRemaining}
+      animal={currentAnimal}
+      hint={settings.hangmanHints}
+      result={gameState === "playing" ? undefined : gameState}
+      onLetter={handleLetterGuess}
+      onNext={loadNewAnimal}
+      onHome={onHome}
+      onBack={onBack}
+      clearProgress={() => persistence.progress.clear("hangman")}
+    >
+      <LetterBoxes
+        currentAnimal={currentAnimal}
+        guessedLetters={guessedLetters}
+        gameState={gameState}
+      />
+      {gameState === "playing" && (
+        <Keyboard
           guessedLetters={guessedLetters}
-          gameState={gameState}
+          wrongLetters={wrongLetters}
+          onGuess={handleLetterGuess}
         />
-
-        <GameMessages
-          gameState={gameState}
-          wonAnimalName={wonAnimalName}
-          allRoundsCompleted={allRoundsCompleted}
-          score={score}
-          currentAnimal={currentAnimal}
-          nextButtonRef={nextButtonRef}
-          onNext={handleNextRound}
-          onBack={onBack}
-        />
-
-        {/* Keyboard */}
-        {gameState === "playing" && (
-          <Keyboard
-            guessedLetters={guessedLetters}
-            wrongLetters={wrongLetters}
-            onGuess={handleLetterGuess}
-            currentAnimal={currentAnimal}
-            gameState={gameState}
-          />
-        )}
-
-        {/* Back Button */}
-        {!allRoundsCompleted && (
-          <div className="flex justify-center mt-4">
-            <div>
-              <BackButton
-                label="Back to Menu"
-                className="btn-ghost"
-                onBack={() => setShowBackModal(true)}
-              />
-
-              <ConfirmBackModal
-                isOpen={showBackModal}
-                onClose={() => setShowBackModal(false)}
-                onHome={() => {
-                  persistence.progress.clear("hangman");
-                  if (onHome) onHome();
-                  else if (onBack) onBack();
-                }}
-                onSettings={() => {
-                  persistence.progress.clear("hangman");
-                  if (onBack) onBack();
-                }}
-                title="Leave this game?"
-                description="You can return to Hangman settings or go back to the home page."
-              />
-            </div>
-          </div>
-        )}
-      </div>
-    </div>
+      )}
+    </GameBoard>
   );
 }

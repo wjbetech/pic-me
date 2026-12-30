@@ -16,35 +16,18 @@ export default function LetterBoxes({
   const words = raw.split(/\s+/).filter((w) => w.length > 0);
 
   return (
-    <div className="flex flex-col gap-2 items-center">
-      {words.map((word, wi) => (
-        <div key={wi} className="flex gap-2 justify-center max-w-[99%]">
-          {word.split("").map((char, idx) => {
-            const isLetter = /[A-Z]/.test(char);
-            const isGuessed = guessedLetters.has(char);
-            const shouldShow =
-              !isLetter || isGuessed || gameState !== "playing";
-
-            let boxClasses = "";
-            if (isLetter) {
-              boxClasses = shouldShow
-                ? "bg-success text-success-content"
-                : "bg-base-200";
-            } else {
-              boxClasses = "bg-transparent";
-            }
-
-            const borderClass = isLetter
-              ? "border-base-content/20"
-              : "border-transparent";
-
+    <div className="letter-boxes" aria-live="polite">
+      {words.map((word, i) => (
+        <div key={i}>
+          {word.split("").map((char, j) => {
+            const shown =
+              !/[A-Z]/.test(char) ||
+              guessedLetters.has(char) ||
+              gameState !== "playing";
             return (
-              <div
-                key={idx}
-                className={`flex items-center justify-center w-8 h-8 md:w-10 md:h-10 lg:w-12 lg:h-12 border-2 rounded font-bold text-lg ${boxClasses} ${borderClass}`}
-              >
-                {shouldShow ? char : ""}
-              </div>
+              <span key={j} className="font-bold" data-shown={shown}>
+                {shown ? char : <span className="sr-only">Blank</span>}
+              </span>
             );
           })}
         </div>

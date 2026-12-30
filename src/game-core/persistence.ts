@@ -6,7 +6,7 @@
  *   Backed by sessionStorage and expired after PROGRESS_TTL_MS: refreshing
  *   within the TTL resumes where the player left off; after it, stale state
  *   is discarded and callers fall back (e.g., to Home).
- * - `config` — durable user preferences (settings, theme). Backed by
+ * - `config` — durable user preferences (game settings). Backed by
  *   localStorage, never expires.
  *
  * Rules of ownership:
@@ -14,8 +14,7 @@
  *   sessionStorage calls elsewhere.
  * - JSON methods auto-prefix keys (`picme.progress.<key>`, `picme.config.<key>`).
  * - Raw methods exist solely for legacy-format keys that must keep their exact
- *   on-disk format — currently `picme.theme`, read by the anti-FOUC script in
- *   index.html before React mounts. Do not add new raw keys.
+ *   on-disk format. Do not add new raw keys.
  * - The factory accepts injected Storage/clock so tests are deterministic.
  *   A future API-backed adapter can replace the implementation without
  *   touching call sites.
@@ -55,7 +54,7 @@ export interface ConfigGroup {
   clear(key: string): void;
   /** Reads a legacy raw-string key (exact bytes, no JSON envelope). */
   loadRaw(key: string): string | null;
-  /** Writes a legacy raw-string key (exact bytes). Required for `picme.theme` (FOUC script contract). */
+  /** Writes a legacy raw-string key (exact bytes). */
   saveRaw(key: string, value: string): void;
   removeRaw(key: string): void;
 }
@@ -86,10 +85,13 @@ function memoryStorage(): StorageLike {
   };
 }
 
-function resolveBrowserStorage(name: "sessionStorage" | "localStorage"): StorageLike {
+function resolveBrowserStorage(
+  name: "sessionStorage" | "localStorage",
+): StorageLike {
   try {
     if (typeof window !== "undefined") {
-      const storage = name === "sessionStorage" ? window.sessionStorage : window.localStorage;
+      const storage =
+        name === "sessionStorage" ? window.sessionStorage : window.localStorage;
       if (storage) return storage;
     }
   } catch {
@@ -122,9 +124,13 @@ function safeRemove(storage: StorageLike, fullKey: string): void {
   }
 }
 
-export function createPersistence(options: CreatePersistenceOptions = {}): Persistence {
-  const progressStorage = options.progressStorage ?? resolveBrowserStorage("sessionStorage");
-  const configStorage = options.configStorage ?? resolveBrowserStorage("localStorage");
+export function createPersistence(
+  options: CreatePersistenceOptions = {},
+): Persistence {
+  const progressStorage =
+    options.progressStorage ?? resolveBrowserStorage("sessionStorage");
+  const configStorage =
+    options.configStorage ?? resolveBrowserStorage("localStorage");
   const now = options.now ?? Date.now;
   const ttlMs = options.ttlMs ?? PROGRESS_TTL_MS;
 

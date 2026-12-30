@@ -1,0 +1,126 @@
+.field-guide .wordmark { font-family: "Fredoka Variable", var(--display); }
+.guide-feature {
+  --action: #ffda56;
+  position: relative;
+  isolation: isolate;
+  background: #103e34;
+  color: #fffdf1;
+}
+@media (prefers-color-scheme: dark) {
+  .guide-feature { background: #14362e; }
+}
+.guide-photo {
+  position: absolute;
+  z-index: -1;
+  height: 100%;
+  width: 56%;
+  right: 0;
+  object-fit: cover;
+  clip-path: ellipse(98% 130% at 98% 50%);
+}
+.guide-shell {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  min-height: clamp(465px, 37vw, 580px);
+}
+.guide-intro {
+  container-type: inline-size;
+  width: 40%;
+  padding-block: 3.1rem;
+  align-self: center;
+}
+.guide-label, .guide-intro ul, .guide-intro li, .guide-controls { display: flex; align-items: center; gap: .5rem; }
+.guide-label {
+  color: var(--action);
+  font: 900 .9rem/1.3 var(--font-body);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  gap: .8rem;
+}
+.guide-label svg { width: 1.9rem; height: 1.9rem; }
+.guide-intro h1 {
+  font-weight: 750;
+  font-size: clamp(2.5rem, 21.5cqw, 7rem);
+  margin-block: 1.6rem .4rem;
+  line-height: .96;
+  letter-spacing: -.045em;
+}
+.guide-intro li { font-weight: 800; }
+.guide-intro li svg { color: #a5d9b8; font-size: 1.26em; }
+.guide-intro ul { flex-wrap: wrap; gap: .55rem 1.3rem; }
+.guide-intro p { max-width: 34ch; min-height: 4.5em; margin: 1.4rem 0; color: #e0ece2; font-size: clamp(1.1rem, 1.42vw, 1.3rem); }
+.guide-intro .play-button { min-height: 56px; font-weight: 750; padding: .35em 1.45em .3em; }
+.guide-intro .play-button:focus-visible { outline-color: white; }
+.guide-controls {
+  margin-bottom: 2.2rem;
+  padding: .3rem;
+  border-radius: 99px;
+  background: #102e28ed;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  gap: 1rem;
+}
+.guide-controls button {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #fffef3;
+  font-size: 1.4rem;
+  color: #12342e;
+}
+.guide-controls button:hover { background: var(--action); }
+.guide-controls button:focus-visible { outline-color: var(--action); outline-offset: 1px; }
+.home .specimens {
+  position: relative;
+  display: flex;
+  gap: clamp(.9rem, 1.6vw, 1.65rem);
+  padding: 2.3rem .45rem;
+  overflow-x: auto;
+}
+.specimens button {
+  flex: 1;
+  min-width: 98px;
+  font: 680 1.25rem/1.2 var(--display);
+  border-radius: 16px;
+}
+.specimens img {
+  width: 100%;
+  aspect-ratio: 1.6;
+  border-radius: 14px;
+  object-fit: cover;
+  margin-bottom: .9rem;
+}
+.specimens [aria-pressed="true"] img { outline: 3px solid var(--accent); outline-offset: 3px; }
+.specimens [aria-pressed="true"] { color: var(--accent); }
+.specimens button:hover { text-decoration: underline; text-underline-offset: .2em; }
+.field-guide .games h2 { text-align: left; font-weight: 700; }
+.field-guide .mode-card { border-radius: 14px; box-shadow: none; }
+.field-guide .mode-card strong { font-weight: 700; }
+@media (max-width: 920px) {
+  .guide-label { font-size: .8rem; }
+  .guide-intro { width: 42%; }
+  .guide-intro p { min-height: 6em; }
+}
+@media (max-width: 720px) {
+  .guide-photo { position: static; width: 100%; height: clamp(220px, 62vw, 340px); clip-path: none; }
+  .guide-shell { position: relative; display: block; min-height: auto; }
+  .guide-controls { position: absolute; bottom: 100%; margin-bottom: 1rem; right: 0; gap: .7rem; }
+  .guide-controls button { width: 44px; height: 44px; }
+  .guide-intro { padding: 1.45rem 0 1.7rem; width: 100%; }
+  .guide-label svg { height: 1.5rem; width: 1.5rem; }
+  .guide-intro h1 { font-size: clamp(2.8rem, 13vw, 4rem); margin-top: 1rem; }
+  .guide-intro p { font-size: 1.06rem; max-width: 42ch; min-height: 4.5em; margin: 1rem 0; }
+  .guide-intro .play-button { min-height: 49px; }
+  .home .specimens { padding: 1.55rem 5%; width: 100%; scroll-padding-inline: 5%; }
+  .specimens button { font-size: 1.1rem; min-width: 108px; }
+  .field-guide .games h2 { text-align: center; }
+}
+
+/* Share a grid cell so the longest caption reserves just the lines it needs
+   in the current font and viewport. Only the active text is announced. */
+.stable-copy, .guide-intro .stable-copy > span { display: grid; }
+.stable-copy span { grid-area: 1 / 1; }
+.stable-copy [aria-hidden="true"] { visibility: hidden; }

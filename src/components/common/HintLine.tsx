@@ -15,9 +15,5 @@ export default function HintLine({
 }) {
   if (!animal || !pref?.enabled) return null;
 
-  return (
-    <p className="text-center opacity-60 text-sm">
-      Hint: {getHintText(animal, pref.type)}
-    </p>
-  );
+  return <p className="game-hint">Hint: {getHintText(animal, pref.type)}</p>;
 }

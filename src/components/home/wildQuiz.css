@@ -1,0 +1,142 @@
+/* The quiz stays over the guide. Its photo, progress and actions have
+   the same positions through all three activities. */
+html:has(dialog.practice[open]) { overflow: hidden; }
+.practice {
+  width: min(94%, 990px);
+  max-width: none;
+  max-height: 94dvh;
+  margin: auto;
+  padding: 0;
+  background: #103e34;
+  border-radius: 30px;
+  color: #fffdf5;
+  overscroll-behavior: contain;
+}
+.practice::backdrop { background: #081f1dcc; }
+.practice-panel { position: relative; display: grid; grid-template-columns: 52% 48%; }
+.practice-photo { position: absolute; inset: 0 0 0 auto; height: 100%; width: 48%; object-fit: cover; }
+.practice-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  background: #103e34ee;
+  z-index: 1;
+}
+.practice-close:hover { color: var(--action); }
+.practice-copy {
+  min-width: 0;
+  padding: clamp(1.5rem, 3vw, 2.8rem);
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  grid-template-rows: auto auto auto minmax(4.6rem,auto) minmax(13.3rem,1fr) 3rem;
+}
+.practice .guide-label { letter-spacing: .08em; }
+.practice .steps { color: #e3f1e3; margin-left: auto; letter-spacing: 0; text-transform: none; font-weight: 750; font-size: 1rem; }
+.practice h2 { margin: 1.5rem 0 .5rem; font-size: clamp(2.65rem, 4.6vw, 3.6rem); font-weight: 740; }
+.practice h2:focus { outline: none; }
+.practice-note { line-height: 1.4; font-size: 1.08rem; color: #e7f4e7; }
+.practice-note b { color: #ffda56; }
+.practice-note svg { display: inline; color: #a5f9be; margin-right: .35em; stroke-width: 3; }
+.practice-note:has(svg) { color: #a5f9be; font-weight: 800; }
+.practice-task { align-self: start; margin-block: .6rem 1.2rem; }
+.practice .wild-answers { gap: .62rem; }
+.practice .wild-answers button { font-size: 1.28rem; min-height: 54px; padding: .5rem .9rem; }
+.practice .wild-answers button[data-result="right"] { background: #a8efba; }
+.practice .wild-answers button[data-result="right"] .answer-letter { background: #156548; color: white; }
+.practice-letters { grid-template-columns: repeat(3,1fr); }
+.practice-letters button { justify-content: center; }
+.practice-letters button[data-result="wrong"] { text-decoration: line-through; }
+.practice-word { display: flex; gap: .32rem; margin: .6rem 0 1.6rem; }
+.practice-word span {
+  flex: 0 1 2.8rem;
+  height: 3.15rem;
+  display: grid;
+  place-items: center;
+  background: #ffffff22;
+  border-bottom: 3px solid #8ccba2;
+  border-radius: 7px;
+  font: 800 1.35rem var(--font-body);
+}
+.practice-word .word-space { background: none; border: none; flex-basis: 1rem; }
+.practice-word span:first-child { color: var(--on-action); background: var(--action); border-color: #d99e30; }
+.practice .name-form { display: grid; gap: 1.5rem; padding-top: .6rem; justify-items: start; }
+.practice-fact { padding: 1.2rem; border-radius: 18px; background: #ffffff16; }
+.practice-fact strong { font-size: 1.6rem; font-weight: 730; }
+.practice-fact p { display: flex; gap: .6rem; font-size: 1.07rem; margin-top: .7rem; }
+.practice-fact svg { flex-shrink: 0; color: var(--action); margin-top: .25rem; }
+.practice-actions { display: flex; align-items: center; }
+.practice-actions .text-button, .practice-actions .text-button svg { color: var(--action); }
+.practice :is(.btn-pop, input):focus-visible { outline-color: #fffdf5; }
+
+.quiz-track { display: flex; gap: .45rem; margin-top: 1.05rem; }
+.quiz-track span { height: 6px; background: #ffffff42; flex: 1; border-radius: 100px; }
+.quiz-track span[data-step="current"] { background: #ffda56; }
+.quiz-track span[data-step="complete"] { background: #9ce3b9; }
+.wild-answers { display: grid; gap: .75rem; }
+.wild-answers button {
+  display: flex;
+  gap: .95rem;
+  align-items: center;
+  text-align: left;
+  border-radius: 17px;
+  color: #143b31;
+  background: #fffdf5;
+  padding: .65rem .9rem;
+  font: 690 1.45rem/1.2 var(--display);
+  box-shadow: inset 0 -4px 0 #1c352c1f;
+  transition: transform 160ms ease-out, background-color 160ms ease-out;
+}
+.wild-answers button:focus-visible { outline-color: #ffda56; }
+.answer-letter {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 50%;
+  background: #dcefe0;
+  font: 900 1.15rem/1 var(--font-body);
+}
+.answer-letter svg { stroke-width: 3; }
+.wild-answers button[data-result="wrong"] { background: #ffdbcd; }
+.wild-answers button[data-result="wrong"] .answer-letter { background: #a43a1f; color: white; }
+
+@media (hover: hover) {
+  .wild-answers button:enabled:hover { background: #ffe287; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wild-answers button:enabled:active { transform: scale(.98); }
+}
+@media (max-width: 880px) {
+  .practice-note { font-size: 1rem; }
+  .practice .guide-label { gap: .5rem; font-size: .8rem; }
+  .practice .guide-label svg { width: 1.45rem; height: 1.45rem; }
+  .practice .steps { font-size: .92rem; }
+}
+@media (max-width: 720px) {
+  .practice { width: min(94%, 465px); border-radius: 22px; }
+  .practice-panel { display: flex; flex-direction: column-reverse; }
+  .practice-copy { padding: 1.25rem; grid-template-rows: auto auto auto minmax(4.35em,auto) minmax(12rem,1fr) 3rem; }
+  .practice-photo { width: 100%; position: static; height: clamp(130px,26svh,230px); }
+  .practice-close { top: .75rem; right: .75rem; }
+  .practice h2 { margin-top: 1rem; font-size: 2.4rem; }
+  .quiz-track { margin-top: .7rem; }
+  .practice-task { margin: .3rem 0 1rem; }
+  .practice .wild-answers, .wild-answers { gap: .5rem; }
+  .practice .wild-answers button, .wild-answers button { padding: .46rem .75rem; font-size: 1.16rem; min-height: 48px; border-radius: 14px; }
+  .answer-letter { width: 2rem; height: 2rem; font-size: 1rem; }
+  .practice-word span { height: 2.7rem; font-size: 1.07rem; }
+  .practice-fact { padding: .85rem; }
+  .practice-fact p { font-size: 1rem; line-height: 1.4; }
+}
+@media (max-height: 710px) and (max-width: 720px) {
+  .practice-photo { height: 21svh; }
+  .practice-copy { padding: 1rem; }
+  .practice h2 { font-size: 2rem; margin: .7rem 0 .3rem; }
+}

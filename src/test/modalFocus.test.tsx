@@ -17,7 +17,7 @@ function Host({ onHome }: { onHome?: () => void }) {
         isOpen={open}
         onClose={() => setOpen(false)}
         onHome={onHome}
-        onSettings={() => setOpen(false)}
+        onGames={() => setOpen(false)}
       />
     </div>
   );
@@ -67,7 +67,7 @@ describe("ConfirmBackModal accessibility", () => {
         .querySelector('[role="dialog"]')!
         .querySelectorAll<HTMLElement>("button"),
     );
-    expect(focusables.length).toBe(3); // close ×, Home, Settings
+    expect(focusables.length).toBe(3); // close ×, Home, Pick a game
 
     // Walk forward past the last control — focus must wrap to the first.
     let active: HTMLElement | null = null;

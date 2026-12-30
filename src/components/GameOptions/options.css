@@ -1,0 +1,197 @@
+/* One tap anywhere on a mode starts the game. */
+.mode-play {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.4rem;
+  aspect-ratio: 1;
+  margin-left: auto;
+  padding-left: .15em;
+  border-radius: 50%;
+  font-size: .9rem;
+  background: var(--action);
+  color: var(--on-action);
+}
+.game-settings-button, .settings-reset {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-height: 46px;
+  font-size: 1.07rem;
+  font-weight: 800;
+}
+.game-settings-button svg { color: var(--accent); font-size: 1.35em; }
+.game-settings-button:hover, .settings-reset:hover { text-decoration: underline; text-underline-offset: .25em; }
+.setup {
+  position: relative;
+  margin: auto;
+  width: min(100%, 1120px);
+  background: #103e34;
+  color: #fffdf5;
+  border-radius: 32px;
+  overflow: hidden;
+}
+.setup-choices {
+  width: 53%;
+  padding: clamp(2rem, 3.6vw, 3rem);
+  padding-bottom: clamp(1.25rem, 2.6vw, 2rem);
+}
+.setup-photo {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 47%;
+  height: 100%;
+  object-fit: cover;
+}
+.setup h1 {
+  font-size: clamp(2.9rem, 4.6vw, 4.1rem);
+  font-weight: 760;
+  margin-bottom: clamp(1.25rem, 3.6vh, 2rem);
+}
+.setup .mode-list {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: none;
+  gap: clamp(.85rem, 2vh, 1.2rem);
+}
+.setup .mode-card {
+  display: flex;
+  gap: clamp(.7rem, 1.2vw, 1.1rem);
+  border: none;
+  padding: clamp(.86rem, 1.35vw, 1.15rem);
+  background: #fffdf5;
+  color: #163c36;
+  border-radius: 19px;
+  box-shadow: none;
+  transition: background-color 150ms ease-out;
+}
+.setup .mode-art { width: clamp(3.6rem, 5.5vw, 4.8rem); }
+.setup .mode-card strong { font-size: clamp(1.35rem, 2vw, 1.72rem); }
+.setup .mode-card span span { color: #445d55; margin-top: .25rem; font-size: 1.04rem; }
+.setup .mode-play { width: 2.8rem; font-size: 1rem; }
+.setup .game-settings-button { margin-top: clamp(.8rem, 2.4vh, 1.35rem); }
+.setup .game-settings-button svg { color: #ace7c6; }
+.setup :focus-visible { outline-color: var(--action); }
+@media (hover: hover) {
+  .setup .mode-card:hover { background: #fff2b7; }
+}
+@media (max-width: 960px) {
+  .setup-choices { width: 58%; padding: 1.6rem 1.5rem 1.2rem; }
+  .setup-photo { width: 42%; }
+  .setup .mode-play { width: 2.25rem; font-size: .83rem; }
+  .setup .mode-card span span { font-size: .96rem; }
+}
+@media (max-width: 720px) {
+  .setup-scroll { padding: .5rem 4% 1.6rem; }
+  .setup { max-width: 495px; border-radius: 23px; }
+  .setup-choices { width: 100%; padding: 1.5rem 1rem .9rem; }
+  .setup-photo { display: none; }
+  .setup h1 { font-size: 2.55rem; text-align: center; }
+  .setup .mode-card { padding: .85rem .72rem; min-height: 6rem; border-radius: 15px; }
+  .setup .mode-art { width: 3.2rem; }
+  .setup .mode-card strong { font-size: 1.26rem; }
+  .setup .game-settings-button { display: flex; margin-inline: auto; }
+  .mode-play { width: 2.15rem; font-size: .82rem; }
+}
+@media (max-width: 405px) {
+  .setup-choices { padding-inline: .75rem; }
+  .setup .mode-card, .games .mode-card { gap: .55rem; }
+  .setup .mode-art, .games .mode-art { width: 2.85rem; }
+  .setup .mode-play, .games .mode-play { width: 1.95rem; font-size: .77rem; }
+  .setup .mode-card span span { font-size: .91rem; }
+  .setup .mode-card strong { font-size: 1.16rem; }
+}
+
+/* Native modal keeps the trigger and all three games in place underneath. */
+html:has(.game-settings[open]) { overflow: hidden; }
+.game-settings {
+  --pad: clamp(1.1rem, 4vw, 2rem);
+  width: min(94%, 570px);
+  max-width: none;
+  max-height: 94dvh;
+  margin: auto;
+  padding: 0;
+  border-radius: 25px;
+  background: var(--paper);
+  color: var(--ink);
+  overscroll-behavior: contain;
+  accent-color: var(--accent);
+}
+.game-settings[open] { display: flex; flex-direction: column; }
+.game-settings::backdrop { background: #081f1dcc; }
+.game-settings header, .game-settings footer {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  padding: 1rem var(--pad);
+}
+.game-settings h2 { font-size: clamp(1.65rem, 5vw, 2.2rem); font-weight: 750; }
+.game-settings header button, .lives-controls button {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font: 700 1.45rem/1 var(--font-body);
+  background: var(--wash);
+}
+.game-settings footer { background: var(--wash); }
+.settings-reset { font-size: 1rem; }
+.game-settings .btn-pop svg { stroke-width: 3; }
+.settings-scroll { overflow: auto; overscroll-behavior: contain; padding: 0 var(--pad) 1.4rem; }
+.game-settings fieldset { min-width: 0; border-top: 1px solid var(--line); padding-top: 1.05rem; }
+.game-settings fieldset + fieldset { margin-top: 1.2rem; }
+.game-settings legend { float: left; width: 100%; font: 680 1.36rem/1.2 var(--display); margin-bottom: .7rem; }
+.settings-pair { clear: both; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4rem; }
+.game-settings label { display: block; font-weight: 800; }
+.game-settings select, .lives-controls input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  background: var(--color-base-100);
+  border: 1px solid color-mix(in oklab,var(--ink) 46%,transparent);
+  border-radius: 11px;
+  padding-inline: .65rem;
+  font-weight: 700;
+}
+.game-settings select, .lives-controls, .blur-control input { margin-top: .32rem; }
+.game-settings label.written-clues {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  min-height: 44px;
+  margin-top: .55rem;
+  margin-bottom: -.5rem;
+  cursor: pointer;
+}
+.written-clues input { flex-shrink: 0; width: 1.35rem; height: 1.35rem; cursor: pointer; }
+.blur-control label, .lives-controls { display: flex; gap: .4rem; align-items: center; justify-content: space-between; }
+.blur-control input { width: 100%; height: 46px; display: block; }
+.blur-control:has(:disabled) { color: var(--muted); }
+.blur-control input:disabled, .lives-controls button:disabled { opacity: .55; cursor: not-allowed; }
+.lives-controls input { text-align: center; appearance: textfield; padding: 0; font-variant-numeric: tabular-nums; }
+.lives-controls input::-webkit-inner-spin-button, .lives-controls input::-webkit-outer-spin-button { appearance: none; }
+@media (hover: hover) {
+  .game-settings header button:hover, .lives-controls button:enabled:hover { background: var(--action); color: var(--on-action); }
+}
+@media (max-width: 500px) {
+  .game-settings { font-size: .95rem; border-radius: 19px; }
+  .game-settings header, .game-settings footer { padding-block: .75rem; }
+  .settings-pair { gap: .8rem; }
+  .game-settings fieldset { padding-top: .8rem; }
+  .game-settings fieldset + fieldset { margin-top: 1rem; }
+  .game-settings .btn-pop { font-size: 1.04rem; padding-inline: 1.05em; }
+  .game-settings .settings-reset { font-size: .94rem; }
+  .lives-controls { gap: .2rem; }
+  .game-settings select { padding-inline: .38rem; }
+}
+@media (max-width: 365px) {
+  .game-settings { --pad: .85rem; font-size: .89rem; }
+  .settings-pair { gap: .6rem; }
+  .settings-reset svg { display: none; }
+  .game-settings .settings-reset { font-size: .9rem; }
+}

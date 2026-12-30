@@ -10,4 +10,4 @@ export interface HangmanSettings {
   hangmanHints?: HintPreference;
 }
 
-export type GameState = "playing" | "won" | "lost" | "transition";
+export type GameState = "playing" | "won" | "lost";

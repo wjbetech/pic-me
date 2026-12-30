@@ -1,8 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
-import GameOptions from "../components/GameOptions/GameOptions";
-import { useUIStore } from "../store/themeStore";
+import App from "../App";
 import { persistence } from "../game-core/persistence";
 
 /**
@@ -11,13 +10,14 @@ import { persistence } from "../game-core/persistence";
  * These lock in the Phase 0/1 storage architecture:
  * - ALL app writes go through game-core/persistence (namespaced keys)
  * - mode selection uses one JSON envelope encoding shared by writer+readers
- * - theme keeps its byte-exact legacy format for the index.html FOUC script
+ * - appearance follows the device without writing any theme preference
  *
  * The namespace-whitelist test is the structural guard: if anyone reintroduces
  * raw localStorage/sessionStorage calls outside the module, it fails.
  */
 
-const KNOWN_KEY = /^(picme\.progress\.[^.]+|picme\.config\.[^.]+|picme\.theme)$/;
+const KNOWN_KEY =
+  /^(picme\.progress\.[^.]+|picme\.config\.[^.]+|picme\.theme)$/;
 
 function assertOnlyKnownKeys() {
   for (const storage of [window.sessionStorage, window.localStorage]) {
@@ -40,16 +40,18 @@ afterEach(() => {
 });
 
 describe("persistence contract", () => {
-  it("GameOptions writes only namespaced keys", () => {
-    render(<GameOptions />);
+  it("the game selector writes only namespaced keys", () => {
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: "Quiz me" }));
 
     assertOnlyKnownKeys();
   });
 
   it("mode selection round-trips through one shared encoding", async () => {
-    render(<GameOptions />);
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: "Quiz me" }));
 
-    // Writer side: user picks the Hangman tab.
+    // Writer side: user starts Hangman.
     fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
     await Promise.resolve();
 
@@ -69,30 +71,28 @@ describe("persistence contract", () => {
   });
 
   it("settings land in the durable config group", async () => {
-    render(<GameOptions />);
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: "Quiz me" }));
     await Promise.resolve();
 
-    const settings = persistence.config.load<Record<string, unknown>>(
-      "settings",
-    );
+    const settings =
+      persistence.config.load<Record<string, unknown>>("settings");
     expect(settings).not.toBeNull();
     expect(settings).toMatchObject({ blur: 0, showDescription: false });
     assertOnlyKnownKeys();
   });
 
-  it("theme token stays byte-exact for the FOUC script", () => {
-    // Store maps token -> data-theme at import time; toggling writes the
-    // legacy raw key. index.html reads this exact byte sequence pre-React.
-    useUIStore.getState().toggle();
-
-    expect(window.localStorage.getItem("picme.theme")).toBe("dracula");
-
-    useUIStore.getState().toggle();
-    expect(window.localStorage.getItem("picme.theme")).toBe("cmyk");
+  it("does not write a theme preference or show a theme switch", () => {
+    render(<App />);
+    expect(
+      screen.queryByRole("button", { name: /switch to (light|dark) mode/i }),
+    ).toBeNull();
+    expect(localStorage.getItem("picme.theme")).toBeNull();
   });
 
   it("no raw pic-me:* legacy keys are ever written", async () => {
-    render(<GameOptions />);
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: "Quiz me" }));
     fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
     await Promise.resolve();
 

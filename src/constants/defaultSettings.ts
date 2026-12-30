@@ -1,10 +1,6 @@
 import type { Settings } from "../types/GameOptions";
 
-/**
- * Canonical settings defaults — the single source of truth used by BOTH
- * GameOptions and App (whose two copies once drifted, leaving hint prefs
- * undefined on the App-level persistence path).
- */
+// Shared by first play and Reset to defaults.
 export const DEFAULT_SETTINGS: Settings = {
   blur: 0,
   showDescription: false,

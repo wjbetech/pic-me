@@ -8,23 +8,15 @@ interface Props {
   onChange: (d: DifficultyFilter) => void;
 }
 
-/**
- * Shared difficulty pool control (settings-v2 taxonomy). Rendered once per
- * mode panel — only the selected mode's panel mounts at a time, so a single
- * id is safe. Values are lowercase; labels read Title-case.
- */
 export default function DifficultyControl({ value, onChange }: Props) {
   return (
-    <div className="mb-5">
-      <label htmlFor="difficulty-select" className="text-sm font-medium">
-        Animal difficulty
-      </label>
+    <div>
+      <label htmlFor="difficulty-select">Animal difficulty</label>
       <select
         id="difficulty-select"
         data-testid="difficulty-select"
         value={value ?? "all"}
         onChange={(e) => onChange(e.target.value as DifficultyFilter)}
-        className="select select-sm w-full mt-2"
       >
         {DIFFICULTY_FILTERS.map((d) => (
           <option key={d} value={d}>

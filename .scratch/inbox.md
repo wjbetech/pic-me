@@ -8,6 +8,9 @@ Write in any shape. Dated bullets are enough. Do not tidy this file yourself.
 
 ## Open
 
+- 29/12/2026 — Photo audit for the free launch found 21 Unsplash+ links across 20 Animals. Thirteen Animals have no alternate. Nutria uses a Google image thumbnail. See [launch review](../docs/FREE-LAUNCH.md).
+- 29/12/2026 — Open Answer now offers Show name after a miss. Playtest partial names for multiword answers such as “dolphin” for “Bottlenose Dolphin”.
+
 <!-- 23/08/2026 — all 13 bullets promoted on 23/08 refurbish (see docs/TODO.md Phase 5 + .scratch/{home-navbar,game-mode-screen,game-mobile,game-modal,bugs,game-settings-v2}). Leave new finds here. -->
 
 ## Archive

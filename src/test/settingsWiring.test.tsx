@@ -1,9 +1,15 @@
 // @vitest-environment jsdom
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from "@testing-library/react";
 import { FakeImage } from "./fakeImage";
 import App from "../App";
-import GameOptions from "../components/GameOptions/GameOptions";
 import Hangman from "../components/Hangman/Hangman";
 import OpenAnswer from "../components/OpenAnswer/OpenAnswer";
 import { persistence } from "../game-core/persistence";
@@ -29,22 +35,6 @@ function seedProgress(key: string, value: unknown) {
 beforeEach(() => {
   window.sessionStorage.clear();
   window.localStorage.clear();
-  // afterEach calls vi.unstubAllGlobals(), which removes setup.ts's global
-  // IntersectionObserver stub; restore it for tests rendering <App />.
-  vi.stubGlobal(
-    "IntersectionObserver",
-    class {
-      observe() {}
-      unobserve() {}
-      disconnect() {}
-      takeRecords() {
-        return [];
-      }
-      root = null;
-      rootMargin = "";
-      thresholds = [];
-    },
-  );
 });
 
 afterEach(() => {
@@ -54,51 +44,58 @@ afterEach(() => {
   window.localStorage.clear();
 });
 
-describe("hint toggles reach durable settings", () => {
-  it("Multiple Choice panel persists its own hint preference", async () => {
-    render(<GameOptions />);
-
-    fireEvent.click(screen.getByLabelText("Enable hints"));
-    fireEvent.change(screen.getByDisplayValue("Habitat"), {
-      target: { value: "diet" },
+describe("optional game settings", () => {
+  function setHints(game: string, value: string) {
+    const section = within(screen.getByRole("group", { name: game }));
+    fireEvent.change(section.getByRole("combobox", { name: "Hints" }), {
+      target: { value },
     });
+  }
 
-    await waitFor(() => {
-      expect(persistence.config.load<Settings>("settings")?.mcHints).toEqual({
-        enabled: true,
-        type: "diet",
-      });
+  it("saves hints separately and keeps them when switching between the guide and selector", () => {
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
+    setHints("Multiple Choice", "diet");
+    fireEvent.click(screen.getByRole("button", { name: "Done" }));
+    fireEvent.click(screen.getByRole("button", { name: "Quiz me" }));
+    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
+    setHints("Hangman", "description");
+    const settings = persistence.config.load<Settings>("settings");
+    expect(settings?.mcHints).toEqual({ enabled: true, type: "diet" });
+    expect(settings?.hangmanHints).toEqual({
+      enabled: true,
+      type: "description",
     });
+    setHints("Hangman", "off");
+    expect(
+      persistence.config.load<Settings>("settings")?.hangmanHints?.enabled,
+    ).toBe(false);
+    expect(
+      persistence.config.load<Settings>("settings")?.mcHints?.enabled,
+    ).toBe(true);
   });
 
-  it("Hangman hints persist via the hangman-config page", async () => {
-    // Lives + hint preference moved off the configure panel to their own
-    // page (keeps /configure height-stable). Travel there through App so
-    // App-level settings persistence is exercised too.
+  it("uses changed settings immediately and lets players reset them", () => {
     render(<App />);
-
-    fireEvent.click(screen.getByRole("button", { name: /start playing/i }));
+    fireEvent.click(screen.getByRole("button", { name: "Quiz me" }));
+    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
+    fireEvent.click(screen.getByRole("button", { name: "More lives" }));
+    fireEvent.change(screen.getByRole("combobox", { name: "Rounds" }), {
+      target: { value: "20" },
+    });
+    fireEvent.click(screen.getByRole("button", { name: "Close settings" }));
     fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
-    fireEvent.click(
-      await screen.findByTestId("hangman-more-options"),
-    );
-
-    const hangmanToggle = await screen.findByTestId(
-      "hangman-hints-enabled",
-    );
-    fireEvent.click(hangmanToggle);
-
-    const typeSelect = screen.getByDisplayValue("Habitat");
-    fireEvent.change(typeSelect, { target: { value: "description" } });
-
-    await waitFor(() => {
-      const settings = persistence.config.load<Settings>("settings");
-      expect(settings?.hangmanHints).toEqual({
-        enabled: true,
-        type: "description",
-      });
-      // Per-mode isolation: MC hints remain untouched at their default.
-      expect(settings?.mcHints).toEqual({ enabled: false, type: "habitat" });
+    expect(screen.getByText("Round 1 of 20")).toBeVisible();
+    expect(screen.getByText(/Lives:/)).toHaveTextContent("Lives: 6");
+    fireEvent.click(screen.getByRole("button", { name: "Back" }));
+    fireEvent.click(screen.getByRole("button", { name: "Pick a game" }));
+    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
+    fireEvent.click(screen.getByRole("button", { name: "Reset to defaults" }));
+    expect(screen.getByLabelText("Starting lives")).toHaveValue(5);
+    expect(screen.getByRole("combobox", { name: "Rounds" })).toHaveValue("10");
+    expect(persistence.config.load<Settings>("settings")).toMatchObject({
+      rounds: 10,
+      lives: 5,
     });
   });
 });
@@ -125,9 +122,7 @@ describe("hangmanHints affect rendered gameplay", () => {
     const { rerender } = render(<Hangman settings={withDiet} />);
 
     expect(
-      await screen.findByText(
-        `Hint: Eats ${specimen.food.join(", ")}`,
-      ),
+      await screen.findByText(`Hint: Eats ${specimen.food.join(", ")}`),
     ).toBeInTheDocument();
 
     rerender(
@@ -170,12 +165,12 @@ describe("Open Answer honors the rounds setting", () => {
     fireEvent.click(screen.getByRole("button", { name: /submit answer/i }));
 
     expect(await screen.findByText("Correct!")).toBeInTheDocument();
-    expect(await screen.findByText(/All rounds completed!/i)).toBeInTheDocument();
+    expect(
+      await screen.findByText(/All rounds completed!/i),
+    ).toBeInTheDocument();
 
     // Input is locked once the session completes.
     expect(screen.getByPlaceholderText(/type the animal name/i)).toBeDisabled();
-    expect(
-      screen.queryByRole("button", { name: /next animal/i }),
-    ).toBeNull();
+    expect(screen.queryByRole("button", { name: /next animal/i })).toBeNull();
   });
 });
