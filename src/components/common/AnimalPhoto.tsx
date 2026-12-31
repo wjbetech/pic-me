@@ -24,10 +24,8 @@ export default function AnimalPhoto({
   const [status, setStatus] = useState<"loading" | "ready" | "failed">(
     "loading",
   );
-  const [src] = useState(() => {
-    const images = animal?.images ?? [];
-    return images[Math.floor(Math.random() * images.length)]?.url;
-  });
+  const photo = animal?.images?.[0];
+  const src = photo?.url;
   const clue =
     guide?.description ||
     animal?.description[0] ||
@@ -77,6 +75,11 @@ export default function AnimalPhoto({
                   opacity: status === "ready" ? 1 : 0,
                 }}
               />
+              {photo?.showClue && !revealed && status === "ready" && (
+                <p className="photo-caption" aria-hidden>
+                  {clue}
+                </p>
+              )}
             </>
           )}
         </>

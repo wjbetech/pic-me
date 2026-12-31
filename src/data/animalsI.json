@@ -6,16 +6,11 @@
     "animalClass": "Reptile",
     "species": "Lizard",
     "description": [
-      "These large, colorful herbivorous lizards are found in tropical areas of Central and South America."
+      "I’m a large lizard with a row of spines on my back. I climb trees to eat leaves."
     ],
     "habitat": ["Tropical forests"],
     "difficulty": "Medium",
-    "food": ["Leaves", "Flowers", "Fruit"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1590418270220-243198c900cc?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aWd1YW5hfGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Leaves", "Flowers", "Fruit"]
   },
   {
     "id": "i-2",
@@ -24,16 +19,11 @@
     "animalClass": "Bird",
     "species": "Wading bird",
     "description": [
-      "This long-legged wading bird has a down-curved bill used for probing mud and shallow water for smaller animals."
+      "I’m a long-legged bird. I use my long, downturned bill to search for food in the mud."
     ],
     "habitat": ["Wetlands", "Marshes"],
     "difficulty": "Medium",
-    "food": ["Invertebrates", "Small fish"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1725400821251-8b64c2f00605?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aWJpc3xlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Invertebrates", "Small fish"]
   },
   {
     "id": "i-4",
@@ -42,15 +32,10 @@
     "animalClass": "Mammal",
     "species": "Lemur",
     "description": [
-      "This large lemur from Madagascar lives in trees and makes loud calls."
+      "I’m a tree dweller in Madagascar. I have a tiny tail and my loud songs carry far."
     ],
     "habitat": ["Tropical forests"],
     "difficulty": "Hard",
-    "food": ["Leaves", "Fruit", "Seeds"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1591824579767-0d4f02b45a36?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW5kcml8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Leaves", "Fruit", "Seeds"]
   }
 ]

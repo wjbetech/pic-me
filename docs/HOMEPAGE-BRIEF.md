@@ -1,6 +1,6 @@
 # pic-me Homepage Redesign — Design Brief
 
-This August 2026 brief is historical. The [Field Guide](FREE-LAUNCH.md) supersedes it. The current homepage leads with children’s activities and keeps guidance for grown-ups below the games.
+This August 2026 brief is historical. The [Field Guide](FREE-LAUNCH.md) supersedes it. The current homepage leads with children’s activities and keeps guidance for adults below the games.
 
 ## Design Read
 Dual-audience landing page (kids play / parents approve) for a free, no-signup browser
@@ -22,7 +22,7 @@ DESIGN_VARIANCE 6–7 · MOTION_INTENSITY 6 · VISUAL_DENSITY 3
 1. **Hero** — full-bleed animal photo, benefit-led headline (≤2 lines) + ≤20-word subtext + Start Playing
 2. **Photo marquee** — scrolling animal-photo strip (the signature texture; the page's one perpetual motion)
 3. **Three ways to play** — Multiple Choice / Open Answer / Hangman tiles (bridges kids→parents)
-4. **For grown-ups** — honest-fact tiles: Free · No sign-up · No ads · Learning through play
+4. **For adults** — honest-fact tiles: Free · No sign-up · No ads · Learning through play
 5. **Footer** — quiet links
 
 ## Hard constraints (from design skills + kids' products override)

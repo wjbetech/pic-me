@@ -34,7 +34,7 @@
 }
 .field-guide h2 { font-size: clamp(2rem, 3.2vw, 2.9rem); }
 .field-guide .home-header nav, .field-guide .wordmark,
-.field-guide .benefits, .field-guide .benefits li, .field-guide .home-footer > a {
+.field-guide .benefits, .field-guide .benefits li {
   display: flex;
   align-items: center;
 }
@@ -43,17 +43,17 @@
   padding-block: 1.5rem;
   gap: clamp(1.25rem, 3vw, 2.75rem);
 }
+.home-header .brand-home { margin-right: auto; min-height: 44px; }
 .field-guide .wordmark {
-  margin-right: auto;
   gap: .23em;
-  font: 680 1rem/1.18 var(--display);
+  font: 610 1rem/1.18 "Fredoka Variable", var(--display);
   font-size: clamp(2rem, 3vw, 2.55rem);
   letter-spacing: -.045em;
   white-space: nowrap;
 }
-.wordmark svg { color: var(--accent); transform: rotate(-15deg); font-size: .93em; }
+.wordmark svg { color: var(--accent); transform: rotate(-13deg); }
 .field-guide .nav-link { padding: 10px 0; font-size: 1.03rem; }
-.field-guide .nav-link:hover, .field-guide .home-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.field-guide .nav-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .field-guide .play-button {
   background: var(--action);
   color: var(--on-action);
@@ -79,7 +79,7 @@
 
 /* Mode Cards */
 .field-guide .games { background: var(--wash); padding-block: 3.5rem 4.5rem; }
-.games h2 { text-align: center; margin-bottom: 2.25rem; }
+.games > .wrap > h2 { text-align: center; margin-bottom: 2.25rem; }
 .mode-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
 .mode-card {
   --sticker: #d3f5df;
@@ -135,23 +135,6 @@
 .field-guide summary::-webkit-details-marker { display: none; }
 .field-guide summary svg { flex-shrink: 0; transition: transform 160ms ease-out; }
 .field-guide details[open] summary svg { transform: rotate(180deg); }
-.field-guide .home-footer {
-  color: var(--muted);
-  border-top: 1px solid var(--line);
-  padding: 1rem 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: start;
-}
-.home-footer a, .field-guide .home-footer summary {
-  font: 750 1rem/1.5 var(--font-body);
-  padding-block: .85rem;
-  gap: .4rem;
-  white-space: nowrap;
-  width: max-content;
-}
-.home-footer details { max-width: 60%; }
-.home-footer details div { display: flex; gap: 0 1.1rem; flex-wrap: wrap; text-decoration: underline; }
 
 @media (max-width: 1170px) and (min-width: 851px) {
   .games .mode-card { display: grid; grid-template-columns: auto 1fr; align-items: center; padding: 1.3rem; }
@@ -175,12 +158,11 @@
   .field-guide .play-button { font-size: 1.23rem; min-height: 3.45rem; }
   .field-guide .benefits { font-size: clamp(.77rem, 3.5vw, .93rem); }
   .field-guide .games { padding-block: 2.6rem 3.1rem; }
-  .games h2 { margin-bottom: 1.7rem; }
+  .games > .wrap > h2 { margin-bottom: 1.7rem; }
   .mode-card { padding: 1.05rem .9rem; gap: .8rem; border-radius: 20px; }
   .mode-art { width: 3.7rem; }
   .mode-card span span { font-size: .93rem; }
   .field-guide summary { font-size: 1.17rem; }
-  .home-footer a, .field-guide .home-footer summary { font-size: .88rem; }
 }
 @media (max-width: 380px) {
   .field-guide .home-header nav { gap: .5rem; }

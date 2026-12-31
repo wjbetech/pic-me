@@ -6,16 +6,11 @@
     "animalClass": "Bird",
     "species": "Flightless bird",
     "description": [
-      "These flightless seabirds are adapted to cold marine environments with specialised flippers for swimming."
+      "I’m a bird with flippers for wings. I swim after fish and waddle on land."
     ],
     "habitat": ["Coastal waters", "Islands"],
     "difficulty": "Medium",
-    "food": ["Fish", "Squid", "Krill"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1598439210625-5067c578f3f6?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGVuZ3VpbnxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Squid", "Krill"]
   },
   {
     "id": "p-3",
@@ -24,16 +19,11 @@
     "animalClass": "Mammal",
     "species": "Rodent",
     "description": [
-      "These are large rodents with a coat of sharp quills used for defence and are primarily herbivorous."
+      "I’m a rodent with sharp quills. They help protect me from hungry hunters."
     ],
     "habitat": ["Forests", "Woodlands"],
     "difficulty": "Medium",
-    "food": ["Bark", "Leaves", "Fruit"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1728963555336-9e26f871adfb?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cG9yY3VwaW5lfGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Bark", "Leaves", "Fruit"]
   },
   {
     "id": "p-4",
@@ -42,33 +32,23 @@
     "animalClass": "Bird",
     "species": "Seabird",
     "description": [
-      "These small seabirds have colourful bills. They dive for fish and nest on coastal cliff ledges and islands."
+      "I’m a seabird with a colorful beak in summer. I can carry several small fish at once."
     ],
     "habitat": ["Coastal cliffs", "Islands"],
     "difficulty": "Medium",
-    "food": ["Small fish"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1504618223053-559bdef9dd5a?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Small fish"]
   },
   {
     "id": "p-5",
     "commonName": "Reticulated Python",
-    "latinName": "Pythonidae",
+    "latinName": "Malayopython reticulatus",
     "animalClass": "Reptile",
     "species": "Snake",
     "description": [
-      "These extremely large non-venomous constrictor snakes are found in Africa, Asia and Australia"
+      "I’m a very long snake from Asia. The dark lines on my back look like a net."
     ],
     "habitat": ["Forests", "Grasslands", "Wetlands"],
     "difficulty": "Hard",
-    "food": ["Mammals", "Birds"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1671846626135-1dd273961d94?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Mammals", "Birds"]
   }
 ]

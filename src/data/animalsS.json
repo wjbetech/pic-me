@@ -6,16 +6,11 @@
     "animalClass": "Fish",
     "species": "Fish",
     "description": [
-      "These fish migrate from the ocean to freshwater to spawn by jumping back upstream."
+      "Many of us swim up rivers from the sea to lay eggs where we hatched."
     ],
     "habitat": ["Rivers", "Coastal waters"],
     "difficulty": "Easy",
-    "food": ["Invertebrates", "Small fish"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1616459943793-f4fca51b6647?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8c2FsbW9ufGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Invertebrates", "Small fish"]
   },
   {
     "id": "s-2",
@@ -24,16 +19,11 @@
     "animalClass": "Fish",
     "species": "Shark",
     "description": [
-      "These large fish were popularized by the movie 'Jaws' and are apex predators in coastal surface waters."
+      "I’m a large ocean fish with a pale belly and rows of sharp teeth shaped like triangles."
     ],
     "habitat": ["Oceans", "Coastal waters"],
     "difficulty": "Medium",
-    "food": ["Fish", "Marine mammals", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1664300207629-420eef29b015?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Z3JlYXQlMjB3aGl0ZSUyMHNoYXJrfGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Fish", "Marine mammals", "Invertebrates"]
   },
   {
     "id": "s-3",
@@ -42,16 +32,11 @@
     "animalClass": "Bird",
     "species": "Waterfowl",
     "description": [
-      "These large birds have long necks and a graceful appearance, often found on lakes and rivers."
+      "I’m a big water bird with a long, curved neck. My babies are called cygnets."
     ],
     "habitat": ["Lakes", "Rivers", "Wetlands"],
     "difficulty": "Easy",
-    "food": ["Aquatic plants", "Small invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1625518413254-f16ceb1ffe7d?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c3dhbnxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Aquatic plants", "Small invertebrates"]
   },
   {
     "id": "s-4",
@@ -60,16 +45,11 @@
     "animalClass": "Mammal",
     "species": "Marine mammal",
     "description": [
-      "These marine mammals are adapted to aquatic life with flippers and insulating blubber, feeding on fish and invertebrates."
+      "I swim with flippers, feel with whiskers and come out of the sea to rest on land or ice."
     ],
     "habitat": ["Coastal waters", "Ice floes"],
     "difficulty": "Medium",
-    "food": ["Fish", "Squid"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1493579706121-60161eb06eeb?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2VhbHxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Squid"]
   },
   {
     "id": "s-5",
@@ -78,15 +58,10 @@
     "animalClass": "Mammal",
     "species": "Rodent",
     "description": [
-      "These small to medium-sized rodents have bushy tails, many species live in trees and feed on nuts and seeds."
+      "I’m a rodent with a bushy tail. Many of us climb trees and hide nuts for later."
     ],
     "habitat": ["Forests", "Parks"],
     "difficulty": "Easy",
-    "food": ["Nuts", "Seeds", "Fruit"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1590079015089-875baa76cc8d?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3F1aXJyZWx8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Nuts", "Seeds", "Fruit"]
   }
 ]

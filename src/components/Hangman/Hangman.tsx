@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import GameBoard from "../common/GameBoard";
+import { ModeArt } from "../common/ModeArt";
 import { persistence } from "../../game-core/persistence";
 import type { Animal } from "../../game-core/animal";
 import { MathRandom } from "../../game-core/random";
@@ -18,11 +19,13 @@ const LEGACY_STORAGE_KEY = "picme-hangman-state-v1";
 export default function Hangman({
   onBack,
   onHome,
+  selection,
   settings = { lives: 5 },
 }: {
   onBack?: () => void;
   onHome?: () => void;
   settings?: HangmanSettings;
+  selection?: Animal[];
 }) {
   const [currentAnimal, setCurrentAnimal] = useState<Animal | null>(null);
   const [guessedLetters, setGuessedLetters] = useState<Set<string>>(new Set());
@@ -66,11 +69,13 @@ export default function Hangman({
 
       // Session rotation queue: shuffled once, no repeats until exhausted.
       // Difficulty-filtered pool first (settings-v2, read on entry).
-      const queue = createRotation(
-        filterByDifficulty(animals, settings.difficulty),
-        "all",
-        MathRandom,
-      );
+      const queue =
+        selection ??
+        createRotation(
+          filterByDifficulty(animals, settings.difficulty),
+          "all",
+          MathRandom,
+        );
 
       // Attempt to restore saved state so reloads preserve progress
       let didRestore = false;
@@ -155,7 +160,7 @@ export default function Hangman({
     // Bootstrap intentionally runs once per dataset arrival; live settings
     // changes are applied by loadNewAnimal, not by re-bootstrapping mid-game.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [animals]);
+  }, [animals, selection]);
 
   const loadNewAnimal = useCallback(() => {
     const source = animalQueueRef.current;
@@ -255,6 +260,7 @@ export default function Hangman({
   return (
     <GameBoard
       title="Hangman"
+      icon={<ModeArt mode="hangman" />}
       prompt="Guess the letters"
       round={roundsPlayed}
       total={roundsTotal}

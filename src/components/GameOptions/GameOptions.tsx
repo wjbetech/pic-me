@@ -1,41 +1,43 @@
 import { useState } from "react";
 import { FaPlay } from "react-icons/fa";
-import { LuSettings2 } from "react-icons/lu";
-import OPTIONS from "../../constants/gameModes";
+import OPTIONS, { type GameModeId } from "../../constants/gameModes";
 import type { GameOptionsProps } from "../../types/GameOptions";
 import { entries } from "../../data/wildlife";
+import type { Animal } from "../../game-core/animal";
+import { selectionLabel } from "../../game-core/study";
 import { persistence } from "../../game-core/persistence";
 import { ModeArt } from "../common/ModeArt";
 import GameSettings from "./GameSettings";
 import "./options.css";
 
-type Props = GameOptionsProps & { embedded?: boolean };
+type Props = GameOptionsProps & {
+  embedded?: boolean;
+  selection?: Animal[];
+  onClearSelection?: () => void;
+};
 
 export default function GameOptions({
   onPlay,
   embedded,
-  ...preferences
+  selection,
+  onClearSelection,
+  settings,
 }: Props) {
-  const [editing, setEditing] = useState(false);
+  const [chosenMode, setChosenMode] = useState<GameModeId | null>(null);
 
-  const settingsButton = (
-    <button
-      type="button"
-      className="game-settings-button"
-      aria-haspopup="dialog"
-      onClick={() => setEditing(true)}
-    >
-      <LuSettings2 aria-hidden /> Game settings
-    </button>
-  );
   const modes = (
     <div role="group" aria-label="Game modes" className="mode-list">
       {OPTIONS.map(({ id, title, desc }) => (
-        <button key={id} className="mode-card" onClick={() => onPlay(id)}>
+        <button
+          key={id}
+          id={"mode-" + id}
+          className="mode-card"
+          aria-haspopup="dialog"
+          onClick={() => setChosenMode(id)}
+        >
           <ModeArt mode={id} />
           <span>
-            <strong>{title}</strong>
-            <span>{desc}</span>
+            <strong>{title}</strong> <span>{desc}</span>
           </span>
           <span className="mode-play" aria-hidden>
             <FaPlay />
@@ -44,18 +46,21 @@ export default function GameOptions({
       ))}
     </div>
   );
-  const dialog = editing && (
-    <GameSettings {...preferences} onClose={() => setEditing(false)} />
+  const dialog = chosenMode && (
+    <GameSettings
+      mode={chosenMode}
+      settings={settings}
+      onStart={(value) => onPlay(chosenMode, value)}
+      selectionCount={selection?.length}
+      onClose={() => setChosenMode(null)}
+    />
   );
 
   if (embedded) {
     return (
       <section id="games" className="games">
         <div className="wrap">
-          <div className="mode-heading">
-            <h2>Three ways to play</h2>
-            {settingsButton}
-          </div>
+          <h2>Three ways to play</h2>
           {modes}
           {dialog}
         </div>
@@ -68,10 +73,23 @@ export default function GameOptions({
       <div className="setup">
         <div className="setup-choices">
           <h1>Pick a game!</h1>
+          {selection && (
+            <div className="study-selection">
+              <span>Your quiz · {selectionLabel(selection)}</span>
+              <button onClick={onClearSelection}>Use all animals</button>
+            </div>
+          )}
           {modes}
-          {settingsButton}
         </div>
-        <GuidePhoto />
+        {selection ? (
+          <img
+            className="setup-photo"
+            alt=""
+            src={selection[0].images?.[0]?.url}
+          />
+        ) : (
+          <GuidePhoto />
+        )}
       </div>
       {dialog}
     </div>

@@ -6,16 +6,11 @@
     "animalClass": "Mammal",
     "species": "Toothed whale",
     "description": [
-      "This medium-sized toothed whale is noted for the long spiral tusk found in males, inhabiting Arctic waters."
+      "I swim among ice floes. Most males grow a long, twisting tooth like a unicorn’s horn."
     ],
     "habitat": ["Arctic waters"],
     "difficulty": "Medium",
-    "food": ["Fish", "Squid", "Shrimp"],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg"
-      }
-    ]
+    "food": ["Fish", "Squid", "Shrimp"]
   },
   {
     "id": "n-2",
@@ -24,16 +19,11 @@
     "animalClass": "Amphibian",
     "species": "Salamander",
     "description": [
-      "These small amphibians have lizard-like bodies and tails, often found in moist environments near water."
+      "I’m a small amphibian with four legs and a long tail. I start life in water."
     ],
     "habitat": ["Ponds", "Wetlands", "Woodlands"],
     "difficulty": "Medium",
-    "food": ["Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1692478367222-335180ba7ae2?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bmV3dHxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Invertebrates"]
   },
   {
     "id": "n-3",
@@ -42,16 +32,11 @@
     "animalClass": "Mammal",
     "species": "Marsupial",
     "description": [
-      "This Australian marsupial feeds almost exclusively on termites and has distinctive banding on its body."
+      "I hunt termites in Australia with my long tongue. White stripes cross my back."
     ],
     "habitat": ["Woodlands", "Forests"],
     "difficulty": "Hard",
-    "food": ["Termites"],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Numbat%2C_Dryandra_Woodland%2C_Western_Australia.jpg"
-      }
-    ]
+    "food": ["Termites"]
   },
   {
     "id": "n-4",
@@ -60,16 +45,11 @@
     "animalClass": "Bird",
     "species": "Songbird",
     "description": [
-      "This small bird is known for its powerful and beautiful song, most often heard at dusk and night."
+      "I’m a small brown bird with a powerful voice. Males can sing long after sunset."
     ],
     "habitat": ["Woodlands", "Scrub"],
     "difficulty": "Hard",
-    "food": ["Invertebrates", "Berries"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1715593412047-74823f84b31a?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Invertebrates", "Berries"]
   },
   {
     "id": "n-5",
@@ -78,15 +58,10 @@
     "animalClass": "Mammal",
     "species": "Rodent",
     "description": [
-      "These are large semiaquatic rodents native to South America, often found near water bodies, known for their webbed hind feet and orange teeth."
+      "I’m a big swimming rodent with orange front teeth, webbed back feet and a round tail."
     ],
     "habitat": ["Wetlands", "Marshes"],
     "difficulty": "Easy",
-    "food": ["Aquatic plants"],
-    "images": [
-      {
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNEsEMfBXo-LAn73xJCd0jJFYO3E_clwZ3w&s"
-      }
-    ]
+    "food": ["Aquatic plants"]
   }
 ]

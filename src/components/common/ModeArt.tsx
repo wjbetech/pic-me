@@ -1,5 +1,6 @@
-/** Small paper illustrations for the three skills on the Mode Cards. */
-export function ModeArt({ mode }: { mode: string }) {
+import type { GameModeId } from "../../constants/gameModes";
+
+export function ModeArt({ mode }: { mode: GameModeId }) {
   return (
     <svg className="mode-art" viewBox="0 0 100 100" aria-hidden>
       {mode === "multiple-choice" ? (

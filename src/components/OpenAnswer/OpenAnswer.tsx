@@ -2,7 +2,7 @@ import { useEffect, useState, useRef } from "react";
 import type { Animal } from "../../game-core/animal";
 import { guideByGameName } from "../../data/wildlife";
 import { MathRandom } from "../../game-core/random";
-import { pickRandomAnimal } from "../../game-core/pick";
+import { shuffled } from "../../game-core/rotation";
 import { persistence } from "../../game-core/persistence";
 import { filterByDifficulty } from "../../game-core/difficulty";
 import { useAnimals } from "../../hooks/useAnimals";
@@ -15,6 +15,7 @@ interface OpenAnswerProps {
   onBack?: () => void;
   onHome?: () => void;
   settings?: Settings;
+  selection?: Animal[];
 }
 
 interface Session {
@@ -28,6 +29,7 @@ interface Session {
 export default function OpenAnswer({
   onBack,
   onHome,
+  selection,
   settings,
 }: OpenAnswerProps) {
   const animals = useAnimals();
@@ -44,7 +46,9 @@ export default function OpenAnswer({
     let cancelled = false;
     void Promise.resolve().then(() => {
       if (cancelled) return;
-      pool.current = filterByDifficulty(animals, settings?.difficulty);
+      pool.current =
+        selection ??
+        shuffled(filterByDifficulty(animals, settings?.difficulty), MathRandom);
       const saved = persistence.progress.load<Session>("openanswer");
       const found = pool.current.find((a) => a.id === saved?.currentId);
       if (saved && found) {
@@ -57,7 +61,7 @@ export default function OpenAnswer({
           revealed: saved.revealed,
         });
       } else {
-        const first = pickRandomAnimal(pool.current, MathRandom);
+        const first = pool.current[0];
         if (!first) return;
         setAnimal(first);
         setSession({ currentId: first.id, score: 0, roundsPlayed: 1 });
@@ -66,18 +70,16 @@ export default function OpenAnswer({
     return () => {
       cancelled = true;
     };
-  }, [animals, settings?.difficulty]);
+  }, [animals, settings?.difficulty, selection]);
 
   useEffect(() => {
     if (session.currentId) persistence.progress.save("openanswer", session);
   }, [session]);
 
   function next() {
-    const candidates = pool.current.filter((a) => a !== animal);
-    const pick = pickRandomAnimal(
-      candidates.length ? candidates : pool.current,
-      MathRandom,
-    );
+    if (!animal) return;
+    const index = (pool.current.indexOf(animal) + 1) % pool.current.length;
+    const pick = pool.current[index];
     if (!pick) return;
     setAnimal(pick);
     setSession({
@@ -96,7 +98,9 @@ export default function OpenAnswer({
       score={session.score}
       total={settings?.rounds}
       onNext={next}
-      result={session.solved ? "won" : session.revealed ? "lost" : undefined}
+      result={
+        session.solved ? "won" : session.revealed ? "revealed" : undefined
+      }
       onHome={onHome}
       onBack={onBack}
       clearProgress={() => persistence.progress.clear("openanswer")}

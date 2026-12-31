@@ -1,4 +1,3 @@
-.field-guide .wordmark { font-family: "Fredoka Variable", var(--display); }
 .guide-feature {
   --action: #ffda56;
   position: relative;
@@ -96,7 +95,7 @@
 .specimens [aria-pressed="true"] img { outline: 3px solid var(--accent); outline-offset: 3px; }
 .specimens [aria-pressed="true"] { color: var(--accent); }
 .specimens button:hover { text-decoration: underline; text-underline-offset: .2em; }
-.field-guide .games h2 { text-align: left; font-weight: 700; }
+.field-guide .games > .wrap > h2 { text-align: left; font-weight: 700; }
 .field-guide .mode-card { border-radius: 14px; box-shadow: none; }
 .field-guide .mode-card strong { font-weight: 700; }
 @media (max-width: 920px) {
@@ -116,7 +115,7 @@
   .guide-intro .play-button { min-height: 49px; }
   .home .specimens { padding: 1.55rem 5%; width: 100%; scroll-padding-inline: 5%; }
   .specimens button { font-size: 1.1rem; min-width: 108px; }
-  .field-guide .games h2 { text-align: center; }
+  .field-guide .games > .wrap > h2 { text-align: center; }
 }
 
 /* Share a grid cell so the longest caption reserves just the lines it needs

@@ -6,16 +6,11 @@
     "animalClass": "Bird",
     "species": "Bird of prey",
     "description": [
-      "These scavenging birds of prey play vital roles in ecosystems by consuming carrion."
+      "I’m a large bird that soars high and helps clean up by eating dead animals."
     ],
     "habitat": ["Open country", "Mountains", "Deserts"],
     "difficulty": "Medium",
-    "food": ["Carrion"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1592820634676-703a6e015802?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Carrion"]
   },
   {
     "id": "v-3",
@@ -24,16 +19,11 @@
     "animalClass": "Mammal",
     "species": "Camelid",
     "description": [
-      "This wild South American camelid is valued for fine wool, found in high-altitude grasslands."
+      "I’m a wild relative of camels with very soft wool. I graze high in the Andes mountains."
     ],
     "habitat": ["High-altitude grasslands"],
     "difficulty": "Hard",
-    "food": ["Grasses"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1707496964676-8abbf31adb1e?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dmljdW5hfGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Grasses"]
   },
   {
     "id": "v-5",
@@ -42,15 +32,10 @@
     "animalClass": "Mammal",
     "species": "Primate",
     "description": [
-      "These monkeys are medium-sized Old World monkeys common in sub-Saharan Africa, highly social and adaptable."
+      "I’m an African monkey with a black face framed by pale fur. I live in a troop."
     ],
     "habitat": ["Woodlands", "Savannas"],
     "difficulty": "Medium",
-    "food": ["Fruit", "Leaves", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1649264047566-fda66de0704b?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dmVydmV0fGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Fruit", "Leaves", "Invertebrates"]
   }
 ]

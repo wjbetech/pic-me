@@ -53,8 +53,6 @@
 .wildlife .games { background: var(--paper); padding-bottom: 2rem; }
 .wildlife .mode-card { background: var(--wash); }
 .wildlife .grown-ups { border-top: 1px solid var(--line); margin-top: 2rem; padding-block: 3rem; }
-.guide-sources { padding-bottom: 1.25rem; color: var(--muted); }
-.guide-sources a { display: inline-block; padding-block: .65rem; text-decoration: underline; text-underline-offset: 3px; }
 @media (prefers-reduced-motion: no-preference) and (hover: hover) {
   .actions button:hover { transform: translateX(3px); }
 }
@@ -83,16 +81,12 @@
   .field-guide .wordmark { font-size: 1.7rem; }
 }
 
-.field-guide .mode-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 2rem; }
-.field-guide .mode-heading h2 { margin: 0; }
 .field-guide .quick-start { min-height: 46px; padding-inline: 1.15em; }
 .quick-start svg { fill: currentColor; }
 .field-guide .home-header nav { gap: clamp(1.25rem, 2.55vw, 2.4rem); }
 @media (max-width: 750px) {
-  .field-guide .home-header .nav-link[href="#protect"] { display: none; }
   .field-guide .home-header nav { gap: .75rem; }
   .field-guide .quick-start { font-size: 1rem; min-height: 44px; }
-  .field-guide .mode-heading { flex-direction: column; margin-bottom: 1.4rem; }
 }
 @media (max-width: 405px) {
   .field-guide .home-header nav { gap: .45rem; width: 94%; }
@@ -108,3 +102,35 @@
   .quick-start svg { display: none; }
   .field-guide .home-header .nav-link { gap: .25rem; }
 }
+
+.site-links { display: flex; align-items: center; gap: inherit; }
+.site-links a { white-space: nowrap; }
+.site-links [aria-current="page"] { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.field-guide .resource-link { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; font: 680 1.24rem/1.24 var(--display); color: var(--accent); margin-top: .8rem; }
+.resource-link svg { flex-shrink: 0; stroke-width: 2.6px; }
+.resource-link:hover { text-decoration: underline; text-underline-offset: .18em; }
+@media (min-width: 751px) and (max-width: 975px) {
+  .field-guide .home-header nav { width:94%; gap:1rem; }
+  .field-guide .home-header .nav-link {font-size:.94rem; gap:.3em;}
+  .field-guide .quick-start { font-size:1.03rem; padding-inline:1em; }
+}
+@media (max-width: 750px) {
+  .field-guide .home-header nav:has(.site-links) { flex-wrap: wrap; padding-bottom:0; row-gap:.4rem; }
+  .site-links { width:100%; order:1; justify-content:space-around; gap:.5rem; }
+  .site-links a { min-height:44px; }
+  .field-guide .resource-link { font-size:1.07rem; }
+}
+@media (max-width: 425px) {
+  .field-guide .home-header .site-links a { font-size:clamp(.8rem,3.55vw,.92rem); gap:.26rem; }
+  .field-guide .home-header .site-links { gap:.25rem; justify-content:space-between; }
+}
+@media (max-width: 369px) {
+  .field-guide .home-header .site-links a:not([href*="games"]) svg { display:none; }
+}
+@media print {
+  .resource-page > :is(.home-header, .home-footer) { display:none; }
+  main.resource-page { overflow: visible; color-scheme: light; background: white; --paper: white; --ink: #111; }
+}
+
+.all-animals { text-align: center; margin-top: -1.15rem; padding-bottom: 1.15rem; }
+.field-guide .all-animals a { margin-top: 0; }

@@ -20,29 +20,36 @@ describe("shared difficulty control", () => {
   it.each(["easy", "medium", "hard"])(
     "changes difficulty for all games to %s",
     (value) => {
-      const onChange = vi.fn();
+      const onStart = vi.fn();
       render(
-        <GameSettings onClose={vi.fn()} settings={BASE} onChange={onChange} />,
+        <GameSettings
+          mode="open-answer"
+          onClose={vi.fn()}
+          settings={BASE}
+          onStart={onStart}
+        />,
       );
 
       fireEvent.change(screen.getByTestId("difficulty-select"), {
         target: { value },
       });
 
-      expect(onChange).toHaveBeenCalledTimes(1);
-      const next = onChange.mock.calls[0][0] as Settings;
-      expect(next.difficulty).toBe(value);
-      // The rest of the settings object travels unchanged.
-      expect(next.rounds).toBe(BASE.rounds);
+      expect(onStart).not.toHaveBeenCalled();
+      fireEvent.click(screen.getByRole("button", { name: "Start game" }));
+      expect(onStart).toHaveBeenCalledExactlyOnceWith({
+        ...BASE,
+        difficulty: value,
+      });
     },
   );
 
   it("defaults the select to All when difficulty is unset", () => {
     render(
       <GameSettings
+        mode="open-answer"
         onClose={vi.fn()}
         settings={{ ...BASE, difficulty: undefined }}
-        onChange={vi.fn()}
+        onStart={vi.fn()}
       />,
     );
     expect(

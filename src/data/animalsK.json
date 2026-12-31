@@ -6,16 +6,11 @@
     "animalClass": "Mammal",
     "species": "Marsupial",
     "description": [
-      "These large marsupials from Australia are known for hopping on powerful hind legs and carrying young in a pouch."
+      "I hop across Australia on powerful back legs. Mothers carry their babies in a pouch."
     ],
     "habitat": ["Grasslands", "Woodlands"],
     "difficulty": "Easy",
-    "food": ["Grasses", "Leaves"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1575699914911-0027c7b95fb6?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a2FuZ2Fyb298ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Grasses", "Leaves"]
   },
   {
     "id": "k-2",
@@ -24,16 +19,11 @@
     "animalClass": "Mammal",
     "species": "Marsupial",
     "description": [
-      "These marsupials, native to Australia, feed predominantly on eucalyptus leaves."
+      "I’m a furry tree climber with round ears and a big dark nose. I eat eucalyptus leaves."
     ],
     "habitat": ["Eucalyptus forests"],
     "difficulty": "Easy",
-    "food": ["Eucalyptus leaves"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1664302956815-2a270ad7a9b1?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8S29hbGF8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Eucalyptus leaves"]
   },
   {
     "id": "k-3",
@@ -42,16 +32,11 @@
     "animalClass": "Mammal",
     "species": "Antelope",
     "description": [
-      "This four-legged mammal has impressive spiral horns and is native to African woodlands and savannas."
+      "I have thin white stripes on my sides. The males grow long, twisting horns."
     ],
     "habitat": ["Woodlands", "Savanna"],
     "difficulty": "Medium",
-    "food": ["Leaves", "Shoots"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1527644702050-c947a80cdf38?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8a3VkdXxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Leaves", "Shoots"]
   },
   {
     "id": "k-4",
@@ -60,16 +45,11 @@
     "animalClass": "Bird",
     "species": "Kingfisher",
     "description": [
-      "These small, colourful birds are often associated with water, diving to catch fish with their sharp bills."
+      "I’m a bird with a long, sharp bill. Many of my relatives dive into water for fish."
     ],
     "habitat": ["Rivers", "Lakes", "Coastal areas"],
     "difficulty": "Medium",
-    "food": ["Fish", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1444464666168-49d633b86797?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a2luZ2Zpc2hlcnxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Invertebrates"]
   },
   {
     "id": "k-5",
@@ -78,15 +58,10 @@
     "animalClass": "Bird",
     "species": "Bird of prey",
     "description": [
-      "These birds are small falcons noted for hovering while hunting small mammals and insects in open country."
+      "I’m a small bird of prey. I can hover above a field while I look for mice."
     ],
     "habitat": ["Grasslands", "Open country"],
     "difficulty": "Medium",
-    "food": ["Small mammals", "Insects"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1509641402296-b7f020ccf694?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a2VzdHJlbHxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Small mammals", "Insects"]
   }
 ]

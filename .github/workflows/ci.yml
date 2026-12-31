@@ -4,7 +4,7 @@ on:
   push:
     branches: [development, master]
   pull_request:
-    branches: [development]
+    branches: [development, master]
 
 jobs:
   verify:
@@ -26,8 +26,8 @@ jobs:
       - name: Lint
         run: pnpm run lint
 
-      - name: Type check
-        run: pnpm exec tsc -b
+      - name: Verify media and build
+        run: pnpm run build
 
       - name: Tests
         run: pnpm test

@@ -37,7 +37,8 @@ describe("Field guide", () => {
     ).toBeEnabled();
     click("Field guide");
     expect(screen.getByRole("heading", { name: "Wolf" })).toBeVisible();
-    expect(screen.getByRole("link", { name: "Games" })).toHaveAttribute(
+    const nav = within(screen.getByRole("navigation", { name: "Main" }));
+    expect(nav.getByRole("link", { name: "Games" })).toHaveAttribute(
       "href",
       "#games",
     );
@@ -56,7 +57,14 @@ describe("Field guide", () => {
     }
     play("Give me a hint");
     expect(quiz.getByRole("status")).toHaveTextContent(animal.description);
+    const wrong = quiz.getByRole("button", { name: animal.otherNames[0] });
+    wrong.focus();
     play(animal.otherNames[0]);
+    expect(wrong).toBeDisabled();
+    expect(quiz.getByRole("group")).toContainElement(
+      document.activeElement as HTMLElement,
+    );
+    expect(wrong).not.toHaveFocus();
     expect(quiz.getByText("Try again!")).toBeVisible();
     play(animal.name);
     play("Try Hangman");
@@ -86,19 +94,21 @@ describe("Field guide", () => {
     expect(screen.getByText(/Keeping paths open/)).toBeVisible();
   });
 
-  it("keeps optional settings in place and disables controls that do not apply", () => {
+  it("disables blur for written clues and discards changes when settings close", () => {
     render(<App />);
     click("Quiz me");
     expect(screen.queryByRole("slider")).toBeNull();
-    click("Game settings");
+    click(/^Multiple Choice/);
     const blur = screen.getByRole("slider", { name: "Image blur" });
     expect(blur).toBeEnabled();
     fireEvent.click(screen.getByLabelText(/Use written clues/));
     expect(blur).toBeDisabled();
-    click("Done");
+    click("Close settings");
     expect(screen.queryByRole("dialog")).toBeNull();
-    click("Game settings");
-    expect(screen.getByRole("slider")).toBeDisabled();
+    expect(screen.getByRole("heading", { name: "Pick a game!" })).toBeVisible();
+    click(/^Multiple Choice/);
+    expect(screen.getByLabelText(/Use written clues/)).not.toBeChecked();
+    expect(screen.getByRole("slider")).toBeEnabled();
   });
 });
 

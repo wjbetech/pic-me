@@ -6,19 +6,11 @@
     "animalClass": "Mammal",
     "species": "Elephant",
     "description": [
-      "This is the largest land animal on Earth. Look for big ears, tusks and a long trunk."
+      "I’m the biggest animal on land. I have huge ears and a long trunk for picking things up."
     ],
     "habitat": ["Savannah", "Forest", "Bush"],
     "difficulty": "Medium",
-    "food": ["Grass", "Fruits", "Bark", "Roots"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1661831251016-903397d3fe4f?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Grass", "Fruits", "Bark", "Roots"]
   },
   {
     "id": "e-2",
@@ -27,16 +19,11 @@
     "animalClass": "Bird",
     "species": "Bird of Prey",
     "description": [
-      "This large bird of prey is native to and symbolic of North America, recognized by its white head and tail."
+      "I’m a bird of prey with a white head and tail as an adult. I’m a symbol of the USA."
     ],
     "habitat": ["Coastal areas", "Rivers", "Lakes"],
     "difficulty": "Medium",
-    "food": ["Fish", "Birds", "Carrion"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1557401620-67270b61ea82?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Birds", "Carrion"]
   },
   {
     "id": "e-3",
@@ -45,19 +32,11 @@
     "animalClass": "Fish",
     "species": "Eel",
     "description": [
-      "These elongated marine animals are often found in crevices on reefs and rocky substrates."
+      "I’m a fish shaped like a snake. Look for my head peeking out of a gap in a reef."
     ],
     "habitat": ["Reefs", "Rocky crevices", "Coastal waters"],
     "difficulty": "Medium",
-    "food": ["Fish", "Crustaceans"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1559897202-7fc939ce9db2?q=80&w=1095&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1540253236931-2a77e060b434?q=80&w=1132&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Crustaceans"]
   },
   {
     "id": "e-4",
@@ -66,16 +45,11 @@
     "animalClass": "Bird",
     "species": "Flightless bird",
     "description": [
-      "This large, flightless bird is native to Australia, with long legs adapted for running."
+      "I’m a tall Australian bird with shaggy feathers. I can run fast but I can’t fly."
     ],
     "habitat": ["Grasslands", "Savannah", "Open woodlands"],
     "difficulty": "Easy",
-    "food": ["Seeds", "Fruits", "Insects"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1568540354748-376bef465a9d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Seeds", "Fruits", "Insects"]
   },
   {
     "id": "e-5",
@@ -84,34 +58,24 @@
     "animalClass": "Mammal",
     "species": "Antelope",
     "description": [
-      "This large, African member of the antelopes is known for its spiral horns and grazing habits."
+      "I’m a huge African plant eater with twisted horns and a loose fold of skin under my neck."
     ],
     "habitat": ["Savannas", "Woodlands", "Grasslands"],
     "difficulty": "Hard",
-    "food": ["Grasses", "Leaves", "Shrubs"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1730545093403-f0ced636f4fe?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Grasses", "Leaves", "Shrubs"]
   },
   {
     "id": "e-6",
     "commonName": "Elk",
     "animalClass": "Mammal",
     "species": "Cervid",
-    "latinName": "Deer",
+    "latinName": "Cervus canadensis",
     "description": [
-      "These large deer-like animals are found in North America and eastern Asia, noted for their seasonal rutting calls."
+      "I live in herds. In fall, males with huge antlers make a high call like a bugle."
     ],
     "habitat": ["Forests", "Meadows", "Mountains"],
     "difficulty": "Medium",
-    "food": ["Grasses", "Shrubs", "Leaves"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1557283380-6571c78f5be9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Grasses", "Shrubs", "Leaves"]
   },
   {
     "id": "e-7",
@@ -120,15 +84,10 @@
     "animalClass": "Bird",
     "species": "Heron",
     "description": [
-      "This large heron-like bird has a long neck and legs, often seen wading in shallow water hunting fish."
+      "I’m a tall, snowy bird with black legs. I bend my neck into an S to catch fish."
     ],
     "habitat": ["Wetlands", "Shorelines", "Marshes"],
     "difficulty": "Hard",
-    "food": ["Fish", "Amphibians", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1614522444971-3111254e71b9?q=80&w=1233&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Amphibians", "Invertebrates"]
   }
 ]

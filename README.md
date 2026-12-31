@@ -1,34 +1,36 @@
 # pic-me
 
-A client-only web game for learning animal names: see a photo, name the animal. Three modes — **Multiple Choice**, **Hangman**, and **Open Answer** — over a static dataset of 122 animals (A–Z). Built for equal use on desktop and mobile browsers.
+A free wildlife Field Guide for families and classrooms. Explore the animal library, practice recognition and spelling in three games, and try a conservation project. No sign-up is required.
 
-## Tech stack
+React 19, TypeScript, Vite, Tailwind CSS and daisyUI. The app runs in the browser with local photos and browser storage. Sharp is a development dependency for maintaining and validating media.
 
-React 19 · TypeScript (strict) · Vite 7 · Tailwind CSS v4 + daisyUI 5 · zustand · framer-motion
+## Development
 
-No backend: all data is static JSON (`src/data/`), all persistence is browser storage.
+Use Node 22.13+ and the pnpm version pinned in `package.json`.
 
-## Getting started
-
-```bash
-npm install
-npm run dev       # dev server with HMR
-npm run build     # type-check (tsc -b) + production build
-npm run preview   # serve the production build
-npm run lint
+```sh
+pnpm install --frozen-lockfile
+pnpm run dev
+pnpm run lint
+pnpm test
+pnpm run build
+pnpm run preview
 ```
 
-> Windows/PowerShell note: if `npm` is blocked by execution policy, use `npm.cmd`.
+| Path | Activity |
+|---|---|
+| `/` | Field Guide, Quick quiz and game selector |
+| `/animals` | Explore animals by name, habitat, food or group, then play a quiz with the results |
+| `/help-wildlife` | Conservation challenges and printable projects |
+| `/adults` | For adults, with family and classroom plans and a field notes worksheet |
+| `/credits` | Searchable photo credits, sources and browser storage details |
 
 ## Documentation
 
-| Document | Purpose |
-|---|---|
-| [`docs/HANDOFF.md`](docs/HANDOFF.md) | **Authoritative engineering brief**: current architecture, persistence model, known debt, phased roadmap, acceptance criteria |
-| [`docs/TODO.md`](docs/TODO.md) | Active work checklist (mapped to roadmap phases) |
-| [`docs/MILESTONES.md`](docs/MILESTONES.md) | Append-only log of completed milestones |
-| [`src/data/appendix.md`](src/data/appendix.md) | Animal images flagged for quality improvement |
+- [Learning activities and release checklist](docs/FREE-LAUNCH.md)
+- [Family and classroom playtest](docs/PLAYTEST.md)
+- [Adding animals and reviewing photo licences](docs/MEDIA.md)
+- [Domain terms](CONTEXT.md)
+- The [earlier engineering handoff](docs/HANDOFF.md), [checklist](docs/TODO.md) and [milestones](docs/MILESTONES.md) describe older releases. Use the release checklist and media guide above for the current Field Guide.
 
-## Deployment
-
-Hosted on [Vercel](https://vercel.com) with zero-config Vite detection.
+Vercel uses the Vite build and [route rewrites and response headers](vercel.json). Production builds include an offline media audit. The online source review is a separate maintainer command.

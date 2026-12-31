@@ -17,8 +17,9 @@ export interface Animal {
   habitat: string[];
   difficulty: "Easy" | "Medium" | "Hard";
   food: string[];
-  images: {
+  images?: {
     url: string;
     thumb?: string;
+    showClue?: boolean;
   }[];
 }

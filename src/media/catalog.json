@@ -1,0 +1,2441 @@
+[
+  {
+    "animalId": "a-1",
+    "file": "game/a-1-235185637.webp",
+    "sha256": "ed289105f559a74c69e81158d36d3c4196bab61fd22210113bc351999092e834",
+    "source": "https://www.inaturalist.org/photos/235185637",
+    "contributor": "n_armstrong",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 137680655,
+      "taxon": "Antidorcas marsupialis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/235185637/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/a-1-235185637.webp",
+      "sha256": "5cadc422084b3e6219683614e7f52fcb5bc0ddf1dcafd13a28e381afbc15d1fe"
+    }
+  },
+  {
+    "animalId": "a-2",
+    "file": "game/a-2-175359469.webp",
+    "sha256": "a063d1c1cc00df668afc332ce650e261c257a9f5a55bbfd2cec06caf0a550547",
+    "source": "https://www.inaturalist.org/photos/175359469",
+    "contributor": "kellyabram",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 104628643,
+      "taxon": "Orycteropus afer",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/175359469/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/a-2-175359469.webp",
+      "sha256": "8c79e95acb4ae25b5818a0687133ac911d1a8d15afdbf794efdb4fb44061414d"
+    }
+  },
+  {
+    "animalId": "a-3",
+    "file": "game/a-3-462443958.webp",
+    "sha256": "027a20975c066410ff33b593195d347ff615cfd25d7d02545f2085ffb8c130cd",
+    "source": "https://www.inaturalist.org/photos/462443958",
+    "contributor": "damienxw",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 257762370,
+      "taxon": "Phoebastria immutabilis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/462443958/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/a-3-462443958.webp",
+      "sha256": "696c2b879cc0cc2d9d6abb822a25ad7e22af4b9fc44efd2adb8c06022cf803a9"
+    }
+  },
+  {
+    "animalId": "a-4",
+    "file": "game/a-4-345267533.webp",
+    "sha256": "fe5ef5f24330b08f08420ba372a3cb34159bf307f6dfe262f9ab14a128ad6c8e",
+    "source": "https://www.inaturalist.org/photos/345267533",
+    "contributor": "hllrnnr",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 196154657,
+      "taxon": "Alligator mississippiensis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/345267533/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/a-4-345267533.webp",
+      "sha256": "332ec9c7796fad2f4a4920098e27d9b00c7d953b690b2a546d89c38aaca7d217"
+    }
+  },
+  {
+    "animalId": "a-5",
+    "file": "game/a-5-429529718.webp",
+    "sha256": "b33dd2df2f3f8f7333f9268ad6b0c103bbea23f77ca737e40d167a16ff814270",
+    "source": "https://www.inaturalist.org/photos/429529718",
+    "contributor": "ninawenoli",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 241039727,
+      "taxon": "Eunectes murinus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/429529718/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/a-5-429529718.webp",
+      "sha256": "ca5184fd72843155207015b099ad28a54d9d0cb2a1441bf478d47cb7c931462e"
+    }
+  },
+  {
+    "animalId": "a-6",
+    "file": "game/a-6-436655911.webp",
+    "sha256": "a0b829960a0e4581c4aafcdb52cd1ef2571ce39375dfc064ff5205537cec7a8f",
+    "source": "https://www.inaturalist.org/photos/436655911",
+    "contributor": "hhulsberg",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 244765920,
+      "taxon": "Dasypus novemcinctus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/436655911/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/a-6-436655911.webp",
+      "sha256": "b7f433cd4b5cea681a1c1a3f69c38fb8885e4e0c6fde7a8f673d53d4554ddb02"
+    }
+  },
+  {
+    "animalId": "a-7",
+    "file": "game/a-7-w128953831.webp",
+    "sha256": "adf571508195ad734a3c71121dd4824f90a290e762443e3de7623f758b72e255",
+    "source": "https://commons.wikimedia.org/wiki/File:Tierpark_Hellabrunn_08.jpg",
+    "title": "Tierpark Hellabrunn 08.jpg",
+    "contributor": "Edelmauswaldgeist",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-31",
+    "evidence": {
+      "commonsPage": 128953831,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tierpark_Hellabrunn_08.jpg",
+      "fileRevision": "d0590e25ca1b1b74a2244020b5049aad48891309",
+      "photoLicense": "CC0",
+      "artist": "Edelmauswaldgeist",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "thumbnail": {
+      "file": "thumbs/a-7-w128953831.webp",
+      "sha256": "41c4a9e2821b44ae3caff1e0be02f18d4e117b22d477e955b00960a2d7385e20"
+    }
+  },
+  {
+    "animalId": "b-1",
+    "file": "game/b-1-297923496.webp",
+    "sha256": "df2820ac1bdd93ce3ed31cfd553af9a66acbc68bcd0f9ee7b079b4debb325345",
+    "source": "https://www.inaturalist.org/photos/297923496",
+    "contributor": "k-simpkins",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 171672860,
+      "taxon": "Bos bison bison",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/297923496/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/b-1-297923496.webp",
+      "sha256": "0219676eb54e3f08adf5f17b43dbb95909d7d40d30536921832bee51f49821c7"
+    }
+  },
+  {
+    "animalId": "b-2",
+    "file": "game/b-2-271231937.webp",
+    "sha256": "899aa9b7c0f3b9b0dba7cc610789af0acf3e456d6c232f6c9e89e1d8cae488c8",
+    "source": "https://www.inaturalist.org/photos/271231937",
+    "contributor": "ellyne",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 156836639,
+      "taxon": "Taxidea taxus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/271231937/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/b-2-271231937.webp",
+      "sha256": "c665e647dee69e4a535b01fbd72a0034bb11e679855863dcf87bd8e42674a2e8"
+    }
+  },
+  {
+    "animalId": "b-3",
+    "file": "game/b-3-127629706.webp",
+    "sha256": "2b8189cc7f81509bd57728c2a815421d9526951c9372d836ede6222049c54987",
+    "source": "https://www.inaturalist.org/photos/127629706",
+    "contributor": "baldcoot",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 78014328,
+      "taxon": "Papio ursinus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/127629706/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/b-3-127629706.webp",
+      "sha256": "deeea5c54d702a94cfcac11298898969b329af2cfc799b6e290c4fac46d24dad"
+    }
+  },
+  {
+    "animalId": "b-4",
+    "file": "game/b-4-336686616.webp",
+    "sha256": "adf001778351de9a16483da40abfdae3b4c45e329269dcd48366461724832a7f",
+    "source": "https://www.inaturalist.org/photos/336686616",
+    "contributor": "jeanpaulboerekamps",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 191860745,
+      "taxon": "Sphyraena qenie",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/336686616/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/b-4-336686616.webp",
+      "sha256": "828e44fc73089e0e855fa11f6deb8decc5626db6c582190168d5581f548df63a"
+    }
+  },
+  {
+    "animalId": "b-5",
+    "file": "game/b-5-304705158.webp",
+    "sha256": "87f4e5b4a624ec2b528724d269137a69b6ae86ab24353262bef96e322f6f0ff4",
+    "source": "https://www.inaturalist.org/photos/304705158",
+    "contributor": "silverbird",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 175335774,
+      "taxon": "Pteropus poliocephalus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/304705158/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/b-5-304705158.webp",
+      "sha256": "a9a303cad65b920ac9bc69392ea21cc8eb95742ab7a3e1514757a369ae0b7dcf"
+    }
+  },
+  {
+    "animalId": "b-6",
+    "file": "game/b-6-676351847.webp",
+    "sha256": "f19d4ee3020a7c98e8b1bb381f6e28aaa6a3fe65816e22495aabbb7d2f8092d5",
+    "source": "https://www.inaturalist.org/photos/676351847",
+    "contributor": "ben142",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 370232835,
+      "taxon": "Castor canadensis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/676351847/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/b-6-676351847.webp",
+      "sha256": "545938d4263d45543cd0b07231e2f26c56d397811a69e15737b68b6bbab9f048"
+    }
+  },
+  {
+    "animalId": "c-1",
+    "file": "game/c-1-235001414.webp",
+    "sha256": "6ba8eb622999b2d7b9d2a8943f434d00ba19d7330d861bdbec403354fae100e5",
+    "source": "https://www.inaturalist.org/photos/235001414",
+    "contributor": "paulomascaretti",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 137581633,
+      "taxon": "Hydrochoerus hydrochaeris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/235001414/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/c-1-235001414.webp",
+      "sha256": "ee3a953a42fd2a7ede2d7bdf5d9af10e5746fb62d996eca4763deb016f030d94"
+    }
+  },
+  {
+    "animalId": "c-2",
+    "file": "game/c-2-619620485.webp",
+    "sha256": "86376e85c6fd0f9622c49a2a8ee2a80e4c1d93db974a17eec859c2a0cf1c1c15",
+    "source": "https://www.inaturalist.org/photos/619620485",
+    "contributor": "arthurbitarmarinhocolares",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 340485531,
+      "taxon": "Caiman crocodilus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/619620485/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/c-2-619620485.webp",
+      "sha256": "258d964050e50715efc01411bdfafb4f5c903af04287ac2349b95a6348c5cac7"
+    }
+  },
+  {
+    "animalId": "c-3",
+    "file": "guide/cheetah.webp",
+    "sha256": "9e35aee38a7600635a26eedc6fa9c45bc87939ce42b4f17f0aa23e82862bbcf3",
+    "thumbnail": {
+      "file": "thumbs/cheetah.webp",
+      "sha256": "8e45656e114b7e02d097d019f2071513652d7a7b2412b13772893d7096c0fc6d"
+    },
+    "source": "https://unsplash.com/photos/cheetah-on-grass-field-bcJUbYd5gTo",
+    "contributor": "David Groves",
+    "license": "Unsplash",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "original": "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6",
+      "photoLicense": "Free to use under the Unsplash License"
+    }
+  },
+  {
+    "animalId": "c-4",
+    "file": "game/c-4-97401013.webp",
+    "sha256": "f1ede7bf286b3912c3b2a0f64d701c573a57566db91462b1681a5324200fcd64",
+    "source": "https://www.inaturalist.org/photos/97401013",
+    "contributor": "glennberry",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 60898381,
+      "taxon": "Antigone canadensis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97401013/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/c-4-97401013.webp",
+      "sha256": "25ac0d0e20111c645f88381bc950ecbe5a4cbb05815e27ef927c890b2a40056b"
+    }
+  },
+  {
+    "animalId": "c-5",
+    "file": "game/c-5-228578274.webp",
+    "sha256": "258366eb49e6a945daff9d8e592e0dc3b363f49f61164dde15adde098790b096",
+    "source": "https://www.inaturalist.org/photos/228578274",
+    "contributor": "radrat",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 134128250,
+      "taxon": "Canis latrans",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/228578274/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/c-5-228578274.webp",
+      "sha256": "b0f8a908dff3190c289e3b3d1b46f3dbd96ff9c5815f7c62fdc4c226c275f3f4"
+    }
+  },
+  {
+    "animalId": "c-6",
+    "file": "game/c-6-19932165.webp",
+    "sha256": "30825e2ef4df196b438863fcd5d911297eae4ec3144a6b63d371747a2708cef5",
+    "source": "https://www.inaturalist.org/photos/19932165",
+    "contributor": "daniel_e",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 13557151,
+      "taxon": "Limulus polyphemus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/19932165/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/c-6-19932165.webp",
+      "sha256": "0ce64b275ba041749c953d98ab37de9151d4e929839e2e653ac31cefec0ee570"
+    }
+  },
+  {
+    "animalId": "d-1",
+    "file": "game/d-1-3054526.webp",
+    "sha256": "1b98c8e4988dbec67e46a4bec0269ef8b184416f23d33ddecd3ddfc90c9066ad",
+    "source": "https://www.inaturalist.org/photos/3054526",
+    "contributor": "kpmcfarland",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 2710551,
+      "taxon": "Odocoileus virginianus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3054526/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/d-1-3054526.webp",
+      "sha256": "70bec32af42784e87d150fc488faf7e2d8164de23064ffdbb06d00a46d806150"
+    }
+  },
+  {
+    "animalId": "d-2",
+    "file": "game/d-2-268666852.webp",
+    "sha256": "41799ab7e8811286592a1a9a27069fa74998c028be02f8fa6c00fafcb5408d22",
+    "source": "https://www.inaturalist.org/photos/268666852",
+    "contributor": "stevestevens",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 155425521,
+      "taxon": "Tursiops truncatus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268666852/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/d-2-268666852.webp",
+      "sha256": "d4a924c6e5d8b075811a7992c83e89a31337d8edfb6e219d65dfafc1d9b0a625"
+    }
+  },
+  {
+    "animalId": "d-3",
+    "file": "game/d-3-147321172.webp",
+    "sha256": "abb460c196aa1379c2ccc1fa310a1dd512dccc3b7195092cb9b524309bdc01b9",
+    "source": "https://www.inaturalist.org/photos/147321172",
+    "contributor": "rich_fuller",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 89225693,
+      "taxon": "Canis familiaris dingo",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/147321172/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/d-3-147321172.webp",
+      "sha256": "aefdfe6e6da02d6cbfd8469d824f5587f28ce5c616ff1e8cc337f948502d1109"
+    }
+  },
+  {
+    "animalId": "d-4",
+    "file": "game/d-4-188073686.webp",
+    "sha256": "84c9328978d270e088481fb0f6b3a969aa67cd78f15185d2badec6ef5c88b6ac",
+    "source": "https://www.inaturalist.org/photos/188073686",
+    "contributor": "heymana77",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 111410934,
+      "taxon": "Equus asinus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/188073686/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/d-4-188073686.webp",
+      "sha256": "6a4f8583066dff5f67cd85cbcdb7b326fecb7225bcfb29f1beab95552f82ef90"
+    }
+  },
+  {
+    "animalId": "d-5",
+    "file": "game/d-5-613262540.webp",
+    "sha256": "64f0e43b07dd0d9f5d40342a317181e1e2e68473006490add43c3d86663b3f22",
+    "source": "https://www.inaturalist.org/photos/613262540",
+    "contributor": "dr_tugo",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 337362118,
+      "taxon": "Marmaronetta angustirostris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613262540/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/d-5-613262540.webp",
+      "sha256": "8f063332899689c84e17cde5e8d04220a9dd6dec4bd20fb6d4b094d4b39f0b43"
+    }
+  },
+  {
+    "animalId": "d-6",
+    "file": "game/d-6-113007301.webp",
+    "sha256": "d16f0ec8b983b83a7b0a4eb907542b3d1618f41437b1f858dd25452047830b0b",
+    "source": "https://www.inaturalist.org/photos/113007301",
+    "contributor": "sushantmore",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 69622136,
+      "taxon": "Cuon alpinus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113007301/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/d-6-113007301.webp",
+      "sha256": "a26410c4a0de00a0f45c4803d90f2050859693e5665cfcbd2d4a6a1624270f48"
+    }
+  },
+  {
+    "animalId": "e-1",
+    "file": "game/e-1-12142906.webp",
+    "sha256": "494e27fcd738567937b7a062aa9cd558299a7eb82fa10089a6e2eb14dc66b990",
+    "source": "https://www.inaturalist.org/photos/12142906",
+    "contributor": "simontonge",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 9007458,
+      "taxon": "Loxodonta africana",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12142906/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/e-1-12142906.webp",
+      "sha256": "2ceecf7027c4cc181352ad6a1053b6dad6ba9c177e07b59b0f46578d64ae1b03"
+    }
+  },
+  {
+    "animalId": "e-2",
+    "file": "game/e-2-449683275.webp",
+    "sha256": "566a9ae911748b1159263d544b4ccfcd800244fb49da6420129e08884468b569",
+    "source": "https://www.inaturalist.org/photos/449683275",
+    "contributor": "russnamitz",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 251330810,
+      "taxon": "Haliaeetus leucocephalus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/449683275/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/e-2-449683275.webp",
+      "sha256": "b95f9fd470d499d2aa830bb513be6e465c423eaa9fa263c769a41a539cb158c5"
+    }
+  },
+  {
+    "animalId": "e-3",
+    "file": "game/e-3-758342286.webp",
+    "sha256": "07150f2c1294fa6d3ab66bdf511803ee810b5b3786c2769289037e0dd46c2f51",
+    "source": "https://www.inaturalist.org/photos/758342286",
+    "contributor": "flatwaterchris",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 412160483,
+      "taxon": "Gymnothorax funebris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/758342286/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/e-3-758342286.webp",
+      "sha256": "b2c06a932d80ae7394f9c3e9bccdfab7ad93f9119bdf874a0e9ce316ef311bda"
+    }
+  },
+  {
+    "animalId": "e-4",
+    "file": "game/e-4-193459799.webp",
+    "sha256": "fd0f46f1519b14101ff52eba8d427173e4a021707f8c35ef697f85662562309f",
+    "source": "https://www.inaturalist.org/photos/193459799",
+    "contributor": "bethlea_bell",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 114568495,
+      "taxon": "Dromaius novaehollandiae",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/193459799/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/e-4-193459799.webp",
+      "sha256": "9a7eb414c33df10f3b720f8100a7d737232e97ac25afa77204d4de64e8d3eddb"
+    }
+  },
+  {
+    "animalId": "e-5",
+    "file": "game/e-5-30025591.webp",
+    "sha256": "9368301da7d5a9c473ed052fcb0f3bcb85bef762529fa02f5bea57f043e2f0c3",
+    "source": "https://www.inaturalist.org/photos/30025591",
+    "contributor": "diegocarau",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 19511062,
+      "taxon": "Tragelaphus oryx pattersonianus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30025591/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/e-5-30025591.webp",
+      "sha256": "47c08d16614c2b0aa0a31ff4702f06672626f6852420baf7c8fe9708129d5753"
+    }
+  },
+  {
+    "animalId": "e-6",
+    "file": "game/e-6-752055466.webp",
+    "sha256": "8f2414b1066d5e6a86e925fb8679267e23b471e7712ef6bb2a0b92308e7b9d2d",
+    "source": "https://www.inaturalist.org/photos/752055466",
+    "contributor": "adamdh",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 409065868,
+      "taxon": "Cervus canadensis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/752055466/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/e-6-752055466.webp",
+      "sha256": "6c100aa1b0f977dbe7eee24943cb61670173b2e00f14b7445806799ad621e1de"
+    }
+  },
+  {
+    "animalId": "e-7",
+    "file": "game/e-7-710058595.webp",
+    "sha256": "423a2d5307136f73fa06cc8ae2f4ae96b46907787fb4c322c1a8bdd1d7480138",
+    "source": "https://www.inaturalist.org/photos/710058595",
+    "contributor": "ben142",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 387745480,
+      "taxon": "Ardea alba",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/710058595/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/e-7-710058595.webp",
+      "sha256": "56f7168fbf4581ecac08fdcf703c187b89fea3f657bc880f0176fefeeee72de7"
+    }
+  },
+  {
+    "animalId": "f-1",
+    "file": "guide/arctic-fox.webp",
+    "sha256": "6b5fe06fbcebb981d71b6271fe3c46531210453ab7bf50e9c9b52a1b760b2cc3",
+    "thumbnail": {
+      "file": "thumbs/arctic-fox.webp",
+      "sha256": "6a750fc8d3dbd96a24fd86c22ad65059c7324c3a42557ca175c90d134b83b666"
+    },
+    "source": "https://unsplash.com/photos/snow-fox-on-snowfield-NBvcQRdRSeQ",
+    "contributor": "Jonatan Pie",
+    "license": "Unsplash",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "original": "https://images.unsplash.com/photo-1484312152213-d713e8b7c053",
+      "photoLicense": "Free to use under the Unsplash License"
+    }
+  },
+  {
+    "animalId": "f-2",
+    "file": "game/f-2-176182589.webp",
+    "sha256": "ad8de81f6fae81df2732b801a881b5c662df2d0b7dd4dd7ace2aa454ad89c627",
+    "source": "https://www.inaturalist.org/photos/176182589",
+    "contributor": "beewonder",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 105058408,
+      "taxon": "Lithobates catesbeianus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/176182589/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/f-2-176182589.webp",
+      "sha256": "903e7eaa5ec02fdbcd53780ab9c37f0c0720fe0359161c64be8bdd15ad1839b6"
+    }
+  },
+  {
+    "animalId": "f-3",
+    "file": "game/f-3-722790411.webp",
+    "sha256": "fe3a6cfdf6ec36553ec9f38996fad5d82aa2e18861a2ba38345cf3e421c903bd",
+    "source": "https://www.inaturalist.org/photos/722790411",
+    "contributor": "aparrot1",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 394274362,
+      "taxon": "Phoenicopterus roseus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/722790411/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/f-3-722790411.webp",
+      "sha256": "5610783503a82652f23531debec0b0159c1b635a43b6054744111b71302594ee"
+    }
+  },
+  {
+    "animalId": "f-4",
+    "file": "game/f-4-475448289.webp",
+    "sha256": "e9e806a318d1194da06b3f5b4432f8da46ec0e56e1dfe258313d427571ee625b",
+    "source": "https://www.inaturalist.org/photos/475448289",
+    "contributor": "stevestevens",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 264758200,
+      "taxon": "Falco peregrinus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/475448289/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/f-4-475448289.webp",
+      "sha256": "7a6a0bec7cbf167aafc6db6a357654f6f69e815cd94f680238146517e076ff14"
+    }
+  },
+  {
+    "animalId": "f-5",
+    "file": "game/f-5-w67221711.webp",
+    "sha256": "98d673d3edb4628e050ec452ffa91ea02c6224243ed24bbe5009293ac31eb122",
+    "source": "https://commons.wikimedia.org/wiki/File:Fossa_(19494129762).jpg",
+    "title": "Fossa (19494129762).jpg",
+    "contributor": "Mathias Appel",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "commonsPage": 67221711,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Fossa_%2819494129762%29.jpg",
+      "fileRevision": "2ad0f46846cdca32935c8419ff4435d2f0139832",
+      "photoLicense": "CC0",
+      "artist": "Mathias Appel",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "thumbnail": {
+      "file": "thumbs/f-5-w67221711.webp",
+      "sha256": "756e6fc13edebba386026ec59ab9007449f784b92d3d873b69f98e1041a38fd3"
+    }
+  },
+  {
+    "animalId": "f-7",
+    "file": "game/f-7-724158100.webp",
+    "sha256": "0b6ce15eab8503a87e769dc82483a582fa630458bb9dafade1ceb6b2d0971ab9",
+    "source": "https://www.inaturalist.org/photos/724158100",
+    "contributor": "steffen_burkhardt",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 394970566,
+      "taxon": "Platichthys flesus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/724158100/large.jpg"
+    },
+    "showClue": true,
+    "thumbnail": {
+      "file": "thumbs/f-7-724158100.webp",
+      "sha256": "6c5d684f5951cc7bdc5f3b498e021915c80e3ae3d44bfea51e457e33ccfdb2ff"
+    }
+  },
+  {
+    "animalId": "f-8",
+    "file": "game/f-8-143263456.webp",
+    "sha256": "03f111ea06d10f13adee73293f1567959ba2391a884ed460fbc97cdea4034a73",
+    "source": "https://www.inaturalist.org/photos/143263456",
+    "contributor": "dziakj1",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 86914289,
+      "taxon": "Photinus pyralis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/143263456/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/f-8-143263456.webp",
+      "sha256": "6c5ad125ab925fa54e532075b7264b78365009b5244c950e3718dfd719150a9d"
+    }
+  },
+  {
+    "animalId": "g-1",
+    "file": "game/g-1-110379206.webp",
+    "sha256": "3feaf092606618bbdd62a575afb45883de67b1972d177af68dfafc034c48c14a",
+    "source": "https://www.inaturalist.org/photos/110379206",
+    "contributor": "jeanpaulboerekamps",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 68205321,
+      "taxon": "Giraffa tippelskirchi tippelskirchi",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/110379206/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/g-1-110379206.webp",
+      "sha256": "b58229e826412232a3218dda225cc0b4be47a057f755fd08f4cf8fee66fe3100"
+    }
+  },
+  {
+    "animalId": "g-2",
+    "file": "game/g-2-705715366.webp",
+    "sha256": "0a456e3ecec1197007d149bd8b6a74071140e2d2ec7bbb0e9ba869efdcc6c6b2",
+    "source": "https://www.inaturalist.org/photos/705715366",
+    "contributor": "aparrot1",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 385482795,
+      "taxon": "Gorilla beringei beringei",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/705715366/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/g-2-705715366.webp",
+      "sha256": "1820f84746138d54c837eccbf0e6df223ed4808dbc94cb5cf43c1d2b3841b671"
+    }
+  },
+  {
+    "animalId": "g-3",
+    "file": "game/g-3-329854690.webp",
+    "sha256": "d3239c99b45ea861f77123c5bebb1c038c825655080487cc581ee0fd9d9ec7a5",
+    "source": "https://www.inaturalist.org/photos/329854690",
+    "contributor": "cuihenggang",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 188460600,
+      "taxon": "Eudorcas thomsonii",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/329854690/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/g-3-329854690.webp",
+      "sha256": "113448c82341625ff11c884f62d6cf439ae50474140c9dccccf065a0378fd210"
+    }
+  },
+  {
+    "animalId": "g-4",
+    "file": "game/g-4-742039496.webp",
+    "sha256": "b9a03b0f0e2ce3d2cfe7e6c90afa742092deae7e51bb7f660a8a9a1c2181a600",
+    "source": "https://www.inaturalist.org/photos/742039496",
+    "contributor": "toadhunter",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 404096619,
+      "taxon": "Bonasa umbellus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/742039496/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/g-4-742039496.webp",
+      "sha256": "97691f13865e34729c20e0ac6c81864f117f8769267f23ce2a64d4d9674639af"
+    }
+  },
+  {
+    "animalId": "g-5",
+    "file": "game/g-5-776048243.webp",
+    "sha256": "4e8e8dad079c0a6732c11e1902f1562452db77c04ba56bc36e5a4b77bcf085a9",
+    "source": "https://www.inaturalist.org/photos/776048243",
+    "contributor": "mimiemove",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 420959395,
+      "taxon": "Marmota monax",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776048243/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/g-5-776048243.webp",
+      "sha256": "a81ba1eedc5b3566ea134b234090ed48e6669814367e1d0e53b60bebcf9b0077"
+    }
+  },
+  {
+    "animalId": "g-6",
+    "file": "game/g-6-238457395.webp",
+    "sha256": "e1e472233a0fdf56dbcbe94c0aa8c17a9d91ebc01f5b04345f4e63f83aaabf3a",
+    "source": "https://www.inaturalist.org/photos/238457395",
+    "contributor": "georgiasteel",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 139419346,
+      "taxon": "Gekko gecko",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/238457395/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/g-6-238457395.webp",
+      "sha256": "b21f7d1802bc6c2bc91dc827907cf45f91ec2a0c7947d4465f2c763ebba4db7b"
+    }
+  },
+  {
+    "animalId": "h-1",
+    "file": "game/h-1-192032067.webp",
+    "sha256": "9a991909a88d98f549cf1bcdfcbba4e82fa733968917cd14e3e316748f767356",
+    "source": "https://www.inaturalist.org/photos/192032067",
+    "contributor": "jacog",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 113670638,
+      "taxon": "Erinaceus europaeus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192032067/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/h-1-192032067.webp",
+      "sha256": "8247fee6b8b9627a3ff1f8a085c57b0d75763dae33f458567b85a62660c94fa8"
+    }
+  },
+  {
+    "animalId": "h-2",
+    "file": "game/h-2-303967294.webp",
+    "sha256": "a49a1b815a5cf50bf82cfeef991a69584f324e84a8afcbe8952fdb1310c4d040",
+    "source": "https://www.inaturalist.org/photos/303967294",
+    "contributor": "siobhanleachman",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 174935893,
+      "taxon": "Lepus arcticus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/303967294/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/h-2-303967294.webp",
+      "sha256": "da6a988018a0b7e8a6f47422e425c098315ba7d161ae1e629b6cfaf1ad600985"
+    }
+  },
+  {
+    "animalId": "h-3",
+    "file": "game/h-3-143749126.webp",
+    "sha256": "4b348540a92ce4bf20d5ad5d14addbe3367d4fce7660ac1e86c27a253a845645",
+    "source": "https://www.inaturalist.org/photos/143749126",
+    "contributor": "wildreturn",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 87217298,
+      "taxon": "Archilochus colubris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/143749126/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/h-3-143749126.webp",
+      "sha256": "09fdf298fd1a75a682e3c9ea194412007f531804f4ce430679dcbc6d4c6032ab"
+    }
+  },
+  {
+    "animalId": "h-4",
+    "file": "game/h-4-w160368569.webp",
+    "sha256": "d6811d0b12cce88675482d34183f795083a8b469b7ed33d24b0cae165975300e",
+    "source": "https://commons.wikimedia.org/wiki/File:Juv%C3%A9niles_de_hareng_(Clupea_harengus)_%C3%A0_70_jours_post-%C3%A9closion_(Ifremer_00614-72593_-_28688).jpg",
+    "title": "Juvéniles de hareng (Clupea harengus) à 70 jours post-éclosion (Ifremer 00614-72593 - 28688).jpg",
+    "contributor": "Olivier Dugornay / Ifremer",
+    "license": "CC-BY-4.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "commonsPage": 160368569,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/12/Juv%C3%A9niles_de_hareng_%28Clupea_harengus%29_%C3%A0_70_jours_post-%C3%A9closion_%28Ifremer_00614-72593_-_28688%29.jpg",
+      "fileRevision": "3045f5799ece9cbbc46cf128969e9fc7d161949e",
+      "photoLicense": "CC BY 4.0",
+      "artist": "Olivier Dugornay",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "showClue": true,
+    "thumbnail": {
+      "file": "thumbs/h-4-w160368569.webp",
+      "sha256": "46f2108e1f941b5b0e8f270c60d732ca6796e99b185407f9d9a0950de8fc7adf"
+    }
+  },
+  {
+    "animalId": "h-5",
+    "file": "game/h-5-771847933.webp",
+    "sha256": "d9dddd1a477305b594b1b9db5944b983bfed1798d8c6fd7bda415363290e42e9",
+    "source": "https://www.inaturalist.org/photos/771847933",
+    "contributor": "james_birdtourasia",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 418888825,
+      "taxon": "Buceros bicornis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/771847933/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/h-5-771847933.webp",
+      "sha256": "9d092bdb50a65973f2de3700e9aca9b69f6838544467965dfb56ad1b54ee443e"
+    }
+  },
+  {
+    "animalId": "h-6",
+    "file": "game/h-6-590441691.webp",
+    "sha256": "f7cbbc261a83a76f3907c31d6dbb709f773678e33636ce5913fdfe99a0960f35",
+    "source": "https://www.inaturalist.org/photos/590441691",
+    "contributor": "wildreturn",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 326050734,
+      "taxon": "Circus hudsonius",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590441691/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/h-6-590441691.webp",
+      "sha256": "2f6bfb5ca7b522e9f8342d403a7aa2cd131dcf0653b0077bb8188b9f2bd74dde"
+    }
+  },
+  {
+    "animalId": "i-1",
+    "file": "game/i-1-344851744.webp",
+    "sha256": "0041de0c0db239a63eb083f08ac6070cc4831438a7aefdd151b7f5783e911c30",
+    "source": "https://www.inaturalist.org/photos/344851744",
+    "contributor": "zygy",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 195945781,
+      "taxon": "Iguana iguana",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344851744/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/i-1-344851744.webp",
+      "sha256": "9196da284aa1fd00a1c68011f3476efcf5dc37d2abb8b49468f773bea6c85cf1"
+    }
+  },
+  {
+    "animalId": "i-2",
+    "file": "game/i-2-367090527.webp",
+    "sha256": "7212530d8fad8b74c7c13f151ed4c94606534876a5c9fa905d60f9707dcc76fc",
+    "source": "https://www.inaturalist.org/photos/367090527",
+    "contributor": "radrat",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 207525851,
+      "taxon": "Eudocimus albus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/367090527/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/i-2-367090527.webp",
+      "sha256": "7e8fe84814a7b15d81ae26f18808551eb085502129f8e498700729498ab07516"
+    }
+  },
+  {
+    "animalId": "i-4",
+    "file": "game/i-4-8944918.webp",
+    "sha256": "140bdf411073c829888b366252319de544178aa40c6672d65c777f19032f2dfc",
+    "source": "https://www.inaturalist.org/photos/8944918",
+    "contributor": "vijaybarve",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 6987383,
+      "taxon": "Indri indri",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8944918/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/i-4-8944918.webp",
+      "sha256": "f09a51e985bbd4f3a646ea7b4088f3c50cff944b39cde2df51c09117a9aeda30"
+    }
+  },
+  {
+    "animalId": "j-1",
+    "file": "game/j-1-253934412.webp",
+    "sha256": "1286b2551b7e8a7c366616d02b2a1f781f72c3913828749e2deaac01384974d3",
+    "source": "https://www.inaturalist.org/photos/253934412",
+    "contributor": "paulomascaretti",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 147561145,
+      "taxon": "Panthera onca",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/253934412/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/j-1-253934412.webp",
+      "sha256": "e74031e69f11a3c11c68a107d3af415571ce27973cd4eb8443d996c5d2ea4bfb"
+    }
+  },
+  {
+    "animalId": "j-2",
+    "file": "game/j-2-606626842.webp",
+    "sha256": "5aeba34fbfe1e4982fdf2658c8266c26da0080445f171bceed0745396fb1eb12",
+    "source": "https://www.inaturalist.org/photos/606626842",
+    "contributor": "liviu_c",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 334087579,
+      "taxon": "Garrulus glandarius",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/606626842/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/j-2-606626842.webp",
+      "sha256": "4d0d3ad83cfa47ee4d863d685a71c7715e968ad293111e870f2dc677ef4caa70"
+    }
+  },
+  {
+    "animalId": "j-3",
+    "file": "game/j-3-438215030.webp",
+    "sha256": "3928091fb34f033a96f132da5981360c4bf4845ca9fe33981c14c16ce80307f2",
+    "thumbnail": {
+      "file": "thumbs/j-3-438215030.webp",
+      "sha256": "f43e9cc6341e4704e9e29d4d32560abe51b394acdb069d57770a00ae6b5e737b"
+    },
+    "source": "https://www.inaturalist.org/photos/438215030",
+    "contributor": "m_burger",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-31",
+    "evidence": {
+      "observation": 245558785,
+      "taxon": "Scarturus euphraticus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438215030/large.jpeg"
+    }
+  },
+  {
+    "animalId": "j-4",
+    "file": "game/j-4-691696266.webp",
+    "sha256": "d269672e513cd3ea97d64b9b194ca311ec37ef408705540254a8ce85a2c6d468",
+    "source": "https://www.inaturalist.org/photos/691696266",
+    "contributor": "wilmotsenaratne",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 378210909,
+      "taxon": "Canis aureus naria",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/691696266/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/j-4-691696266.webp",
+      "sha256": "fc9e38749ed3cafdcf8d4034034efe85a8c3489bd6fd91a33c88025a1ccb79aa"
+    }
+  },
+  {
+    "animalId": "j-5",
+    "file": "game/j-5-305555419.webp",
+    "sha256": "93865ad7d63f3186dd9e922aedb366124eee5f5be1c7c3298b786f9cb6d0f779",
+    "source": "https://www.inaturalist.org/photos/305555419",
+    "contributor": "andrawaag",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 175805271,
+      "taxon": "Aurelia aurita",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/305555419/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/j-5-305555419.webp",
+      "sha256": "f325705ffe5ae71070babd89c60a24481f129f26146e5f26c56965e377ca9fbf"
+    }
+  },
+  {
+    "animalId": "k-1",
+    "file": "game/k-1-347774651.webp",
+    "sha256": "596f04524db7e8846fe28830b604fb8402d7a7ec9b40f1ce927099fa07280922",
+    "source": "https://www.inaturalist.org/photos/347774651",
+    "contributor": "ethologist",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 197453585,
+      "taxon": "Macropus giganteus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347774651/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/k-1-347774651.webp",
+      "sha256": "17c21cde913ebcf17dbc0ab7f700fbe88d83b35d03b8228169c2bdaf4ff42d9f"
+    }
+  },
+  {
+    "animalId": "k-2",
+    "file": "game/k-2-334142508.webp",
+    "sha256": "f07243058b8964c8ed304531d555aaaca7d57bf73a3c89dd4ee005e087081f15",
+    "source": "https://www.inaturalist.org/photos/334142508",
+    "contributor": "myrmecophil",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 190585782,
+      "taxon": "Phascolarctos cinereus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/334142508/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/k-2-334142508.webp",
+      "sha256": "dc325f00bfd26f32b9ec29f27947187c3650906787a7b7a8e51cde3e0423a653"
+    }
+  },
+  {
+    "animalId": "k-3",
+    "file": "game/k-3-338956933.webp",
+    "sha256": "8d4d564be041abcb7f590acbd0b077f1d342ff10bd881990c8460a36f13f1004",
+    "source": "https://www.inaturalist.org/photos/338956933",
+    "contributor": "benkeen",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 193007293,
+      "taxon": "Tragelaphus strepsiceros strepsiceros",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/338956933/large.png"
+    },
+    "thumbnail": {
+      "file": "thumbs/k-3-338956933.webp",
+      "sha256": "3837c6fdac4e0ca1cf8208ede48102cb0fc2c978653e7de01faf448a7e012115"
+    }
+  },
+  {
+    "animalId": "k-4",
+    "file": "game/k-4-750395169.webp",
+    "sha256": "66ab6ef74d7ba179a60aa9ecfad06c9ed7012fab03f64a77ba6fbe3130dee2dd",
+    "source": "https://www.inaturalist.org/photos/750395169",
+    "contributor": "peatface",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 408243779,
+      "taxon": "Alcedo atthis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/750395169/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/k-4-750395169.webp",
+      "sha256": "eed1dfa11afa64aea5479836f6495679aab0ab8870d43ef1a74b9b09e60c6d64"
+    }
+  },
+  {
+    "animalId": "k-5",
+    "file": "game/k-5-658191137.webp",
+    "sha256": "36f52ee8ab344bba9b0e64393efaa8bbe70fbb68ac08156daf791e198fac44be",
+    "source": "https://www.inaturalist.org/photos/658191137",
+    "contributor": "peter_reynolds",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 360698267,
+      "taxon": "Falco tinnunculus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/658191137/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/k-5-658191137.webp",
+      "sha256": "60a54846c793f3ee8f0d820460102f92bd9245ef07b596867f5e323dc9aa71ea"
+    }
+  },
+  {
+    "animalId": "l-1",
+    "file": "game/l-1-158168063.webp",
+    "sha256": "b22f31a9e9da8cc892771d5ba40e020dcda04e7453e46f709065b54bc6f12b54",
+    "source": "https://www.inaturalist.org/photos/158168063",
+    "contributor": "baldcoot",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 95286309,
+      "taxon": "Panthera leo melanochaita",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158168063/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/l-1-158168063.webp",
+      "sha256": "a3f17f7dcb214d264b91e44b98ff5019a9e752ebb54c9cc35d838f837fd24e20"
+    }
+  },
+  {
+    "animalId": "l-2",
+    "file": "guide/lemur.webp",
+    "sha256": "dc253e86f0eb358ecf4411757cec3b1b90791c962762c4875db13e6598b0303c",
+    "thumbnail": {
+      "file": "thumbs/lemur.webp",
+      "sha256": "d1081d48b0ce09604ae4b7949c6196fa3cd313fa93ebb7bc33b0e3a97cb32125"
+    },
+    "source": "https://unsplash.com/photos/shallow-focus-photography-of-gray-and-black-lemur-HwMxe5F6KtA",
+    "contributor": "Uriel Soberanes",
+    "license": "Unsplash",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "original": "https://images.unsplash.com/photo-1541890633-a92e223f2200",
+      "photoLicense": "Free to use under the Unsplash License"
+    }
+  },
+  {
+    "animalId": "l-3",
+    "file": "game/l-3-490737816.webp",
+    "sha256": "c5e2415318e84239f08c4c4b8dd81a945dc33ba9591288b9f275589b572ed3be",
+    "source": "https://www.inaturalist.org/photos/490737816",
+    "contributor": "diegocarau",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 272769353,
+      "taxon": "Lama glama",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/490737816/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/l-3-490737816.webp",
+      "sha256": "2b7e28bca8515ac84bebbba3d749decf33a600a242360868d91c41008d0b8e7d"
+    }
+  },
+  {
+    "animalId": "l-4",
+    "file": "game/l-4-219955399.webp",
+    "sha256": "774e9881f1a8a12ae23a20738109d7b7d90e6288d0126e74a03d3de108e98966",
+    "source": "https://www.inaturalist.org/photos/219955399",
+    "contributor": "jeanpaulboerekamps",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 129431705,
+      "taxon": "Homarus gammarus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/219955399/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/l-4-219955399.webp",
+      "sha256": "7ddc03a2b7bb1d780c12ff05d622a866f5f612756be119e5a020a98659900e80"
+    }
+  },
+  {
+    "animalId": "l-5",
+    "file": "game/l-5-347170283.webp",
+    "sha256": "157acfd2badd33e91bff298581b82bceb93d1c9c2c5277c57194d4d4b584b4b6",
+    "source": "https://www.inaturalist.org/photos/347170283",
+    "contributor": "cuaderno_de_fauna",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 197154550,
+      "taxon": "Lynx pardinus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347170283/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/l-5-347170283.webp",
+      "sha256": "1109ee5340b4bd8ad69f4fae9c43eba27c6f3a1d426fd75f1ecfb5e51b799db0"
+    }
+  },
+  {
+    "animalId": "m-1",
+    "file": "game/m-1-127926235.webp",
+    "sha256": "098f699300a643ee6005709d7aa08a609d0c37a3259f557b0655971c13a35c37",
+    "source": "https://www.inaturalist.org/photos/127926235",
+    "contributor": "ninawenoli",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 78187993,
+      "taxon": "Ara chloropterus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/127926235/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/m-1-127926235.webp",
+      "sha256": "2d61cec14bac6a5ec75e3daba9efd8dcde292eeda009976e59f5c65bde43f49a"
+    }
+  },
+  {
+    "animalId": "m-2",
+    "file": "game/m-2-561638588.webp",
+    "sha256": "d9bb0212f158b7a58f678404342f78ef2721f933418cd5b04c6bc163e65c6e77",
+    "source": "https://www.inaturalist.org/photos/561638588",
+    "contributor": "paulomascaretti",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 311141612,
+      "taxon": "Suricata suricatta",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/561638588/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/m-2-561638588.webp",
+      "sha256": "dba4f6cea743938be03fa193d408d1e3765d0e9f59408bfa6ccb30fef647ea94"
+    }
+  },
+  {
+    "animalId": "m-3",
+    "file": "game/m-3-w114143494.webp",
+    "sha256": "17163a6c77998be5061ccc3d71116562e9567be4367125e067ca9b5a51c485fd",
+    "source": "https://commons.wikimedia.org/wiki/File:Talpa_europaea_(Freising,_Deutschland)_5.jpg",
+    "title": "Talpa europaea (Freising, Deutschland) 5.jpg",
+    "contributor": "Christoph Moning",
+    "license": "CC-BY-4.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "commonsPage": 114143494,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Talpa_europaea_%28Freising%2C_Deutschland%29_5.jpg",
+      "fileRevision": "5e68a96803c13459143754bc83631ad6eb7ce8bf",
+      "photoLicense": "CC BY 4.0",
+      "artist": "Christoph Moning",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "thumbnail": {
+      "file": "thumbs/m-3-w114143494.webp",
+      "sha256": "20576b1951f6d209a37b76432beea68cca63e723e341a0c6b298f4bc79c2d918"
+    }
+  },
+  {
+    "animalId": "m-4",
+    "file": "game/m-4-265712491.webp",
+    "sha256": "4e82a092a2477be2675f38d755b129b073b8a0f49144a8a0ceda49ea1ebd29a9",
+    "source": "https://www.inaturalist.org/photos/265712491",
+    "contributor": "phillipsalzinger",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 153816566,
+      "taxon": "Trichechus manatus latirostris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/265712491/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/m-4-265712491.webp",
+      "sha256": "ea515e03f308adfc5b7027e0d5b5e7ee893d737e52442d62a7a36cae2e5cc43a"
+    }
+  },
+  {
+    "animalId": "n-1",
+    "file": "game/n-1-565614005.webp",
+    "sha256": "e3c6482e7ee37c7ab3ef92d296d49c741d963655c2b40c59588e45997ce19ac6",
+    "source": "https://www.inaturalist.org/photos/565614005",
+    "contributor": "stevestevens",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 313224281,
+      "taxon": "Monodon monoceros",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/565614005/large.jpg"
+    },
+    "showClue": true,
+    "thumbnail": {
+      "file": "thumbs/n-1-565614005.webp",
+      "sha256": "d5790bc22a09af95605d5bf60b54526dd085125ef051fd21cc1cd40a6f78aa20"
+    }
+  },
+  {
+    "animalId": "n-2",
+    "file": "game/n-2-265492997.webp",
+    "sha256": "b70a07bc9196f2191f61ede682facfb658ae3b807f0bc2995743a32d8bda7075",
+    "source": "https://www.inaturalist.org/photos/265492997",
+    "contributor": "erikschiff",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 153699410,
+      "taxon": "Notophthalmus viridescens viridescens",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/265492997/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/n-2-265492997.webp",
+      "sha256": "51ff5fce87aa9971708120a4106cfe65857f6a06e3c9fe778f64fa774d7e72eb"
+    }
+  },
+  {
+    "animalId": "n-3",
+    "file": "game/n-3-651793157.webp",
+    "sha256": "ba9ba6e240cc2270a331d752d229bea4bcf43953e88a075885c4ce73e8ee49ff",
+    "source": "https://www.inaturalist.org/photos/651793157",
+    "contributor": "themaskedlapwing",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 357364766,
+      "taxon": "Myrmecobius fasciatus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/651793157/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/n-3-651793157.webp",
+      "sha256": "d55d9c2d546ecb75faddd44df03e1abc145abf00794b8d3e58c996b3c984ae19"
+    }
+  },
+  {
+    "animalId": "n-4",
+    "file": "game/n-4-391978942.webp",
+    "sha256": "308a12e659285637936b9a349706c182cb0ef6cf78d2e80a36c440e33afb6faa",
+    "source": "https://www.inaturalist.org/photos/391978942",
+    "contributor": "paologiampaoletti",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 221346781,
+      "taxon": "Luscinia megarhynchos",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/391978942/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/n-4-391978942.webp",
+      "sha256": "9a7583e893519de9be4d3e6253df658e4879316206143fa19a1568ecea16be4f"
+    }
+  },
+  {
+    "animalId": "n-5",
+    "file": "game/n-5-34434873.webp",
+    "sha256": "6b0acb1bcd1c55379eab72bbe3ac9d93859999875e9dc0c695e4d40126972b17",
+    "source": "https://www.inaturalist.org/photos/34434873",
+    "contributor": "diegocarau",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 22237575,
+      "taxon": "Myocastor coypus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/34434873/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/n-5-34434873.webp",
+      "sha256": "5d8a540c06a996b42a6e2002dc8876cf8baff213eee4eabf50d5a4302caedbe1"
+    }
+  },
+  {
+    "animalId": "o-1",
+    "file": "game/o-1-322883970.webp",
+    "sha256": "6a8f7e3b7913757f2948fea63cd529fa6b556cbea4b628c24f5974767686408a",
+    "source": "https://www.inaturalist.org/photos/322883970",
+    "contributor": "jujuwild",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 184933472,
+      "taxon": "Octopus vulgaris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/322883970/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/o-1-322883970.webp",
+      "sha256": "164080826f50c7c571349dddc6942d40b7681dd17debc840eb090be0ea079881"
+    }
+  },
+  {
+    "animalId": "o-2",
+    "file": "game/o-2-398737719.webp",
+    "sha256": "c99dbfdfeef882c2b485d2c7558874c2d620042a16928293246ac8a18171d5b2",
+    "source": "https://www.inaturalist.org/photos/398737719",
+    "contributor": "dinalab",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 224939103,
+      "taxon": "Leopardus pardalis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/398737719/large.jpeg"
+    },
+    "showClue": true,
+    "thumbnail": {
+      "file": "thumbs/o-2-398737719.webp",
+      "sha256": "b6d9b700ba2ac698064379150076378aa192eedc3ad974bc11d0a1a3a48778c2"
+    }
+  },
+  {
+    "animalId": "o-3",
+    "file": "game/o-3-390616684.webp",
+    "sha256": "a8655351c5d9fb9e3e9e670fec3d22b0421d0f5904ce1a4c45af92fbb34149fc",
+    "source": "https://www.inaturalist.org/photos/390616684",
+    "contributor": "jujuwild",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 220629141,
+      "taxon": "Pongo pygmaeus wurmbii",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/390616684/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/o-3-390616684.webp",
+      "sha256": "c2ee234b46c53fc7e0916d5af4089d93e9ed14ca7e376e3928e4a3da8bc1561e"
+    }
+  },
+  {
+    "animalId": "o-4",
+    "file": "game/o-4-96683942.webp",
+    "sha256": "41379b542e9606990d9219570071bc298ccbb132aaa55ae9ee1626d77a91287f",
+    "source": "https://www.inaturalist.org/photos/96683942",
+    "contributor": "glennberry",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 60463387,
+      "taxon": "Pandion haliaetus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/96683942/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/o-4-96683942.webp",
+      "sha256": "58a554738e6235ec101efc84c79abd001ed8c5b1c6b99d3091cf23fc253bea4e"
+    }
+  },
+  {
+    "animalId": "o-5",
+    "file": "game/o-5-110412944.webp",
+    "sha256": "01d271319375ee0998feafbb52de9677501601dd56b484446985428251112c61",
+    "source": "https://www.inaturalist.org/photos/110412944",
+    "contributor": "jeanpaulboerekamps",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 68223869,
+      "taxon": "Struthio camelus massaicus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/110412944/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/o-5-110412944.webp",
+      "sha256": "673dd1da42f7c79fe37a21f338d112a118711afa0a65ad0c4921850d5e98fcf9"
+    }
+  },
+  {
+    "animalId": "p-1",
+    "file": "game/p-1-278800780.webp",
+    "sha256": "b3286a490622be978cebf829f9d0851a192ee558652ae372bd8f441fac88dfca",
+    "source": "https://www.inaturalist.org/photos/278800780",
+    "contributor": "hhulsberg",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 161303276,
+      "taxon": "Aptenodytes patagonicus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/278800780/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/p-1-278800780.webp",
+      "sha256": "8e1c60b02112d3b849eb1ac8b0f52d94a3a3928b3f1a95de03f027063a136b33"
+    }
+  },
+  {
+    "animalId": "p-3",
+    "file": "game/p-3-76558368.webp",
+    "sha256": "bd570b56e66153c519d941f038087328c8c65b1c0b0269d9dff4b91f7622f6b2",
+    "source": "https://www.inaturalist.org/photos/76558368",
+    "contributor": "robertmcleod204",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 48257102,
+      "taxon": "Erethizon dorsatum",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/76558368/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/p-3-76558368.webp",
+      "sha256": "847eadfbc8d6a4d56feb4f702aa222df037d7ce02b589c1197ea606489024248"
+    }
+  },
+  {
+    "animalId": "p-4",
+    "file": "game/p-4-395084782.webp",
+    "sha256": "c1e952bbac0e304857d47d4ab00821121698e9d87b6e169211eb6a82727311cb",
+    "source": "https://www.inaturalist.org/photos/395084782",
+    "contributor": "aparrot1",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 223000255,
+      "taxon": "Fratercula arctica",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/395084782/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/p-4-395084782.webp",
+      "sha256": "473f577407466ca1eec8d8df163961ad25d92670ef07a741bda382aee1c2dbc9"
+    }
+  },
+  {
+    "animalId": "p-5",
+    "file": "game/p-5-123838348.webp",
+    "sha256": "d1fb5ccafd7cb8302c367fe5e55e76951bdd189c597f7df605e57c0233e2ae83",
+    "source": "https://www.inaturalist.org/photos/123838348",
+    "contributor": "myrmecophil",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 75679429,
+      "taxon": "Malayopython reticulatus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123838348/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/p-5-123838348.webp",
+      "sha256": "b175e9e10fab262a55cf5f895804a3dbf2be37d369c9f83f99320a8ae5277ed1"
+    }
+  },
+  {
+    "animalId": "q-1",
+    "file": "game/q-1-102188476.webp",
+    "sha256": "971df1aca6617afbe30595f471b10c795abe3a85e53a353f711ec5f49ec7bb69",
+    "source": "https://www.inaturalist.org/photos/102188476",
+    "contributor": "tcager",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 63649703,
+      "taxon": "Coturnix coturnix",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102188476/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/q-1-102188476.webp",
+      "sha256": "98afacd7783dbf1b0f9b53c314c9c7d3a7f9c46306947bf7e772087d3e4c2409"
+    }
+  },
+  {
+    "animalId": "q-2",
+    "file": "game/q-2-607889910.webp",
+    "sha256": "92ba80f4a3ec0702ece22b559f24f65b25914649fd91064510f4e335e8139f11",
+    "source": "https://www.inaturalist.org/photos/607889910",
+    "contributor": "serpentarius",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 334710109,
+      "taxon": "Setonix brachyurus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/607889910/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/q-2-607889910.webp",
+      "sha256": "aa1ab9f09ff679e194981624d5d8d6230d737cd4aa8369b9f945db840743d324"
+    }
+  },
+  {
+    "animalId": "q-3",
+    "file": "game/q-3-619965093.webp",
+    "sha256": "299d7ad459bff032012b4a858747b3057bc3d270123b300a92d26b0293dc1bba",
+    "source": "https://www.inaturalist.org/photos/619965093",
+    "contributor": "jamesadney",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 340657292,
+      "taxon": "Pharomachrus mocinno",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/619965093/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/q-3-619965093.webp",
+      "sha256": "bf07b7e202f74e7fd33c66753231eb2abf248f3be4f169eb4fd341e1b543815e"
+    }
+  },
+  {
+    "animalId": "q-5",
+    "file": "game/q-5-451813008.webp",
+    "sha256": "f3cc04f536657722359cbbc705eaf2f29e135b523c6dcc964f37d1d5b98fc7b1",
+    "source": "https://www.inaturalist.org/photos/451813008",
+    "contributor": "philip_precey",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 252394686,
+      "taxon": "Dasyurus maculatus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451813008/large.jpg"
+    },
+    "showClue": true,
+    "thumbnail": {
+      "file": "thumbs/q-5-451813008.webp",
+      "sha256": "8fe1e97784f07ac46d5a6decaebb424da530eee18fee0d08f440ee39eb246dcc"
+    }
+  },
+  {
+    "animalId": "r-1",
+    "file": "game/r-1-30025794.webp",
+    "sha256": "b3f9020ce06cca31bb715823dc178b13805f02c77e360bddff016ed66b268795",
+    "source": "https://www.inaturalist.org/photos/30025794",
+    "contributor": "diegocarau",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 19511198,
+      "taxon": "Ceratotherium simum simum",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30025794/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/r-1-30025794.webp",
+      "sha256": "9376b0305c35fd99f9058536aacc8d6d060cb4e58f4c7ed119dbfbee26240ed7"
+    }
+  },
+  {
+    "animalId": "r-2",
+    "file": "game/r-2-254195841.webp",
+    "sha256": "e75594f54ffb436b8eacecaf7cbd1ee766b7cc94dddc5f88f7194402a463d35e",
+    "source": "https://www.inaturalist.org/photos/254195841",
+    "contributor": "george_vaughan",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 147698276,
+      "taxon": "Oryctolagus cuniculus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/254195841/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/r-2-254195841.webp",
+      "sha256": "c77d4700ed213fbd46c38610ea34f804675059f659fb5fe926d58a30c4888e22"
+    }
+  },
+  {
+    "animalId": "r-3",
+    "file": "game/r-3-22029254.webp",
+    "sha256": "6d640908bbead2e271e33b88050a55b8d759fa71e15f28dc63b1cff3194dcc37",
+    "source": "https://www.inaturalist.org/photos/22029254",
+    "contributor": "bradyreed",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 14764500,
+      "taxon": "Procyon lotor",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/22029254/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/r-3-22029254.webp",
+      "sha256": "41f2e4d339e69556984da6483c9be631f3824f6fa4c761ea1e85f7a6abe8d86b"
+    }
+  },
+  {
+    "animalId": "r-4",
+    "file": "game/r-4-518668855.webp",
+    "sha256": "03772470332ec8e01780e26c7bdcf827e8bdd466a5246efa221c485557ee5ee2",
+    "source": "https://www.inaturalist.org/photos/518668855",
+    "contributor": "stevestevens",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 288411526,
+      "taxon": "Phoenicurus leucocephalus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/518668855/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/r-4-518668855.webp",
+      "sha256": "0ebf1d21625611cd4c6aebe335d99a4d10a25407393109b5c170f7a36ba91ff7"
+    }
+  },
+  {
+    "animalId": "r-5",
+    "file": "game/r-5-776037952.webp",
+    "sha256": "aba8bd9b9dc57b061cca0948dd573120e1b0963ce753b9bdd6ebd911c9b8e27f",
+    "source": "https://www.inaturalist.org/photos/776037952",
+    "contributor": "ben142",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 420943064,
+      "taxon": "Corvus corax",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776037952/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/r-5-776037952.webp",
+      "sha256": "84c20102c98d86803145a1fc6936669847833b87f7cd6951c4dcc9c8f9d863ba"
+    }
+  },
+  {
+    "animalId": "s-1",
+    "file": "game/s-1-441080328.webp",
+    "sha256": "33a81659e2eebf2a8f8a44829f57ce186daa667d909552c908c2022420b0bc26",
+    "source": "https://www.inaturalist.org/photos/441080328",
+    "contributor": "dougbrown",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 247012482,
+      "taxon": "Oncorhynchus nerka",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/441080328/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/s-1-441080328.webp",
+      "sha256": "b811fb62ecc94497b214f53dbde414a6044ba3f04c72f443bc1cb9f1e8fcc170"
+    }
+  },
+  {
+    "animalId": "s-2",
+    "file": "game/s-2-690502910.webp",
+    "sha256": "11e9f214aac44c0e5a257ad9e70e09d5d037e11c663dad37d87d43a73d5f1f6c",
+    "source": "https://www.inaturalist.org/photos/690502910",
+    "contributor": "tomrundle",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 377588332,
+      "taxon": "Carcharodon carcharias",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/690502910/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/s-2-690502910.webp",
+      "sha256": "70f15243cdb7c99c9cb0e5ad697b2377a25a0c4ddeae515dd36f282d50949748"
+    }
+  },
+  {
+    "animalId": "s-3",
+    "file": "game/s-3-456025125.webp",
+    "sha256": "987e0cd1d42bfed85551cb817e2516304fefd26d30cfdfed4f4260376e0f8654",
+    "source": "https://www.inaturalist.org/photos/456025125",
+    "contributor": "andywilson",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 254578182,
+      "taxon": "Cygnus olor",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456025125/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/s-3-456025125.webp",
+      "sha256": "f92be5dbc0642e5d7823f382348224b507f437a398531a2436e65fd1dfbf5f3a"
+    }
+  },
+  {
+    "animalId": "s-4",
+    "file": "game/s-4-699376801.webp",
+    "sha256": "444c1e48e93be291e27b7b188b832d69372771a817aa9d10cf726970b6a526e8",
+    "source": "https://www.inaturalist.org/photos/699376801",
+    "contributor": "ben142",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 382179206,
+      "taxon": "Phoca vitulina richardii",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/699376801/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/s-4-699376801.webp",
+      "sha256": "13d23d2355d8dde942c81d3574cdf810ae4e2587144e19a8d4dff1061ed56d6d"
+    }
+  },
+  {
+    "animalId": "s-5",
+    "file": "game/s-5-60496860.webp",
+    "sha256": "eca14bf8d451a82349882a28f7c0b53da9b71f23351879ce7b63ea3c510464ec",
+    "source": "https://www.inaturalist.org/photos/60496860",
+    "contributor": "murielle3",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 38095132,
+      "taxon": "Sciurus vulgaris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60496860/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/s-5-60496860.webp",
+      "sha256": "ee5c12c31c736da8a905983b47c06fb8691507f9d42b1d43625254e94ef30d18"
+    }
+  },
+  {
+    "animalId": "t-1",
+    "file": "game/t-1-673051195.webp",
+    "sha256": "2a6093bdcd0878ed054a993831beffcbd3866e92870c6a8ea0f0a17e887189ea",
+    "source": "https://www.inaturalist.org/photos/673051195",
+    "contributor": "wilmotsenaratne",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 368498398,
+      "taxon": "Panthera tigris tigris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/673051195/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/t-1-673051195.webp",
+      "sha256": "376ff97b78e60abb202d7c665b254fd3b9b4ade889315e066dd206770c05d8b7"
+    }
+  },
+  {
+    "animalId": "t-2",
+    "file": "guide/turtle.webp",
+    "sha256": "c65740f86042dc3c4d3d8c7b7130461be0c861bb4fe0794fa5a56f72fbe2905b",
+    "thumbnail": {
+      "file": "thumbs/turtle.webp",
+      "sha256": "0f943a191136b2c858a2d188486364b76526927acbec7c798f834c636fb243cb"
+    },
+    "source": "https://unsplash.com/photos/brown-turtle-swimming-underwater-L-2p8fapOA8",
+    "contributor": "Wexor Tmg",
+    "license": "Unsplash",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "original": "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f",
+      "photoLicense": "Free to use under the Unsplash License"
+    }
+  },
+  {
+    "animalId": "t-3",
+    "file": "game/t-3-278381904.webp",
+    "sha256": "a495381397fc7ed73b4d8b46450f64bb5bd423271088a290afb774c7d23aa55b",
+    "source": "https://www.inaturalist.org/photos/278381904",
+    "contributor": "tiagolubiana",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 161069092,
+      "taxon": "Ramphastos toco",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/278381904/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/t-3-278381904.webp",
+      "sha256": "45222de94ca7beca02be30f27a43d155258ab5ddc06ae4066abdd8d8f407ddfc"
+    }
+  },
+  {
+    "animalId": "t-4",
+    "file": "game/t-4-112194296.webp",
+    "sha256": "3f454575d363a5c155d4b4814b62745d4161c39314df11c636dd21e9cd81cf1f",
+    "source": "https://www.inaturalist.org/photos/112194296",
+    "contributor": "igotflowerpower",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 69177737,
+      "taxon": "Tapirus terrestris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112194296/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/t-4-112194296.webp",
+      "sha256": "36cd5f74ee26be2aa93e3119bb518c0262eb42f8059ba439a87cb76885c77739"
+    }
+  },
+  {
+    "animalId": "u-1",
+    "file": "game/u-1-206605203.webp",
+    "sha256": "d92c4e3a4ea16cef6794474bb01d70b0559da97a6faf3489f69b2969d718c67d",
+    "source": "https://www.inaturalist.org/photos/206605203",
+    "contributor": "w_endo",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 122053309,
+      "taxon": "Cacajao calvus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/206605203/large.jpg"
+    },
+    "showClue": true,
+    "thumbnail": {
+      "file": "thumbs/u-1-206605203.webp",
+      "sha256": "66277469d38a3403579b176befd5c4e95b0cc32b9253b6da18fc9ab698895daa"
+    }
+  },
+  {
+    "animalId": "u-4",
+    "file": "game/u-4-w151809249.webp",
+    "sha256": "441133c5e4949971c66b27446d9a863f43c83763bd701c15f81ed9b2e3114037",
+    "source": "https://commons.wikimedia.org/wiki/File:Ovis_vignei_337428897.jpg",
+    "title": "Ovis vignei 337428897.jpg",
+    "contributor": "موسی مزینانیان",
+    "license": "CC-BY-4.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "commonsPage": 151809249,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Ovis_vignei_337428897.jpg",
+      "fileRevision": "90c81074d85fd773354b37499566f539ff29f90f",
+      "photoLicense": "CC BY 4.0",
+      "artist": "موسی مزینانیان",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "thumbnail": {
+      "file": "thumbs/u-4-w151809249.webp",
+      "sha256": "2e9c96dc7f745da1adb90fae92e26fc7629b52132a902270f73612e8f392aefe"
+    }
+  },
+  {
+    "animalId": "v-1",
+    "file": "game/v-1-96897308.webp",
+    "sha256": "b849ebe8e138de1af85639513fffb6d609c55e0fef0a450ee1d91f72eb64dbf1",
+    "source": "https://www.inaturalist.org/photos/96897308",
+    "contributor": "cloaca_enthusiast",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 60592373,
+      "taxon": "Cathartes aura",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/96897308/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/v-1-96897308.webp",
+      "sha256": "75edf18747a0ac9a36bf106457e430b7156febe5dc1c8d5d361fe30e2e76f8ee"
+    }
+  },
+  {
+    "animalId": "v-3",
+    "file": "game/v-3-98120859.webp",
+    "sha256": "bb59c5b1ca2edd2ab30a3d07f39e13ae56725148224f92544932e5ac2789bd1c",
+    "source": "https://www.inaturalist.org/photos/98120859",
+    "contributor": "hhulsberg",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 61325869,
+      "taxon": "Lama vicugna",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/98120859/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/v-3-98120859.webp",
+      "sha256": "60bb5a9e817ff1bf530758993b623f21602a0cd5bacd0e1227e0431e98adafb8"
+    }
+  },
+  {
+    "animalId": "v-5",
+    "file": "game/v-5-134283145.webp",
+    "sha256": "28f164cad31866d1d27a1af026b53567c90bbc06cb6185aae656470866a89a4d",
+    "source": "https://www.inaturalist.org/photos/134283145",
+    "contributor": "ninawenoli",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 81852511,
+      "taxon": "Chlorocebus pygerythrus centralis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/134283145/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/v-5-134283145.webp",
+      "sha256": "09199dbcb3ccd72dea859039da46860048a1001bf876287a3ce874d41d8d27db"
+    }
+  },
+  {
+    "animalId": "w-1",
+    "file": "game/w-1-299903687.webp",
+    "sha256": "4a2f26ce15043b4badb10fa9958143ea25c2543a9683573d8c8aea25da0a9819",
+    "source": "https://www.inaturalist.org/photos/299903687",
+    "contributor": "stevestevens",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 172738494,
+      "taxon": "Balaenoptera musculus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299903687/large.jpeg"
+    },
+    "showClue": true,
+    "thumbnail": {
+      "file": "thumbs/w-1-299903687.webp",
+      "sha256": "1adc392b9a4bec96cd78b93aca1931738f0d84efed290f0b5ceeeb895d4f7417"
+    }
+  },
+  {
+    "animalId": "w-2",
+    "file": "guide/wolf.webp",
+    "sha256": "38df1ffe92536bb2b8e1a9f334e99c1e5030df076fd9e1be8e21c257f959d549",
+    "thumbnail": {
+      "file": "thumbs/wolf.webp",
+      "sha256": "8c7d98d51707db4f75cf49c9cce092407ccb643b5101e7dcb994a77b939335bb"
+    },
+    "source": "https://unsplash.com/photos/white-and-black-wolf-in-tilt-shift-lens-1AIYdIb3O5M",
+    "contributor": "Milo Weiler",
+    "license": "Unsplash",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "original": "https://images.unsplash.com/photo-1607350999170-b893fef057ea",
+      "photoLicense": "Free to use under the Unsplash License"
+    }
+  },
+  {
+    "animalId": "w-3",
+    "file": "game/w-3-389622761.webp",
+    "sha256": "cd24de488c82db6c1b59fabb57d3553c3f6ff9810e832a228cdb10197716c5db",
+    "source": "https://www.inaturalist.org/photos/389622761",
+    "contributor": "stevestevens",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 220088972,
+      "taxon": "Odobenus rosmarus rosmarus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/389622761/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/w-3-389622761.webp",
+      "sha256": "d37083114c94cbeb135fa95cceca0ce136c5d4f2370c815ebc1b768bd6fa496e"
+    }
+  },
+  {
+    "animalId": "w-4",
+    "file": "game/w-4-591962312.webp",
+    "sha256": "56416ce7fe237aee2aaae29d6e996435294ab1d5e520e65e067e8eae0a062d36",
+    "source": "https://www.inaturalist.org/photos/591962312",
+    "contributor": "erikschiff",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 326811907,
+      "taxon": "Vombatus ursinus ursinus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/591962312/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/w-4-591962312.webp",
+      "sha256": "ea14903e5bc62a8f36d236ded7bd38e85a686f3d1cd9fef4fa5e068c5270d80f"
+    }
+  },
+  {
+    "animalId": "w-5",
+    "file": "game/w-5-312567063.webp",
+    "sha256": "5128946a0d4bb581ae8aa38f3b9f5b4e20e16e9fa5bed182527d2dbf113fd035",
+    "source": "https://www.inaturalist.org/photos/312567063",
+    "contributor": "uusijani",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 179528448,
+      "taxon": "Mustela nivalis",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/312567063/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/w-5-312567063.webp",
+      "sha256": "9c05fae032c386dd4b4e82cd8688d71df20cc708ff79ac6602bb9b10c71ac15a"
+    }
+  },
+  {
+    "animalId": "x-2",
+    "file": "game/x-2-334568488.webp",
+    "sha256": "994dbc043b45bb8a87b8115e693b61027073b32be61113513f82c96b7ce9f113",
+    "source": "https://www.inaturalist.org/photos/334568488",
+    "contributor": "baldcoot",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 190802127,
+      "taxon": "Geosciurus inauris",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/334568488/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/x-2-334568488.webp",
+      "sha256": "9f4267b6deb2e9aef46d92f91b914f01a84ee608222affdb05184e8f4ffe030c"
+    }
+  },
+  {
+    "animalId": "y-1",
+    "file": "game/y-1-581359575.webp",
+    "sha256": "8e34280155db0415f0210c60c73315bae1771091cf99217762fd78b8aaf97433",
+    "source": "https://www.inaturalist.org/photos/581359575",
+    "contributor": "simontonge",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 321454348,
+      "taxon": "Bos grunniens",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/581359575/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/y-1-581359575.webp",
+      "sha256": "da274f3a533f23a4ebe865c7293e5c955da3a6418365c59eb63df725c39e23e4"
+    }
+  },
+  {
+    "animalId": "y-2",
+    "file": "game/y-2-608638671.webp",
+    "sha256": "e06d49b36bf990ae5f201a9adb418cc5c21bc5826228ecb3411f3b93ce9ac3dc",
+    "source": "https://www.inaturalist.org/photos/608638671",
+    "contributor": "tcager",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 335072511,
+      "taxon": "Emberiza citrinella",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/608638671/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/y-2-608638671.webp",
+      "sha256": "7aeefeed608d63b5e17ae2ecfc9f2ed53c2f0d46d3da9772d8eccc567a051c46"
+    }
+  },
+  {
+    "animalId": "y-3",
+    "file": "game/y-3-498994035.webp",
+    "sha256": "ac34ede5385e6f4b77473e0696d20516fd78620742c1366adb8826ce5be02f82",
+    "source": "https://www.inaturalist.org/photos/498994035",
+    "contributor": "connor_margetts",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 277900985,
+      "taxon": "Cherax destructor",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/498994035/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/y-3-498994035.webp",
+      "sha256": "2ba5d8764d991808c1f076b1ac49b38d7c898ce72d6043129c270c4df5556858"
+    }
+  },
+  {
+    "animalId": "y-4",
+    "file": "game/y-4-79301180.webp",
+    "sha256": "16e51a7929c16b71e7204bc8daeafcda498be58c4cb55fd8da12634146852d98",
+    "source": "https://www.inaturalist.org/photos/79301180",
+    "contributor": "davidfbird",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 49945853,
+      "taxon": "Geothlypis trichas",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/79301180/large.jpg"
+    },
+    "thumbnail": {
+      "file": "thumbs/y-4-79301180.webp",
+      "sha256": "8efbda0a868db87bd1d07054cb181d3b7700db027922eb71ba1bdbdce5ac7756"
+    }
+  },
+  {
+    "animalId": "z-1",
+    "file": "guide/zebra.webp",
+    "sha256": "ddd763ae2120f1c93778a0747b64d157efe0c888199a3b3f5064e44d30126d3d",
+    "thumbnail": {
+      "file": "thumbs/zebra.webp",
+      "sha256": "1ea720db343082033594180a7a1d4158338321053a0a482496d90d3d35da4f72"
+    },
+    "source": "https://unsplash.com/photos/zebra-in-savanna-UgidX4V13Gc",
+    "contributor": "Ron Dauphin",
+    "license": "Unsplash",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "original": "https://images.unsplash.com/photo-1526319238109-524eecb9b913",
+      "photoLicense": "Free to use under the Unsplash License"
+    }
+  },
+  {
+    "animalId": "z-2",
+    "file": "game/z-2-354343330.webp",
+    "sha256": "c476b2a4cc2e7f466bce1edcbaa15145fda5398f554a1432012bcbff6f60ee43",
+    "source": "https://www.inaturalist.org/photos/354343330",
+    "contributor": "agnestrekker",
+    "license": "CC0-1.0",
+    "reviewed": "2026-12-30",
+    "evidence": {
+      "observation": 200800885,
+      "taxon": "Bos taurus indicus",
+      "quality": "research",
+      "photoLicense": "cc0",
+      "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/354343330/large.jpeg"
+    },
+    "thumbnail": {
+      "file": "thumbs/z-2-354343330.webp",
+      "sha256": "4a43fa63b67f3321de608ed6e615146c07d536f455d9269be2d7afae5a28229e"
+    }
+  }
+]

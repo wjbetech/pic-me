@@ -6,16 +6,11 @@
     "animalClass": "Bird",
     "species": "Parrot",
     "description": [
-      "These large, brightly coloured tropical birds from Central and South America are known for loud calls and strong beaks."
+      "I’m a noisy tropical parrot with a long tail. My strong, curved beak cracks nuts."
     ],
     "habitat": ["Tropical forests", "Woodlands"],
     "difficulty": "Medium",
-    "food": ["Fruit", "Nuts", "Seeds"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1609017910188-993211b015d6?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8bWFjYXd8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Fruit", "Nuts", "Seeds"]
   },
   {
     "id": "m-2",
@@ -24,16 +19,11 @@
     "animalClass": "Mammal",
     "species": "Mongoose",
     "description": [
-      "These are small social mongooses from southern Africa that forage in groups and live in burrows."
+      "I’m a small desert mammal. I stand tall to watch for danger while my group looks for food."
     ],
     "habitat": ["Deserts", "Savanna"],
     "difficulty": "Easy",
-    "food": ["Insects", "Small vertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1552071379-041b32707fed?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bWVlcmthdHxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Insects", "Small vertebrates"]
   },
   {
     "id": "m-3",
@@ -42,16 +32,11 @@
     "animalClass": "Mammal",
     "species": "Subterranean mammal",
     "description": [
-      "These small mammals are adapted to digging and living underground, feeding on invertebrates."
+      "I dig tunnels with front paws shaped like shovels and hunt for worms underground."
     ],
     "habitat": ["Grasslands", "Woodlands"],
     "difficulty": "Medium",
-    "food": ["Earthworms", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1715195483059-77d76a0c70c7?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bW9sZXxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Earthworms", "Invertebrates"]
   },
   {
     "id": "m-4",
@@ -60,15 +45,10 @@
     "animalClass": "Mammal",
     "species": "Marine mammal",
     "description": [
-      "These large, slow-moving herbivorous marine mammals are found in warm coastal waters and rivers."
+      "I’m a slow swimmer with a round paddle tail. People call me a sea cow because I graze."
     ],
     "habitat": ["Coastal waters", "Rivers", "Mangroves"],
     "difficulty": "Hard",
-    "food": ["Plants"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1561486462-89834a03cb72?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFuYXRlZXxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Plants"]
   }
 ]

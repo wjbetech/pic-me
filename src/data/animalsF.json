@@ -6,19 +6,11 @@
     "animalClass": "Mammal",
     "species": "Canid",
     "description": [
-      "This small, furry mammal is adapted to living in cold environments, known for its thick fur and ability to change color with the seasons."
+      "I hunt on the icy tundra. My tiny ears, furry feet and fluffy tail help me stay warm."
     ],
     "habitat": ["Tundra", "Coastal areas"],
     "difficulty": "Medium",
-    "food": ["Lemmings", "Birds", "Fish", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1484312152213-d713e8b7c053?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1661854852397-5d7925e23485?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Lemmings", "Birds", "Fish", "Invertebrates"]
   },
   {
     "id": "f-2",
@@ -27,16 +19,11 @@
     "animalClass": "Amphibian",
     "species": "Frog",
     "description": [
-      "This animal is a large, acoustically loud amphibian common in ponds and wetlands."
+      "I start life as a tadpole. Listen for a deep call like a cow’s moo by the pond."
     ],
     "habitat": ["Ponds", "Marshes", "Wetlands"],
     "difficulty": "Medium",
-    "food": ["Insects", "Small fish", "Other amphibians"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1685331010370-56f1a0791079?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Insects", "Small fish", "Other amphibians"]
   },
   {
     "id": "f-3",
@@ -45,16 +32,11 @@
     "animalClass": "Bird",
     "species": "Wading bird",
     "description": [
-      "This tall, pink wading bird is known for its bright pink plumage and long legs."
+      "I’m a pink bird with long legs. I turn my bent bill upside down to feed in the water."
     ],
     "habitat": ["Lagoons", "Shallow lakes", "Coastal wetlands"],
     "difficulty": "Easy",
-    "food": ["Algae", "Small crustaceans", "Plankton"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1661812972252-e41bfc3eb000?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Algae", "Small crustaceans", "Plankton"]
   },
   {
     "id": "f-4",
@@ -63,16 +45,11 @@
     "animalClass": "Bird",
     "species": "Bird of Prey",
     "description": [
-      "This bird of prey is famous for its incredible diving speed when hunting."
+      "I’m a bird of prey. I dive faster than any other animal to catch birds in the air."
     ],
     "habitat": ["Cliffs", "Open country", "Urban areas"],
     "difficulty": "Hard",
-    "food": ["Birds", "Small mammals"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1661909235962-12afdb447d3b?q=80&w=1234&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Birds", "Small mammals"]
   },
   {
     "id": "f-5",
@@ -81,34 +58,24 @@
     "animalClass": "Mammal",
     "species": "Mammalian carnivore",
     "description": [
-      "This animal is a large cat-like carnivore from the forests of Madagascar"
+      "I’m a catlike hunter from Madagascar. My long tail helps me balance as I climb."
     ],
     "habitat": ["Forests", "Rainforests"],
     "difficulty": "Hard",
-    "food": ["Lemurs", "Rodents", "Birds"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1700044463524-9cb893abc83e?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Lemurs", "Rodents", "Birds"]
   },
   {
     "id": "f-7",
     "commonName": "Flounder",
-    "latinName": "Paralichthys spp.",
+    "latinName": "Platichthys flesus",
     "animalClass": "Fish",
     "species": "Flatfish",
     "description": [
-      "These flatfish live on the sea bottom and are adapted for camouflage with both eyes on one side of the head."
+      "I’m a flat fish with both eyes on one side of my head. I hide on the sea floor."
     ],
     "habitat": ["Sea floor", "Coastal waters", "Estuaries"],
     "difficulty": "Medium",
-    "food": ["Small fish", "Crabs", "Sea Snails"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1654797413926-1397a507ca79?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZmxvdW5kZXJ8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Small fish", "Crabs", "Sea Snails"]
   },
   {
     "id": "f-8",
@@ -117,15 +84,10 @@
     "animalClass": "Insect",
     "species": "Beetle",
     "description": [
-      "This insect is a bioluminescent beetle known for its flashing light signals used in mating displays."
+      "I’m a beetle that flashes a tiny light on summer nights to send signals."
     ],
     "habitat": ["Woodlands", "Meadows", "Wet areas"],
     "difficulty": "Easy",
-    "food": ["Small bugs", "Larvae", "Plants"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1725408104122-12319e0cc010?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Snails, slugs and worms as larvae"]
   }
 ]

@@ -5,9 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "pnpm run media:check && tsc -b && vite build",
+    "media:check": "node scripts/check-media.mjs",
+    "media:review": "node scripts/review-media.mjs",
+    "media:import": "node scripts/import-photo.mjs",
     "lint": "eslint .",
-    "test": "vitest run",
+    "test": "node --test scripts/media-policy.test.mjs && vitest run",
     "test:watch": "vitest",
     "preview": "vite preview"
   },
@@ -36,6 +39,7 @@
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
     "jsdom": "^29.1.1",
+    "sharp": "^0.35.6",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.46.4",
     "vite": "^7.2.4",

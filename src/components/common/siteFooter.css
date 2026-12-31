@@ -1,0 +1,106 @@
+.home-footer {
+  --paper: #103e34;
+  --accent: #9fe6c2;
+  background: var(--paper);
+  color: #fffdf5;
+}
+.footer-layout,
+.home-footer nav {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 2rem;
+}
+.footer-layout {
+  padding-block: clamp(2.2rem, 4vw, 3.6rem) clamp(1.5rem, 3vw, 2.7rem);
+}
+.home-footer a {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 44px;
+}
+.footer-intro p {
+  margin-top: 0.9rem;
+  max-width: 31ch;
+  color: #d3e8da;
+  font-size: 1.07rem;
+  text-wrap: pretty;
+}
+.home-footer nav h2 {
+  margin: 0.45rem 0 0.7rem;
+  font: 660 1.36rem/1.2 var(--display);
+  color: var(--accent);
+}
+.home-footer nav a {
+  min-height: 2.35rem;
+  padding-block: 0.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.home-footer nav a:hover,
+.footer-credits a:hover {
+  color: var(--action);
+  text-decoration: underline;
+  text-underline-offset: 0.23em;
+}
+.home-footer :focus-visible {
+  outline-color: var(--action);
+}
+.footer-credits {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #fffdf542;
+  padding-block: 1rem;
+  gap: 0.6rem 2rem;
+  font-size: 0.95rem;
+}
+.footer-credits p {
+  display: flex;
+  align-items: start;
+  color: #d3e8da;
+  gap: 0.7rem;
+  text-wrap: pretty;
+}
+.footer-credits p svg {
+  margin-top: 0.14em;
+  flex: none;
+  font-size: 1.2em;
+}
+.footer-credits a {
+  flex: none;
+  gap: 0.6rem;
+}
+.footer-credits a svg {
+  width: 1.9rem;
+  height: 1.9rem;
+  padding: 0.32rem;
+  border-radius: 50%;
+  background: #fffdf51a;
+  stroke-width: 2.5;
+}
+@media (max-width: 750px) {
+  .footer-layout {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .home-footer nav {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 0.8rem;
+  }
+  .home-footer nav a {
+    min-height: 44px;
+    font-size: 0.96rem;
+  }
+  .footer-intro p {
+    max-width: 43ch;
+    margin-top: 0.4rem;
+    font-size: 1rem;
+  }
+  .footer-credits {
+    flex-direction: column;
+    align-items: start;
+    padding-block: 1.35rem 1rem;
+  }
+}

@@ -6,19 +6,11 @@
     "animalClass": "Mammal",
     "species": "Antelope",
     "description": [
-      "These four-legged mammals are a diverse group of herbivorous mammals known for their speed and agility."
+      "We’re a big group of plant eaters with hooves. Many of us have horns and can run very fast."
     ],
     "habitat": ["Savannas", "Grasslands", "Woodlands"],
     "difficulty": "Medium",
-    "food": ["Grasses", "Leaves", "Shoots"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1541793647037-86afaddc1cf0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1702285225339-5b262b15a951?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Grasses", "Leaves", "Shoots"]
   },
   {
     "id": "a-2",
@@ -27,16 +19,11 @@
     "animalClass": "Mammal",
     "species": "Aardvark",
     "description": [
-      "This nocturnal mammal native to Africa is known for its long snout and strong digging claws."
+      "I dig at night and use my long snout to sniff out ants and termites in Africa."
     ],
     "habitat": ["Savannas", "Grasslands", "Woodlands"],
     "difficulty": "Hard",
-    "food": ["Ants", "Termites", "Insects"],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Orycteropus_afer_175359469.jpg/1280px-Orycteropus_afer_175359469.jpg"
-      }
-    ]
+    "food": ["Ants", "Termites", "Insects"]
   },
   {
     "id": "a-3",
@@ -45,19 +32,11 @@
     "animalClass": "Bird",
     "species": "Seabird",
     "description": [
-      "These large seabirds with long wingspans adapted for dynamic soaring over the open ocean."
+      "My wings are so long that I can glide over the ocean for miles without flapping."
     ],
     "habitat": ["Open ocean", "Coastal waters"],
     "difficulty": "Hard",
-    "food": ["Fish", "Squid", "Crustaceans"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1552243558-f5ed0b13f04d?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1716844632527-7d3ec98b3469?q=80&w=1234&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Squid", "Crustaceans"]
   },
   {
     "id": "a-4",
@@ -66,19 +45,11 @@
     "animalClass": "Reptile",
     "species": "Crocodilian",
     "description": [
-      "These large semiaquatic reptiles are found in freshwater wetlands and rivers in the southeastern United States."
+      "I have a wide, rounded snout and a strong tail. I swim in the swamps of Florida."
     ],
     "habitat": ["Freshwater wetlands", "Swamps", "Rivers"],
     "difficulty": "Easy",
-    "food": ["Fish", "Birds", "Mammals"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1605649461784-7d5e4df56c97?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1595548187646-2a9d5d73076c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Birds", "Mammals"]
   },
   {
     "id": "a-5",
@@ -87,16 +58,11 @@
     "animalClass": "Reptile",
     "species": "Snake",
     "description": [
-      "This is one of the largest snakes in the world and is native to South American wetlands."
+      "I’m a huge snake that swims in South America and squeezes my prey in tight coils."
     ],
     "habitat": ["Swamps", "Marshes", "Slow-moving rivers"],
     "difficulty": "Easy",
-    "food": ["Fish", "Mammals", "Birds"],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Eunectes_murinus2.jpg"
-      }
-    ]
+    "food": ["Fish", "Mammals", "Birds"]
   },
   {
     "id": "a-6",
@@ -105,19 +71,11 @@
     "animalClass": "Mammal",
     "species": "Armadillo",
     "description": [
-      "These small to medium-sized mammals are known for their bony armor shell and digging behavior."
+      "I’m a digging mammal with a suit of armor made of bony plates."
     ],
     "habitat": ["Grasslands", "Forests", "Scrublands"],
     "difficulty": "Medium",
-    "food": ["Insects", "Larvae", "Small invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1698782244531-7a5acc778b21?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1685042854774-97584230f824?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Insects", "Larvae", "Small invertebrates"]
   },
   {
     "id": "a-7",
@@ -126,18 +84,10 @@
     "animalClass": "Amphibian",
     "species": "Salamander",
     "description": [
-      "This small, cute salamander is endemic to lakes and canals in Mexico, famous for retaining larval features into adulthood."
+      "I’m a salamander from Mexico. I keep my feathery gills even when I grow up."
     ],
     "habitat": ["Freshwater lakes", "Canals"],
     "difficulty": "Hard",
-    "food": ["Worms", "Small fish", "Crustaceans"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1682428999927-5be191db3882?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1656039592551-3e767f689272?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Worms", "Small fish", "Crustaceans"]
   }
 ]

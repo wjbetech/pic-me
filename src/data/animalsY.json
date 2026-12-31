@@ -6,16 +6,11 @@
     "animalClass": "Mammal",
     "species": "Bovid",
     "description": [
-      "These long-haired mammals are adapted to high-altitude environments in the Himalayas, used as pack animals and for milk and meat."
+      "I’m a shaggy relative of cattle. My long hair keeps me warm high in the Himalayas."
     ],
     "habitat": ["High-altitude grasslands"],
     "difficulty": "Medium",
-    "food": ["Grasses", "Herbs"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1599137258505-8871bd07cbbb?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8eWFrfGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Grasses", "Herbs"]
   },
   {
     "id": "y-2",
@@ -24,16 +19,11 @@
     "animalClass": "Bird",
     "species": "Passerine",
     "description": [
-      "This small bird has bright yellow plumage and is commonly found in open countryside."
+      "I’m a farmland bird. My song sounds like “a little bit of bread and no cheese”."
     ],
     "habitat": ["Farmland", "Hedgerows"],
     "difficulty": "Hard",
-    "food": ["Seeds", "Insects"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1660421303378-f67285208b1c?q=80&w=1505&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Seeds", "Insects"]
   },
   {
     "id": "y-3",
@@ -42,16 +32,11 @@
     "animalClass": "Crustacean",
     "species": "Freshwater crayfish",
     "description": [
-      "These blue-ish freshwater crayfish are native to Australia, living in rivers, lakes and wetlands"
+      "I’m an Australian crayfish with two front claws. I dig burrows in muddy riverbanks."
     ],
     "habitat": ["Rivers", "Lakes", "Wetlands"],
     "difficulty": "Easy",
-    "food": ["Small invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1520302518758-2c89d092abde?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8eWFiYnl8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Water plants", "Decaying leaves", "Small animals"]
   },
   {
     "id": "y-4",
@@ -60,15 +45,10 @@
     "animalClass": "Bird",
     "species": "Warbler",
     "description": [
-      "This small New World warbler has a distinctive black mask in males, frequent in marshy and shrubby habitats."
+      "I’m a small bird that hides in marshes. Males wear a black mask and a golden bib."
     ],
     "habitat": ["Marshes", "Scrub"],
     "difficulty": "Medium",
-    "food": ["Insects", "Spiders"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1654050029789-8fb0cf674d08?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8eWVsbG93dGhyb2F0fGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Insects", "Spiders"]
   }
 ]

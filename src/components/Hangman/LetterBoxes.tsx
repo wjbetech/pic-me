@@ -16,16 +16,22 @@ export default function LetterBoxes({
   const words = raw.split(/\s+/).filter((w) => w.length > 0);
 
   return (
-    <div className="letter-boxes" aria-live="polite">
+    <div
+      className="letter-boxes"
+      aria-live={gameState === "playing" ? "polite" : "off"}
+    >
       {words.map((word, i) => (
         <div key={i}>
           {word.split("").map((char, j) => {
-            const shown =
-              !/[A-Z]/.test(char) ||
-              guessedLetters.has(char) ||
-              gameState !== "playing";
+            const found = !/[A-Z]/.test(char) || guessedLetters.has(char);
+            const shown = found || gameState !== "playing";
             return (
-              <span key={j} className="font-bold" data-shown={shown}>
+              <span
+                key={j}
+                className="font-bold"
+                data-shown={shown}
+                data-missed={(gameState === "lost" && !found) || undefined}
+              >
                 {shown ? char : <span className="sr-only">Blank</span>}
               </span>
             );

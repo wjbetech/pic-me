@@ -37,6 +37,21 @@ export const sources = [
     "https://lemur.duke.edu/discover/meet-the-lemurs/ring-tailed-lemur/",
   ],
   [
+    "Raccoons",
+    "Olympic National Park",
+    "https://www.nps.gov/olym/learn/nature/raccoon.htm",
+  ],
+  [
+    "Yabbies",
+    "NSW Fisheries",
+    "https://www.dpird.nsw.gov.au/fishing/fish-species/species-list/yabby/fishing-for-yabbies",
+  ],
+  [
+    "Fireflies",
+    "Oklahoma State University",
+    "https://extension.okstate.edu/fact-sheets/an-introduction-to-fireflies",
+  ],
+  [
     "Watching wildlife",
     "National Park Service",
     "https://www.nps.gov/articles/000/wildlifewatching.htm",

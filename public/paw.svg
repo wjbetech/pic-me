@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#ffda56"/><g fill="#103e34" transform="rotate(-12 20 20)"><ellipse cx="8" cy="16" rx="3.4" ry="5"/><ellipse cx="15.5" cy="10" rx="3.5" ry="5.5"/><ellipse cx="24.5" cy="10" rx="3.5" ry="5.5"/><ellipse cx="32" cy="16" rx="3.4" ry="5"/><path d="M10 32C5 27 14 17 20 17s15 10 10 15c-3 3-6 0-10 0s-7 3-10 0"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58 58">
+  <defs>
+    <!-- The wordmark uses the same paw without the favicon background. -->
+    <g id="paw">
+      <ellipse cx="6.5" cy="18" rx="5" ry="7.4" transform="rotate(-24 6.5 18)" />
+      <ellipse cx="17.2" cy="9.5" rx="5.7" ry="8.3" transform="rotate(-9 17.2 9.5)" />
+      <ellipse cx="30.8" cy="9.5" rx="5.7" ry="8.3" transform="rotate(9 30.8 9.5)" />
+      <ellipse cx="41.5" cy="18" rx="5" ry="7.4" transform="rotate(24 41.5 18)" />
+      <path d="M3.8 18q-.5-2.4.8-3.8M14.5 9q0-3 1.7-4.1M28 9q.3-3 2.4-4.1M39.6 17.4q.8-2.3 2.6-3.3"
+        stroke="var(--paper, #ffda56)" stroke-width="1.9" stroke-linecap="round" fill="none" opacity=".65" />
+      <path fill-rule="evenodd" d="M24 19.5c-6.6 0-8.3 5.2-13.3 10.3C4 36.8 8 46.2 16 44.1c3.5-.9 5.4-2 8-2s4.5 1.1 8 2c8 2.1 12-7.3 5.3-14.3C32.3 24.7 30.6 19.5 24 19.5Zm-6.3 16.6C16 29.4 22.4 26.3 31 26c-.1 8.6-5.1 13.3-11 11l6.7-7Z" />
+    </g>
+  </defs>
+  <rect width="58" height="58" rx="17" fill="#ffda56" />
+  <use href="#paw" transform="translate(5 6) rotate(-13 24 23)" fill="#103e34" />
+</svg>

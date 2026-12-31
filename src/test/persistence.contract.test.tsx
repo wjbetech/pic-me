@@ -53,6 +53,7 @@ describe("persistence contract", () => {
 
     // Writer side: user starts Hangman.
     fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
+    fireEvent.click(screen.getByRole("button", { name: "Start game" }));
     await Promise.resolve();
 
     // Reader side (what App does): same module API, same key, same encoding.
@@ -94,6 +95,7 @@ describe("persistence contract", () => {
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: "Quiz me" }));
     fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
+    fireEvent.click(screen.getByRole("button", { name: "Start game" }));
     await Promise.resolve();
 
     const allKeys = [

@@ -4,6 +4,8 @@ import { LuBookOpen, LuLightbulb, LuLeaf } from "react-icons/lu";
 import { entries, type Entry } from "../../data/wildlife";
 import { MathRandom } from "../../game-core/random";
 import { shuffled } from "../../game-core/rotation";
+import { ModeArt } from "../common/ModeArt";
+import { useChoiceFocus } from "../common/useChoiceFocus";
 import normalizeAnswer from "../../utils/normalizeAnswer";
 import "./wildQuiz.css";
 
@@ -57,6 +59,7 @@ function practiceFor(current: Entry) {
 
 export default function QuickQuiz({ current, onClose, onChooseGame }: Props) {
   const [{ animal, names, letters }] = useState(() => practiceFor(current));
+  const keepFocus = useChoiceFocus();
   const [step, setStep] = useState(0);
   const [misses, setMisses] = useState<string[]>([]);
   const [hint, setHint] = useState<"wrong" | "hint" | null>(null);
@@ -144,7 +147,11 @@ export default function QuickQuiz({ current, onClose, onChooseGame }: Props) {
         </button>
         <div className="practice-copy">
           <div className="guide-label">
-            <LuBookOpen aria-hidden />
+            {step === 1 ? (
+              <ModeArt mode="hangman" />
+            ) : (
+              <LuBookOpen aria-hidden />
+            )}
             {mode}
             <span className="steps">
               {step + 1} of {steps.length}
@@ -263,7 +270,10 @@ export default function QuickQuiz({ current, onClose, onChooseGame }: Props) {
                         data-result={
                           right ? "right" : missed ? "wrong" : undefined
                         }
-                        onClick={() => choose(value)}
+                        onClick={(event) => {
+                          keepFocus(event);
+                          choose(value);
+                        }}
                       >
                         {step === 0 && (
                           <span className="answer-letter" aria-hidden>

@@ -6,16 +6,11 @@
     "animalClass": "Mammal",
     "species": "Big cat",
     "description": [
-      "This is a big cat native to the Americas, known for its powerful bite and spotted coat."
+      "I’m a big cat in the Americas. Many dark rings on my coat have smaller spots inside."
     ],
     "habitat": ["Rainforests", "Wetlands"],
     "difficulty": "Medium",
-    "food": ["Mammals", "Reptiles", "Birds"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1664304400278-8152cba3da20?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8amFndWFyfGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Mammals", "Reptiles", "Birds"]
   },
   {
     "id": "j-2",
@@ -24,16 +19,11 @@
     "animalClass": "Bird",
     "species": "Passerine bird",
     "description": [
-      "This small bird is known for its striking blue, black, and white feathers."
+      "I’m a woodland bird with a bright blue patch on each wing. I hide acorns for winter."
     ],
     "habitat": ["Woodlands", "Parks"],
     "difficulty": "Medium",
-    "food": ["Seeds", "Nuts", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1667417468327-ec3209d57041?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8amF5JTIwYmlyZHxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Seeds", "Nuts", "Invertebrates"]
   },
   {
     "id": "j-3",
@@ -42,16 +32,11 @@
     "animalClass": "Mammal",
     "species": "Rodent",
     "description": [
-      "This small, hopping desert rodents with long hind legs is adapted for rapid movement."
+      "I’m a tiny desert rodent. I hop on long back legs and balance with my long tail."
     ],
     "habitat": ["Deserts", "Arid regions"],
     "difficulty": "Hard",
-    "food": ["Seeds", "Plant material"],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Four-toes-jerboa.jpg"
-      }
-    ]
+    "food": ["Seeds", "Plant material"]
   },
   {
     "id": "j-4",
@@ -60,16 +45,11 @@
     "animalClass": "Mammal",
     "species": "Canid",
     "description": [
-      "This medium-sized canid is found in Africa and Eurasia, and will eat almost anything"
+      "I’m a wild dog with a pointed nose. I often live in a pair and scavenge for food."
     ],
     "habitat": ["Grasslands", "Scrublands"],
     "difficulty": "Medium",
-    "food": ["Small mammals", "Birds", "Carrion"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1714500001429-bbed6b86b9fb?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8amFja2FsfGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Small mammals", "Birds", "Carrion"]
   },
   {
     "id": "j-5",
@@ -78,15 +58,10 @@
     "animalClass": "Invertebrate",
     "species": "Jellyfish",
     "description": [
-      "These animals are gelatinous marine animals with tentacles and stinging cells for capturing prey."
+      "My soft, bell-shaped body floats in the sea. My trailing tentacles can sting."
     ],
     "habitat": ["Open ocean", "Coastal waters"],
     "difficulty": "Easy",
-    "food": ["Plankton", "Small fish"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1508311603478-ce574376c3cf?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8amVsbHlmaXNofGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Plankton", "Small fish"]
   }
 ]

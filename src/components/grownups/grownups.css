@@ -1,0 +1,213 @@
+.adult-guide {
+  --reading: clamp(1.04rem, 1.28vw, 1.14rem);
+  --section-space: clamp(2.6rem, 5.25vw, 4.6rem);
+  font-size: var(--reading);
+}
+.adult-guide :is(h1, h2, h3) { font-weight: 730; text-wrap: balance; }
+.adult-guide :is(h3, dt) {
+  font: 690 1.5rem/1.18 var(--display);
+  letter-spacing: -.015em;
+}
+.adult-guide :is(p, dd) { max-width: 68ch; text-wrap: pretty; }
+.adult-guide button { font-size: 1.1rem; }
+.adult-guide button svg { flex-shrink: 0; }
+.adult-guide button:focus-visible { outline-color: var(--accent); }
+.adult-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 46px;
+  color: var(--accent);
+  font-weight: 850;
+}
+.adult-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.adult-intro {
+  position: relative;
+  background: #103e34;
+  color: #fffdf5;
+  padding-block: clamp(2.3rem, 4.5vw, 4.2rem);
+}
+.adult-intro img {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 47%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 78% center;
+  clip-path: ellipse(98% 130% at 98% 50%);
+}
+.adult-intro h1 { font-size: clamp(2.65rem, 5.9vw, 5.15rem); }
+.adult-intro p {
+  color: #e4f4dd;
+  margin: .8rem 0 1.65rem;
+  width: 48%;
+  max-width: 42ch;
+  font-size: clamp(1.08rem, 1.5vw, 1.35rem);
+}
+.adult-intro fieldset, .adult-intro label, .adult-materials, .adult-materials span, .adult-actions {
+  display: flex;
+  align-items: center;
+}
+.adult-intro fieldset {
+  width: fit-content;
+  max-width: 100%;
+  padding: .3rem;
+  border-radius: 99px;
+  background: #092d26;
+}
+.adult-intro label {
+  position: relative;
+  cursor: pointer;
+  gap: .55rem;
+  padding: .45rem 1.25rem;
+  min-height: 48px;
+  border-radius: 99px;
+  font: 670 1.18rem/1.15 var(--display);
+  transition: color .14s ease-out, background-color .14s ease-out;
+}
+.adult-intro input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.adult-intro label svg { flex-shrink: 0; }
+.adult-intro label:has(:checked) { color: var(--on-action); background: var(--action); }
+.adult-intro label:has(:focus-visible) { outline: 3px solid white; outline-offset: 3px; }
+@media (hover: hover) {
+  .adult-intro label:not(:has(:checked)):hover { background: #245347; }
+}
+
+.adult-lesson, .adult-games, .adult-questions { padding-block: var(--section-space); }
+.adult-overview {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.adult-materials {
+  margin-top: .75rem;
+  gap: .45rem 1.3rem;
+  flex-wrap: wrap;
+  color: var(--muted);
+}
+.adult-materials span { flex-shrink: 0; gap: .45rem; color: var(--accent); font-weight: 850; }
+.adult-print { text-align: center; flex-shrink: 0; }
+.adult-print p { margin-top: .55rem; font-size: .93rem; color: var(--muted); }
+.adult-goal { margin: 1.55rem 0 2.15rem; font-size: 1.25rem; font-weight: 780; }
+.adult-plan, .adult-games .wrap, .adult-questions {
+  display: grid;
+  gap: 3rem 7%;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
+}
+.adult-plan ol { counter-reset: teaching-step; }
+.adult-plan li {
+  position: relative;
+  counter-increment: teaching-step;
+  padding: .3rem 0 0 3.7rem;
+}
+.adult-plan li + li { margin-top: 1.8rem; }
+.adult-plan li::before {
+  content: counter(teaching-step);
+  position: absolute;
+  inset: 0 auto auto 0;
+  display: grid;
+  place-items: center;
+  width: 2.65rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--wash);
+  color: var(--accent);
+  font: 750 1.5rem/1 var(--display);
+}
+.adult-plan h3 span {
+  margin-left: .6rem;
+  font: 800 1rem/1 var(--font-body);
+  white-space: nowrap;
+  letter-spacing: 0;
+  color: var(--accent);
+}
+.adult-plan p, .adult-games dd, .adult-questions p { margin-top: .5rem; color: var(--muted); }
+.adult-notes { background: var(--wash); border-radius: 20px; padding: clamp(1.4rem, 2.5vw, 2.15rem); font-size: 1rem; }
+.adult-notes h3 { font-size: 1.32rem; }
+.adult-notes h3:not(:first-child) { margin-top: 1.45rem; }
+.adult-notes p.adult-example { margin-top: .9rem; color: var(--accent); font-size: 1.1rem; font-weight: 800; }
+.adult-actions { gap: .5rem 1.6rem; flex-wrap: wrap; margin-top: 1.95rem; }
+
+.adult-games { background: var(--wash); }
+.adult-games .wrap, .adult-questions { grid-template-columns: minmax(0, 39%) minmax(0, 1fr); }
+.adult-games p { margin-top: 1rem; }
+.adult-games dt:not(:first-child) { margin-top: 1.5rem; }
+.adult-questions details { border-top: 1px solid var(--line); }
+.adult-questions details:last-child { border-bottom: 1px solid var(--line); }
+.adult-questions details[open] { padding-bottom: 1.35rem; }
+.adult-questions p { margin: 0; }
+.adult-questions button { margin-top: .5rem; }
+.adult-worksheet, .adult-copy-guide { display: none; }
+
+@media screen and (max-width: 900px) {
+  .adult-plan, .adult-games .wrap, .adult-questions { gap: 2rem 4%; }
+  .adult-plan { grid-template-columns: minmax(0, 1fr) minmax(0, 41%); }
+  .adult-plan li { padding-left: 3rem; }
+  .adult-plan li::before { width: 2.25rem; font-size: 1.3rem; }
+  .adult-intro label { padding-inline: 1rem; }
+}
+@media screen and (max-width: 750px) {
+  .adult-guide .wrap { max-width: 540px; }
+  .adult-intro { padding: 0 0 2rem; }
+  .adult-intro img { position: static; width: 100%; height: clamp(140px, 26svh, 250px); clip-path: none; margin-bottom: 1.5rem; }
+  .adult-intro p { width: auto; margin: .5rem 0 1.15rem; }
+  .adult-intro label { font-size: 1.08rem; }
+  .adult-intro h1 { font-size: clamp(2.3rem, 10.2vw, 3.45rem); }
+  .adult-plan, .adult-games .wrap, .adult-questions { grid-template-columns: 1fr; }
+  .adult-overview { flex-direction: column; }
+  .adult-materials { gap: .3rem .9rem; font-size: 1rem; }
+  .adult-print { display: flex; align-items: center; gap: .5rem 1rem; flex-wrap: wrap; }
+  .adult-print p { margin: 0; }
+  .adult-goal { margin-block: 1.5rem; font-size: 1.16rem; }
+  .adult-plan h3 { font-size: 1.3rem; }
+  .adult-actions { gap: .4rem 1rem; margin-top: 1.4rem; }
+  .adult-guide button { font-size: 1.05rem; }
+}
+@media screen and (max-width: 380px) {
+  .adult-intro label { padding-inline: .8rem; font-size: 1rem; gap: .4rem; }
+  .adult-plan li { padding-left: 2.6rem; }
+  .adult-plan li::before { width: 2rem; }
+}
+
+/* The selected plan prints first, then a separate sheet for each learner. */
+@media print {
+  .adult-guide {
+    --ink: #111;
+    --accent: #111;
+    --muted: #222;
+    --wash: white;
+    color: var(--ink);
+    background: white;
+    font-size: 11pt;
+    line-height: 1.32;
+  }
+  .adult-intro, .adult-games, .adult-questions, .adult-print, .adult-actions { display: none; }
+  .adult-copy-guide { display: block; margin-bottom: 6pt; font-size: 10pt; font-weight: 800; }
+  .adult-overview { display: block; }
+  .adult-materials { margin-top: 6pt; }
+  .adult-guide .adult-lesson { padding: 0; width: 100%; }
+  .adult-guide .adult-lesson h2, .adult-guide .adult-worksheet h2 { font-size: 22pt; }
+  .adult-guide :is(p, dd) { max-width: none; }
+  .adult-goal { font-size: 12pt; margin: 11pt 0; }
+  .adult-plan { display: block; }
+  .adult-plan :is(li, .adult-notes) { break-inside: avoid; }
+  .adult-plan li { padding: 0 0 0 18pt; }
+  .adult-plan li::before { width: auto; font-size: 13pt; content: counter(teaching-step) "."; }
+  .adult-plan li + li, .adult-notes h3:not(:first-child) { margin-top: 10pt; }
+  .adult-plan h3 { font-size: 13pt; }
+  .adult-plan h3 span { font-size: 10pt; }
+  .adult-plan p, .adult-notes p.adult-example { margin-top: 3pt; font-size: 11pt; }
+  .adult-notes { padding: 12pt 0 0; margin-top: 12pt; border-radius: 0; border-top: 1px solid; }
+  .adult-worksheet { display: block; break-before: page; }
+  .adult-worksheet p { margin-top: 7pt; font-size: 12pt; }
+  .adult-worksheet > div { break-inside: avoid; }
+  .adult-worksheet h3 { margin: 12pt 0 5pt; font-size: 14pt; break-after: avoid; }
+  .adult-sketch { height: 58mm; border: 1px solid; }
+  .adult-writing { height: 10mm; border-bottom: 1px solid; }
+  .adult-answer { margin-top: 16pt; border-top: 1.5pt dotted; }
+  .adult-answer p { font-size: 10pt; margin-top: 5pt; }
+  .adult-answer h3 { margin-top: 6pt; }
+}

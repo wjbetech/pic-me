@@ -6,40 +6,24 @@
     "animalClass": "Mammal",
     "species": "Bison",
     "description": [
-      "This animal is a large herbivore native to North America, known for its massive head and shaggy mane."
+      "Look for my shaggy head and high shoulders as I graze on the plains of North America."
     ],
     "habitat": ["Grasslands", "Plains", "River Valleys"],
     "difficulty": "Medium",
-    "food": ["Grass", "Plants", "Lichen", "Leaves"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1669048780181-2edd0310afc1?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGFtZXJpY2FuJTIwYmlzb258ZW58MHx8MHx8fDA%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1690122172311-204bc3e044e5?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YW1lcmljYW4lMjBiaXNvbnxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Grass", "Plants", "Lichen", "Leaves"]
   },
   {
     "id": "b-2",
     "commonName": "Badger",
-    "latinName": "Meles meles",
+    "latinName": "Taxidea taxus",
     "animalClass": "Mammal",
     "species": "Badger",
     "description": [
-      "These stout, short-legged mammals are known for their digging and burrowing habits."
+      "I dig with strong claws on short legs. Many of my relatives have stripes on their faces."
     ],
     "habitat": ["Woodlands", "Grasslands", "Farmland"],
     "difficulty": "Medium",
-    "food": ["Earthworms", "Insects", "Roots", "Small mammals"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1563136073-32c6255d1e84?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1590160061765-a8ee479e9666?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Ground squirrels", "Mice", "Insects"]
   },
   {
     "id": "b-3",
@@ -48,19 +32,11 @@
     "animalClass": "Mammal",
     "species": "Primate",
     "description": [
-      "These large Old World monkeys have sharp teeth and short tails"
+      "I’m a monkey with a long, doglike face. I travel on the ground with my troop."
     ],
     "habitat": ["Savannas", "Woodlands", "Rocky areas"],
     "difficulty": "Medium",
-    "food": ["Fruits", "Roots", "Small animals", "Seeds"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1710025074062-912b4df09fa9?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1709554555535-d9c104aca75f?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Fruits", "Roots", "Small animals", "Seeds"]
   },
   {
     "id": "b-4",
@@ -69,19 +45,11 @@
     "animalClass": "Fish",
     "species": "Fish",
     "description": [
-      "These predatory marine fish are known for their elongated bodies and sharp teeth."
+      "I’m a long, slim ocean fish. My lower jaw sticks out and my teeth are sharp."
     ],
     "habitat": ["Coastal waters", "Reefs", "Open ocean"],
     "difficulty": "Medium",
-    "food": ["Fish", "Cephalopods"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1661927951140-dc5de87bc8c7?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1646798578579-12e2bcc5864b?q=80&w=1631&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Cephalopods"]
   },
   {
     "id": "b-5",
@@ -90,19 +58,11 @@
     "animalClass": "Mammal",
     "species": "Bat",
     "description": [
-      "This is the only mammal capable of sustained flight and is famous in horror folklore."
+      "I’m a mammal that can fly. My wings stretch between my long fingers."
     ],
     "habitat": ["Caves", "Forests", "Urban areas"],
     "difficulty": "Easy",
-    "food": ["Insects", "Fruit", "Nectar"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1696766418617-e23603fe88b5?q=80&w=1478&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1565416390047-caa35495938a?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Insects", "Fruit", "Nectar"]
   },
   {
     "id": "b-6",
@@ -111,18 +71,10 @@
     "animalClass": "Mammal",
     "species": "Rodent",
     "description": [
-      "These large rodents are known for building dams and lodges using wood and mud."
+      "I have a flat tail and strong front teeth. I use branches and mud to build dams."
     ],
     "habitat": ["Rivers", "Streams", "Wetlands"],
     "difficulty": "Easy",
-    "food": ["Bark", "Aquatic plants", "Leaves"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1675716926653-8f4529595012?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1609377419340-9dd8aabe3825?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Bark", "Aquatic plants", "Leaves"]
   }
 ]

@@ -44,7 +44,16 @@ afterEach(() => {
   window.localStorage.clear();
 });
 
-describe("optional game settings", () => {
+describe("settings before each game", () => {
+  function click(name: string | RegExp) {
+    fireEvent.click(screen.getByRole("button", { name }));
+  }
+
+  function returnToPicker() {
+    click("Back");
+    click("Pick a game");
+  }
+
   function setHints(game: string, value: string) {
     const section = within(screen.getByRole("group", { name: game }));
     fireEvent.change(section.getByRole("combobox", { name: "Hints" }), {
@@ -52,21 +61,25 @@ describe("optional game settings", () => {
     });
   }
 
-  it("saves hints separately and keeps them when switching between the guide and selector", () => {
+  it("saves hints separately when switching between the guide and selector", () => {
     render(<App />);
-    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
+    click(/^Multiple Choice/);
     setHints("Multiple Choice", "diet");
-    fireEvent.click(screen.getByRole("button", { name: "Done" }));
-    fireEvent.click(screen.getByRole("button", { name: "Quiz me" }));
-    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
+    click("Start game");
+    returnToPicker();
+    click(/^Hangman/);
     setHints("Hangman", "description");
+    click("Start game");
     const settings = persistence.config.load<Settings>("settings");
     expect(settings?.mcHints).toEqual({ enabled: true, type: "diet" });
     expect(settings?.hangmanHints).toEqual({
       enabled: true,
       type: "description",
     });
+    returnToPicker();
+    click(/^Hangman/);
     setHints("Hangman", "off");
+    click("Start game");
     expect(
       persistence.config.load<Settings>("settings")?.hangmanHints?.enabled,
     ).toBe(false);
@@ -75,28 +88,58 @@ describe("optional game settings", () => {
     ).toBe(true);
   });
 
-  it("uses changed settings immediately and lets players reset them", () => {
+  it("applies the draft on start and resets this game's options without disturbing another mode", () => {
+    persistence.config.save("settings", { blur: 3, showDescription: true });
     render(<App />);
-    fireEvent.click(screen.getByRole("button", { name: "Quiz me" }));
-    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
-    fireEvent.click(screen.getByRole("button", { name: "More lives" }));
+    click("Quiz me");
+    click(/^Hangman/);
+    click("More lives");
+    setHints("Hangman", "diet");
     fireEvent.change(screen.getByRole("combobox", { name: "Rounds" }), {
       target: { value: "20" },
     });
-    fireEvent.click(screen.getByRole("button", { name: "Close settings" }));
-    fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
-    expect(screen.getByText("Round 1 of 20")).toBeVisible();
-    expect(screen.getByText(/Lives:/)).toHaveTextContent("Lives: 6");
-    fireEvent.click(screen.getByRole("button", { name: "Back" }));
-    fireEvent.click(screen.getByRole("button", { name: "Pick a game" }));
-    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
-    fireEvent.click(screen.getByRole("button", { name: "Reset to defaults" }));
-    expect(screen.getByLabelText("Starting lives")).toHaveValue(5);
-    expect(screen.getByRole("combobox", { name: "Rounds" })).toHaveValue("10");
     expect(persistence.config.load<Settings>("settings")).toMatchObject({
       rounds: 10,
       lives: 5,
     });
+    click("Start game");
+    expect(screen.getByText("Round 1 of 20")).toBeVisible();
+    expect(screen.getByText(/Lives:/)).toHaveTextContent("Lives: 6");
+    returnToPicker();
+    click(/^Hangman/);
+    click("Reset to defaults");
+    expect(screen.getByLabelText("Starting lives")).toHaveValue(5);
+    expect(screen.getByRole("combobox", { name: "Rounds" })).toHaveValue("10");
+    expect(screen.getByRole("combobox", { name: "Hints" })).toHaveValue("off");
+    expect(persistence.config.load<Settings>("settings")).toMatchObject({
+      rounds: 20,
+      lives: 6,
+    });
+    click("Start game");
+    expect(persistence.config.load<Settings>("settings")).toMatchObject({
+      rounds: 10,
+      lives: 5,
+      blur: 3,
+      showDescription: true,
+    });
+  });
+
+  it("cancels a pending setup on Escape without starting a game or changing saved lives", () => {
+    persistence.config.save("settings", { lives: 7 });
+    render(<App />);
+    click(/^Hangman/);
+    click("More lives");
+    expect(screen.getByLabelText("Starting lives")).toHaveValue(8);
+    // Browsers send a native cancel event on Escape inside a modal dialog.
+    fireEvent(
+      screen.getByRole("dialog"),
+      new Event("cancel", { cancelable: true }),
+    );
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(persistence.progress.load("mode")).toBeNull();
+    expect(persistence.config.load<Settings>("settings")?.lives).toBe(7);
+    click(/^Hangman/);
+    expect(screen.getByLabelText("Starting lives")).toHaveValue(7);
   });
 });
 

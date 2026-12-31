@@ -6,40 +6,24 @@
     "animalClass": "Mammal",
     "species": "Rodent",
     "description": [
-      "This animal is the largest rodent in the world, native to South America and known for its semi-aquatic lifestyle."
+      "I’m the world’s biggest rodent. I eat grass and love swimming in South American rivers."
     ],
     "habitat": ["Forests", "Rivers", "Marshes", "Swamps"],
     "difficulty": "Medium",
-    "food": ["Grass", "Plants", "Leaves"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1716064554838-f9ae49db992b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1604890532411-cb935dc9133c?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Grass", "Plants", "Leaves"]
   },
   {
     "id": "c-2",
-    "commonName": "Caiman Crocodile",
+    "commonName": "Spectacled Caiman",
     "latinName": "Caiman crocodilus",
     "animalClass": "Reptile",
     "species": "Crocodilian",
     "description": [
-      "This animal is a small to medium-sized crocodilian found in Central and South American freshwater habitats."
+      "I’m a river reptile. A bony ridge between my eyes makes me look like I wear glasses."
     ],
     "habitat": ["Rivers", "Swamps", "Wetlands"],
     "difficulty": "Medium",
-    "food": ["Fish", "Amphibians", "Small mammals"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1698245605074-f7634ddbdae6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1721928978075-c2c683946322?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Amphibians", "Small mammals"]
   },
   {
     "id": "c-3",
@@ -48,37 +32,24 @@
     "animalClass": "Mammal",
     "species": "Big Cat",
     "description": [
-      "This is the fastest land animal, built for short bursts of high-speed pursuit across open terrain."
+      "I’m the fastest runner on land. My coat has spots and dark lines run down my face."
     ],
     "habitat": ["Savannas", "Grasslands", "Open plains"],
     "difficulty": "Easy",
-    "food": ["Large mammals", "Deer", "Antelope"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?q=80&w=1215&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1526246708488-d433888791b7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Gazelles", "Small antelopes", "Hares"]
   },
   {
     "id": "c-4",
     "commonName": "Crane",
     "latinName": "Gruidae",
-    "animalClass": "Large bird",
+    "animalClass": "Bird",
     "species": "Crane",
     "description": [
-      "This animal is a large, long-legged and long-necked bird often associated with wetlands and grasslands."
+      "I’m a tall bird that dances and flies with my long neck stretched out in front."
     ],
     "habitat": ["Wetlands", "Marshes", "Grasslands"],
     "difficulty": "Medium",
-    "food": ["Plants", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1712097897384-515c8eb2c779?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Plants", "Invertebrates"]
   },
   {
     "id": "c-5",
@@ -87,7 +58,7 @@
     "animalClass": "Mammal",
     "species": "Canid",
     "description": [
-      "The animal is a highly adaptable canid native to North America, thriving in a wide range of habitats including urban areas."
+      "I’m a wild dog with pointed ears. You might hear my high yips in North American cities."
     ],
     "habitat": [
       "Forests",
@@ -97,32 +68,19 @@
       "Great Plains"
     ],
     "difficulty": "Medium",
-    "food": ["Rodents", "Birds", "Fruits"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1661954689066-3d39e5054084?q=80&w=1232&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1493911324503-e5c8bf9df181?q=80&w=2144&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Rodents", "Birds", "Fruits"]
   },
   {
     "id": "c-6",
     "commonName": "Horseshoe Crab",
-    "latinName": "Tachypleus gigas",
+    "latinName": "Limulus polyphemus",
     "animalClass": "Arthropod",
-    "species": "Crab",
+    "species": "Horseshoe crab",
     "description": [
-      "This animal is in fact not a crab at all, but an arthropod, prized for its blue blood used in medicine."
+      "I crawl along the sea floor with a curved shell, a long pointed tail and blue blood."
     ],
     "habitat": ["Oceans", "Seagrass", "Shores"],
     "difficulty": "Medium",
-    "food": ["Worms", "Clams", "Snails", "Fish"],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Tachypleus_gigas.JPG/960px-Tachypleus_gigas.JPG"
-      }
-    ]
+    "food": ["Worms", "Clams", "Snails", "Fish"]
   }
 ]

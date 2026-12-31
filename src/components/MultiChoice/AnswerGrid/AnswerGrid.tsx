@@ -1,3 +1,4 @@
+import { useChoiceFocus } from "../../common/useChoiceFocus";
 import { FiX } from "react-icons/fi";
 
 export default function AnswerGrid({
@@ -9,6 +10,7 @@ export default function AnswerGrid({
   wrong: string[];
   onChoose: (answer: string) => void;
 }) {
+  const keepFocus = useChoiceFocus();
   return (
     <div className="wild-answers" role="group" aria-label="Animal names">
       {options.map((option, index) => {
@@ -18,7 +20,10 @@ export default function AnswerGrid({
             key={option}
             disabled={missed}
             data-result={missed ? "wrong" : undefined}
-            onClick={() => onChoose(option)}
+            onClick={(event) => {
+              keepFocus(event);
+              onChoose(option);
+            }}
           >
             <span className="answer-letter" aria-hidden>
               {missed ? <FiX /> : "ABCD"[index]}

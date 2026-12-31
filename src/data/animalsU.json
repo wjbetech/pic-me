@@ -6,16 +6,11 @@
     "animalClass": "Mammal",
     "species": "Primate",
     "description": [
-      "These short-tailed New World monkeys have distinctive faces, native to Amazonian forests."
+      "I’m a shaggy monkey from the Amazon with a very short tail and strong jaws for seeds."
     ],
     "habitat": ["Tropical forests"],
     "difficulty": "Hard",
-    "food": ["Fruit", "Seeds"],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Uakari_male.jpg"
-      }
-    ]
+    "food": ["Fruit", "Seeds"]
   },
   {
     "id": "u-4",
@@ -24,15 +19,10 @@
     "animalClass": "Mammal",
     "species": "Sheep",
     "description": [
-      "This wild sheep of central and south Asia inhabits mountainous and arid regions."
+      "I’m a wild sheep from the hills of Asia. Males grow big horns that curl back."
     ],
     "habitat": ["Mountains", "Arid regions"],
     "difficulty": "Hard",
-    "food": ["Grasses", "Shrubs"],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Ovis_vignei_bochariensis.jpg"
-      }
-    ]
+    "food": ["Grasses", "Shrubs"]
   }
 ]

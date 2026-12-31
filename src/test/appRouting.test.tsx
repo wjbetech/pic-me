@@ -1,6 +1,12 @@
 // @vitest-environment jsdom
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react";
 import App from "../App";
 import { persistence } from "../game-core/persistence";
 
@@ -31,6 +37,7 @@ beforeEach(() => {
 
 afterEach(() => {
   cleanup();
+  vi.unstubAllGlobals();
   window.sessionStorage.clear();
   window.localStorage.clear();
 });
@@ -84,16 +91,47 @@ describe("App routing", () => {
     seedNavigation({ route: "hangman-config", mode: "hangman" });
     render(<App />);
     expect(screen.getByRole("heading", { name: "Pick a game!" })).toBeVisible();
-    fireEvent.click(screen.getByRole("button", { name: "Game settings" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
     expect(screen.getByLabelText("Starting lives")).toHaveValue(5);
   });
 
   it("returns to the picker after leaving a game", () => {
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: /^Hangman/ }));
+    fireEvent.click(screen.getByRole("button", { name: "Start game" }));
     fireEvent.click(screen.getByRole("button", { name: "Back" }));
     fireEvent.click(screen.getByRole("button", { name: "Pick a game" }));
     expect(screen.getByRole("heading", { name: "Pick a game!" })).toBeVisible();
     expect(screen.queryByRole("dialog")).toBeNull();
   });
+
+  it.each(["immediately", "after reloading"])(
+    "returns to the same spot and game card when leaving for home %s",
+    async (when) => {
+      const scrollTo = vi.fn();
+      vi.stubGlobal("scrollTo", scrollTo);
+      render(<App />);
+      vi.stubGlobal("scrollY", 1420);
+      const card = screen.getByRole("button", { name: /^Hangman/ });
+      card.focus();
+      fireEvent.click(card);
+      fireEvent.click(screen.getByRole("button", { name: "Start game" }));
+
+      vi.stubGlobal("scrollY", 0);
+      if (when === "after reloading") {
+        cleanup();
+        render(<App />);
+      }
+      scrollTo.mockClear();
+      fireEvent.click(screen.getByRole("button", { name: "Back" }));
+      fireEvent.click(screen.getByRole("button", { name: /Back to home/i }));
+      await waitFor(() => {
+        expect(scrollTo).toHaveBeenLastCalledWith(
+          expect.objectContaining({ top: 1420, behavior: "instant" }),
+        );
+        expect(screen.getByRole("button", { name: /^Hangman/ })).toHaveFocus();
+      });
+      expect(persistence.progress.load("homePosition")).toBeNull();
+    },
+  );
 });

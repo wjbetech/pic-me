@@ -6,16 +6,11 @@
     "animalClass": "Bird",
     "species": "Game",
     "description": [
-      "These small ground-dwelling birds are often found in grasslands and agricultural areas, feeding on seeds and insects."
+      "I’m a small, round bird. I look for seeds in the grass and burst into flight when startled."
     ],
     "habitat": ["Grasslands", "Farmlands"],
     "difficulty": "Medium",
-    "food": ["Seeds", "Insects"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1693621359107-717f6d8ab3e0?q=80&w=1499&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Seeds", "Insects"]
   },
   {
     "id": "q-2",
@@ -24,16 +19,11 @@
     "animalClass": "Mammal",
     "species": "Marsupial",
     "description": [
-      "These small marsupials from Western Australia are known for their friendly appearance and rounded face."
+      "I’m a small plant eater from Western Australia. My round face makes me look like I’m smiling."
     ],
     "habitat": ["Shrublands", "Coastal areas"],
     "difficulty": "Medium",
-    "food": ["Leaves", "Vegetation"],
-    "images": [
-            {
-        "url": "https://images.unsplash.com/photo-1513333420772-7b64ad15ca96?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-            }
-    ]
+    "food": ["Leaves", "Vegetation"]
   },
   {
     "id": "q-3",
@@ -42,16 +32,11 @@
     "animalClass": "Bird",
     "species": "Tropical bird",
     "description": [
-      "This resplendent, colorful bird of Central American cloud forests is prized for its vibrant plumage."
+      "I’m a bright green forest bird. Males grow long feathers that trail behind them in flight."
     ],
     "habitat": ["Forests"],
     "difficulty": "Hard",
-    "food": ["Fruit", "Small animals"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1677806400083-b786cf0e816e?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cXVldHphbHxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Fruit", "Small animals"]
   },
   {
     "id": "q-5",
@@ -60,15 +45,10 @@
     "animalClass": "Mammal",
     "species": "Marsupial",
     "description": [
-      "These carnivorous marsupials are native to Australia and New Guinea, feeding on small vertebrates and invertebrates."
+      "I’m a spotted hunter from Australia or New Guinea. Mothers carry their babies in a pouch."
     ],
     "habitat": ["Forests", "Woodlands"],
     "difficulty": "Medium",
-    "food": ["Small vertebrates", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Eastern_quoll_%28Dasyurus_viverrinus%29_fawn_morph_Esk_Valley.jpg/1280px-Eastern_quoll_%28Dasyurus_viverrinus%29_fawn_morph_Esk_Valley.jpg"
-      }
-    ]
+    "food": ["Small vertebrates", "Invertebrates"]
   }
 ]

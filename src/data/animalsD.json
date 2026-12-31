@@ -6,19 +6,11 @@
     "animalClass": "Mammal",
     "species": "Ungulate",
     "description": [
-      "These animals are hoofed, ruminant mammals commonly found in forests and grasslands around the world."
+      "In my family of hoofed plant eaters, most males grow new antlers each year."
     ],
     "habitat": ["Grasslands", "Plains", "River Valleys"],
     "difficulty": "Medium",
-    "food": ["Grass", "Plants", "Lichen", "Leaves"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1661819541230-034d07819c9b?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1661952173679-07609e20a380?q=80&w=1207&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Grass", "Plants", "Lichen", "Leaves"]
   },
   {
     "id": "d-2",
@@ -27,19 +19,11 @@
     "animalClass": "Mammal",
     "species": "Dolphin",
     "description": [
-      "This animal is a highly intelligent marine mammal known for its playful behavior and complex social structures."
+      "I’m a playful ocean mammal with a short beak and a curved fin on my back."
     ],
     "habitat": ["Oceans", "Coastal Waters", "Rivers"],
     "difficulty": "Hard",
-    "food": ["Fish", "Squid", "Crustaceans"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1523670982602-6bb44fd1586e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1495368008737-9d436e094dd5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Fish", "Squid", "Crustaceans"]
   },
   {
     "id": "d-3",
@@ -48,19 +32,11 @@
     "animalClass": "Mammal",
     "species": "Canid",
     "description": [
-      "This is a wild canid native to Australia, typically sandy-colored and adaptable to varied habitats."
+      "I’m a wild dog in Australia. My coat is often sandy gold and my ears stand up."
     ],
     "habitat": ["Grasslands", "Woodlands", "Deserts"],
     "difficulty": "Medium",
-    "food": ["Rodents", "Birds", "Carrion"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1623479134174-b4f1a6ef0251?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1564360748210-61754c7684d7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Rodents", "Birds", "Carrion"]
   },
   {
     "id": "d-4",
@@ -69,19 +45,11 @@
     "animalClass": "Mammal",
     "species": "Equine",
     "description": [
-      "This animal is a domesticated member of the equine family often used as working animals for carrying loads."
+      "I’m a long-eared relative of the horse. I call out with a loud hee-haw!"
     ],
     "habitat": ["Farmland", "Grasslands", "Semi-arid regions"],
     "difficulty": "Easy",
-    "food": ["Grass", "Hay", "Shrubs"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1568495732369-3a3f5b5290dd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1569506474518-ba135df90c6d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Grass", "Hay", "Shrubs"]
   },
   {
     "id": "d-5",
@@ -90,16 +58,11 @@
     "animalClass": "Bird",
     "species": "Waterfowl",
     "description": [
-      "This animal is a small to medium sized water-based bird found in wetlands across parts of Europe, Africa, and Asia."
+      "I’m a water bird with webbed feet and a broad, flat bill. I waddle on land."
     ],
     "habitat": ["Marshes", "Lagoons", "Shallow wetlands"],
     "difficulty": "Easy",
-    "food": ["Aquatic plants", "Seeds", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1459682687441-7761439a709d?q=80&w=1240&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Aquatic plants", "Seeds", "Invertebrates"]
   },
   {
     "id": "d-6",
@@ -108,15 +71,10 @@
     "animalClass": "Mammal",
     "species": "Canid",
     "description": [
-      "This animal is an Asiatic wild dog known for its social packs and cooperative hunting of medium-sized ungulates."
+      "I’m a wild dog from Asia. I whistle to keep in touch with my hunting pack."
     ],
     "habitat": ["Forests", "Grasslands", "Mountain foothills"],
     "difficulty": "Hard",
-    "food": ["Deer", "Wild boar", "Small mammals"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1664693297207-5c3c4f57fe1b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Deer", "Wild boar", "Small mammals"]
   }
 ]

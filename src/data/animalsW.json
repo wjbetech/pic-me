@@ -6,16 +6,11 @@
     "animalClass": "Mammal",
     "species": "Canid",
     "description": [
-      "These highly social canids hunt cooperatively in packs and are key predators in many ecosystems."
+      "I’m a large wild relative of dogs. My family hunts in a pack and we howl to one another."
     ],
     "habitat": ["Forests", "Tundra", "Grasslands"],
     "difficulty": "Easy",
-    "food": ["Small mammals"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1607350999170-b893fef057ea?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8d29sZnxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Deer", "Elk", "Small mammals"]
   },
   {
     "id": "w-3",
@@ -24,16 +19,11 @@
     "animalClass": "Mammal",
     "species": "Marine mammal",
     "description": [
-      "These large pinnipeds have tusks and whiskers, inhabiting Arctic seas."
+      "I’m a huge swimmer with long tusks and stiff whiskers. I hunt for clams in icy seas."
     ],
     "habitat": ["Arctic seas", "Coastal ice"],
     "difficulty": "Medium",
-    "food": ["Clams", "Mussels", "Snails"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1460899960812-f6ee1ecaf117?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2FscnVzfGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Clams", "Mussels", "Snails"]
   },
   {
     "id": "w-4",
@@ -42,16 +32,11 @@
     "animalClass": "Mammal",
     "species": "Marsupial",
     "description": [
-      "These burrowing marsupials native to Australia have stocky bodies and strong claws for digging."
+      "I’m a stocky Australian mammal with short legs. I dig long tunnels with strong claws."
     ],
     "habitat": ["Grasslands", "Forests"],
     "difficulty": "Medium",
-    "food": ["Grasses", "Roots"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1605164284889-207ecaaacd26?q=80&w=1488&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Grasses", "Roots"]
   },
   {
     "id": "w-5",
@@ -60,16 +45,11 @@
     "animalClass": "Mammal",
     "species": "Carnivorous mammal",
     "description": [
-      "These small carnivorous mammals have  elongated bodies and short legs, adept at hunting small vertebrates."
+      "I’m a slim hunter with tiny legs. My long body lets me follow mice into their tunnels."
     ],
     "habitat": ["Woodlands", "Grasslands"],
     "difficulty": "Medium",
-    "food": ["Small mammals", "Birds", "Invertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1560510051-3035e7d523f3?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2Vhc2VsfGVufDB8fDB8fHww"
-      }
-    ]
+    "food": ["Small mammals", "Birds", "Invertebrates"]
   },
   {
     "id": "w-1",
@@ -78,15 +58,10 @@
     "animalClass": "Mammal",
     "species": "Marine mammal",
     "description": [
-      "This is the largest animal known to have ever existed, reaching lengths of up to 100 feet and a weight of up to 200 tons."
+      "I’m the largest animal on Earth. I swim in the ocean and eat tiny creatures called krill."
     ],
     "habitat": ["Oceans", "Seas"],
     "difficulty": "Easy",
-    "food": ["Krill", "Small Fish", "Plankton"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1454991727061-be514eae86f7?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Krill"]
   }
 ]

@@ -6,16 +6,11 @@
     "animalClass": "Mammal",
     "species": "Hedgehog",
     "description": [
-      "The small insectivorous mammal is covered in spines, common in gardens and woodlands."
+      "I snuffle around gardens at night. I roll into a prickly ball when I sense danger."
     ],
     "habitat": ["Gardens", "Woodlands", "Hedgerows"],
     "difficulty": "Easy",
-    "food": ["Insects", "Snails", "Worms"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1605369179729-4036b4d829cb?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aGVkZ2Vob2d8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Insects", "Snails", "Worms"]
   },
   {
     "id": "h-2",
@@ -24,16 +19,11 @@
     "animalClass": "Mammal",
     "species": "Hare",
     "description": [
-      "This cute, cold-adapted rabbit-like animal has a thick fur that goes through seasonal color changes."
+      "I hop across the snowy tundra on strong back legs. The tips of my ears are black."
     ],
     "habitat": ["Tundra", "Arctic plains"],
     "difficulty": "Medium",
-    "food": ["Woody plants", "Mosses", "Lichens"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1613239324203-ac111d5cbadc?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YXJjdGljJTIwaGFyZXxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Woody plants", "Mosses", "Lichens"]
   },
   {
     "id": "h-3",
@@ -42,16 +32,11 @@
     "animalClass": "Bird",
     "species": "Bird",
     "description": [
-      "A small, noisy bird found in eastern North America, noted for its rapid wingbeat and hovering flight."
+      "I’m a tiny bird that can fly backward. I hover by flowers to sip nectar."
     ],
     "habitat": ["Woodlands", "Gardens", "Shrublands"],
     "difficulty": "Medium",
-    "food": ["Nectar", "Small insects"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1520638023360-6def43369781?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aHVtbWluZ2JpcmR8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Nectar", "Small insects"]
   },
   {
     "id": "h-4",
@@ -60,16 +45,11 @@
     "animalClass": "Fish",
     "species": "Ocean fish",
     "description": [
-      "This schooling fish is found in the North Atlantic, being one of the most common fish species."
+      "I’m a tiny baby fish. I’ll grow silvery scales and swim in huge groups in the Atlantic."
     ],
     "habitat": ["Coastal waters", "Open ocean"],
     "difficulty": "Medium",
-    "food": ["Plankton", "Small crustaceans"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1622391075054-518eafc230f8?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      }
-    ]
+    "food": ["Plankton", "Small crustaceans"]
   },
   {
     "id": "h-5",
@@ -78,33 +58,23 @@
     "animalClass": "Bird",
     "species": "Tropical bird",
     "description": [
-      "The large, colourful forest bird with a prominent casque on its bill, found in South and Southeast Asia."
+      "I’m a big forest bird in Asia with a yellow bump like a helmet on top of my curved beak."
     ],
     "habitat": ["Tropical forests", "Woodlands"],
     "difficulty": "Hard",
-    "food": ["Fruit", "Small vertebrates"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1689198362614-58de4e1b976f?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aG9ybmJpbGx8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Fruit", "Small vertebrates"]
   },
   {
     "id": "h-6",
     "commonName": "Harrier",
-    "latinName": "Circus pygargus",
+    "latinName": "Circus hudsonius",
     "animalClass": "Bird",
     "species": "Bird of prey",
     "description": [
-      "This slim, long-winged bird lives in open landscapes across Europe and Asia and migrates to Africa for winter."
+      "I’m a slim bird of prey. I glide low over fields on long wings to look for a meal."
     ],
     "habitat": ["Farmland", "Grasslands", "Open country"],
     "difficulty": "Hard",
-    "food": ["Small mammals", "Birds", "Insects"],
-    "images": [
-      {
-        "url": "https://plus.unsplash.com/premium_photo-1696257975463-3b956749d029?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aGFycmllcnxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Small mammals", "Birds", "Insects"]
   }
 ]

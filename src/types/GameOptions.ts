@@ -21,11 +21,7 @@ export type Settings = {
   hangmanHints?: HintPreference;
 };
 
-export interface GameSettingsProps {
+export interface GameOptionsProps {
   settings: Settings;
-  onChange: (settings: Settings) => void;
-}
-
-export interface GameOptionsProps extends GameSettingsProps {
-  onPlay: (mode: GameModeId) => void;
+  onPlay: (mode: GameModeId, settings: Settings) => void;
 }

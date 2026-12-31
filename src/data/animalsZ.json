@@ -6,16 +6,11 @@
     "animalClass": "Mammal",
     "species": "Equine",
     "description": [
-      "These large African equids are known for distinctive black-and-white striping, living in herds and grazing on grasses."
+      "I’m a wild relative of horses. My black and white stripes form a pattern all my own."
     ],
     "habitat": ["Savannas", "Grasslands"],
     "difficulty": "Easy",
-    "food": ["Grasses"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1526319238109-524eecb9b913?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8emVicmF8ZW58MHx8MHx8fDA%3D"
-      }
-    ]
+    "food": ["Grasses"]
   },
   {
     "id": "z-2",
@@ -24,15 +19,10 @@
     "animalClass": "Mammal",
     "species": "Bovid",
     "description": [
-      "These domesticated cattle breeds have a  hump, and are adapted to tropical climates."
+      "I’m a type of cattle with a hump over my shoulders. I do well in hot places."
     ],
     "habitat": ["Farmlands", "Tropical regions"],
     "difficulty": "Hard",
-    "food": ["Grasses", "Hay"],
-    "images": [
-      {
-        "url": "https://images.unsplash.com/photo-1768347576679-0c2bfb117f6f?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8emVidXxlbnwwfHwwfHx8MA%3D%3D"
-      }
-    ]
+    "food": ["Grasses", "Hay"]
   }
 ]

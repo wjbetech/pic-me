@@ -89,6 +89,17 @@
   transition: opacity 180ms ease-out, filter 200ms ease-out;
 }
 .photo-mat { background: center / cover; filter: blur(24px); transform: scale(1.18); opacity: .7; }
+.game-board[data-hints="description"] .photo-caption { display: none; }
+.photo-caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: .65rem 1rem;
+  background: #092c26e8;
+  color: #fffdf5;
+  text-wrap: pretty;
+  font-size: clamp(.92rem, 1.4vw, 1.2rem);
+  line-height: 1.3;
+}
 .board-clue {
   padding: 8%;
   display: grid;
@@ -113,6 +124,40 @@
 .game-result strong { color: #aeefb8; font-size: 1.55rem; font-weight: 700; }
 .game-result p { color: #e4f4dd; font-size: 1.09rem; align-items: start; gap: .7em; }
 .game-result p svg { color: #ffda56; flex-shrink: 0; margin-top: .16em; font-size: 1.25em; }
+/* The missed round comes before the answer and the learning note. */
+.round-miss { scroll-margin-block: 1rem; }
+.round-miss:focus { outline: none; }
+.miss-message {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  border-radius: 16px;
+  padding: .8rem 1rem;
+  background: #ffdfd8;
+  color: #791e24;
+  line-height: 1.28;
+}
+.miss-message svg {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: .42rem;
+  border-radius: 50%;
+  color: white;
+  background: #be2937;
+  stroke-width: 3.6;
+}
+.miss-message strong { display: block; font-size: 1.65rem; font-weight: 760; }
+.miss-message p { margin-top: .12rem; font-weight: 750; }
+.round-miss > p { margin-top: 1rem; color: #e4f4dd; font-size: 1.1rem; font-weight: 800; }
+.game-board .round-miss h2 { margin: 0; }
+.game-board[data-result="lost"] .board-stats { margin-bottom: 1rem; }
+.game-board[data-result="lost"] .board-stats span:has(.text-error) { color: #ffb3ab; }
+.game-board[data-result="lost"] .board-stats span:has(.text-error) svg { fill: none; }
+.game-board[data-result="lost"] .letter-boxes { margin: .7rem 0 0; }
+.game-board[data-result="lost"] .game-result { gap: .4rem; }
+.game-board[data-result="lost"] .game-result strong { color: #ffda56; line-height: 1.2; }
+.game-board[data-result="lost"] .game-result strong:not(:first-child) { color: #fffdf5; font: 800 1rem/1.4 var(--font-body); }
 .game-board :is(.btn-pop, input, .letter-keyboard button):focus-visible { outline-color: #fffdf5; }
 .game-board .wild-answers button { font-size: 1.3rem; overflow-wrap: anywhere; }
 .answer-note { color: #ffda56; font-size: 1.05rem; font-weight: 800; }
@@ -132,20 +177,41 @@
 .name-form input:disabled { background: #bff0c4; }
 .name-form input::placeholder { color: #536c63; }
 .submit-choices { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.2rem; margin-top: 1.25rem; }
-.letter-boxes { display: grid; gap: .5rem; margin: 1rem 0 1.5rem; }
-.letter-boxes div { display: flex; gap: clamp(3px,.45vw,7px); min-width: 0; }
+.submit-choices .board-back:disabled { visibility: hidden; }
+@media (max-width: 420px) {
+  .name-form .answer-note { line-height: 1.3; min-height: calc(.65rem + 2lh); }
+  .submit-choices .submit-label { display: none; }
+  .submit-choices { margin-top: .65rem; gap: .75rem; }
+}
+/* Wrap between whole words. Empty and revealed tiles keep the same width. */
+.letter-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.1rem;
+  row-gap: .5rem;
+  margin: 1rem 0 1.5rem;
+  container-type: inline-size;
+}
+.letter-boxes div { display: flex; gap: clamp(3px, 1cqw, 5px); max-width: 100%; min-width: 0; }
+.letter-boxes:has(> div + div) { --tile-width: min(8cqw, 38px); --tile-height: 40px; }
 .letter-boxes span.font-bold {
   display: grid;
   place-items: center;
   background: #ffffff1f;
   border-bottom: 3px solid #9dcfaf;
   border-radius: 6px;
-  height: 46px;
+  height: var(--tile-height, 46px);
   min-width: 0;
-  flex: 0 1 38px;
+  width: var(--tile-width, 38px);
+  flex: 0 1 auto;
   font-size: 1.3rem;
 }
 .letter-boxes span[data-shown="true"] { background: #ceefcb; color: #103e34; }
+.letter-boxes span[data-missed="true"] {
+  background: #ffdfd8;
+  color: #84242b;
+  border-bottom: 3px dashed #e57372;
+}
 .letter-keyboard {
   --key-gap: clamp(4px, .48vw, 7px);
   display: flex;
@@ -184,6 +250,13 @@
   .board-stats { margin: .55rem 0 1rem; padding-bottom: .65rem; gap: .45rem .8rem; font-size: clamp(.79rem, 3.8vw, .96rem); }
   .board-stats span { gap: .24rem; }
   .game-board h2 { font-size: 2rem; margin-bottom: .85rem; }
+  .miss-message { padding: .65rem .8rem; gap: .65rem; border-radius: 13px; }
+  .miss-message svg { width: 2.25rem; height: 2.25rem; padding: .35rem; }
+  .miss-message strong { font-size: 1.4rem; }
+  .miss-message p { font-size: .93rem; }
+  .round-miss > p { margin-top: .75rem; font-size: 1rem; }
+  .game-board[data-result="lost"] .game-result { margin-top: .9rem; }
+  .game-board[data-result="lost"] .game-result strong { font-size: 1.32rem; }
   .game-board .game-hint, .game-result p { font-size: .98rem; }
   .game-board .wild-answers button { min-height: 48px; padding: .42rem .65rem; font-size: 1.12rem; }
   .game-board .btn-pop { font-size: 1.08rem; padding-inline: 1.1em; }
@@ -191,7 +264,7 @@
   .board-actions .btn-pop { font-size: 1rem; padding-inline: 1em; }
   .answer-note { font-size: .96rem; }
   .letter-keyboard button { height: 44px; border-radius: 7px; font-size: 1rem; }
-  .letter-boxes { gap: .35rem; margin: .8rem 0 1.1rem; }
+  .letter-boxes { row-gap: .35rem; margin: .8rem 0 1.1rem; }
   .letter-boxes span.font-bold { height: 35px; }
 }
 @media (max-width: 365px) {

@@ -1,4 +1,5 @@
-/* One tap anywhere on a mode starts the game. */
+/* Each game opens its own settings dialog. */
+.guide-label .mode-art { width: 1.65em; height: 1.65em; padding: 0; background: none; border-radius: 0; }
 .mode-play {
   display: grid;
   place-items: center;
@@ -12,17 +13,16 @@
   background: var(--action);
   color: var(--on-action);
 }
-.game-settings-button, .settings-reset {
+.settings-reset {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: .55rem;
   min-height: 46px;
-  font-size: 1.07rem;
+  font-size: 1rem;
   font-weight: 800;
 }
-.game-settings-button svg { color: var(--accent); font-size: 1.35em; }
-.game-settings-button:hover, .settings-reset:hover { text-decoration: underline; text-underline-offset: .25em; }
+.settings-reset:hover { text-decoration: underline; text-underline-offset: .25em; }
 .setup {
   position: relative;
   margin: auto;
@@ -35,7 +35,6 @@
 .setup-choices {
   width: 53%;
   padding: clamp(2rem, 3.6vw, 3rem);
-  padding-bottom: clamp(1.25rem, 2.6vw, 2rem);
 }
 .setup-photo {
   position: absolute;
@@ -69,14 +68,12 @@
 .setup .mode-card strong { font-size: clamp(1.35rem, 2vw, 1.72rem); }
 .setup .mode-card span span { color: #445d55; margin-top: .25rem; font-size: 1.04rem; }
 .setup .mode-play { width: 2.8rem; font-size: 1rem; }
-.setup .game-settings-button { margin-top: clamp(.8rem, 2.4vh, 1.35rem); }
-.setup .game-settings-button svg { color: #ace7c6; }
 .setup :focus-visible { outline-color: var(--action); }
 @media (hover: hover) {
   .setup .mode-card:hover { background: #fff2b7; }
 }
 @media (max-width: 960px) {
-  .setup-choices { width: 58%; padding: 1.6rem 1.5rem 1.2rem; }
+  .setup-choices { width: 58%; padding: 1.6rem 1.5rem; }
   .setup-photo { width: 42%; }
   .setup .mode-play { width: 2.25rem; font-size: .83rem; }
   .setup .mode-card span span { font-size: .96rem; }
@@ -84,13 +81,12 @@
 @media (max-width: 720px) {
   .setup-scroll { padding: .5rem 4% 1.6rem; }
   .setup { max-width: 495px; border-radius: 23px; }
-  .setup-choices { width: 100%; padding: 1.5rem 1rem .9rem; }
+  .setup-choices { width: 100%; padding: 1.5rem 1rem; }
   .setup-photo { display: none; }
   .setup h1 { font-size: 2.55rem; text-align: center; }
   .setup .mode-card { padding: .85rem .72rem; min-height: 6rem; border-radius: 15px; }
   .setup .mode-art { width: 3.2rem; }
   .setup .mode-card strong { font-size: 1.26rem; }
-  .setup .game-settings-button { display: flex; margin-inline: auto; }
   .mode-play { width: 2.15rem; font-size: .82rem; }
 }
 @media (max-width: 405px) {
@@ -127,7 +123,13 @@ html:has(.game-settings[open]) { overflow: hidden; }
   gap: .65rem;
   padding: 1rem var(--pad);
 }
-.game-settings h2 { font-size: clamp(1.65rem, 5vw, 2.2rem); font-weight: 750; }
+.game-settings header { padding-block: 1.55rem 1.35rem; gap: 1rem; }
+.game-settings header div { flex: 1; }
+.game-settings header p { margin-top:.25rem; font-size:1.03rem; color:var(--muted); line-height:1.32; }
+.game-settings .mode-art { width: 3.8rem; --sticker:#d3f5df; }
+.game-settings[data-mode="open-answer"] .mode-art { --sticker:#ffebc4; }
+.game-settings[data-mode="hangman"] .mode-art { --sticker: #ebe1ff; }
+.field-guide .game-settings h2 { font-size: clamp(1.55rem, 5vw, 2.1rem); font-weight: 750; margin: 0; text-align: left; }
 .game-settings header button, .lives-controls button {
   display: grid;
   place-items: center;
@@ -139,12 +141,10 @@ html:has(.game-settings[open]) { overflow: hidden; }
   background: var(--wash);
 }
 .game-settings footer { background: var(--wash); }
-.settings-reset { font-size: 1rem; }
-.game-settings .btn-pop svg { stroke-width: 3; }
+.game-settings .btn-pop svg { font-size: .8em; }
 .settings-scroll { overflow: auto; overscroll-behavior: contain; padding: 0 var(--pad) 1.4rem; }
 .game-settings fieldset { min-width: 0; border-top: 1px solid var(--line); padding-top: 1.05rem; }
-.game-settings fieldset + fieldset { margin-top: 1.2rem; }
-.game-settings legend { float: left; width: 100%; font: 680 1.36rem/1.2 var(--display); margin-bottom: .7rem; }
+.game-settings fieldset + fieldset { border: none; padding-top: 0; margin-top: 1.05rem; }
 .settings-pair { clear: both; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4rem; }
 .game-settings label { display: block; font-weight: 800; }
 .game-settings select, .lives-controls input {
@@ -182,6 +182,9 @@ html:has(.game-settings[open]) { overflow: hidden; }
   .game-settings { font-size: .95rem; border-radius: 19px; }
   .game-settings header, .game-settings footer { padding-block: .75rem; }
   .settings-pair { gap: .8rem; }
+  .game-settings header { gap: .7rem; padding-block: 1rem; }
+  .game-settings .mode-art { width: 2.75rem; }
+  .game-settings header p { font-size: .93rem; }
   .game-settings fieldset { padding-top: .8rem; }
   .game-settings fieldset + fieldset { margin-top: 1rem; }
   .game-settings .btn-pop { font-size: 1.04rem; padding-inline: 1.05em; }
@@ -193,5 +196,27 @@ html:has(.game-settings[open]) { overflow: hidden; }
   .game-settings { --pad: .85rem; font-size: .89rem; }
   .settings-pair { gap: .6rem; }
   .settings-reset svg { display: none; }
+  .game-settings header { gap: .5rem; }
+  .game-settings header button { align-self: start; }
+  .game-settings .mode-art { width: 2.2rem; }
+  .field-guide .game-settings h2 { font-size: 1.26rem; }
+  .game-settings .btn-pop { padding-inline: .9em; }
+  .game-settings footer { gap: .4rem; }
   .game-settings .settings-reset { font-size: .9rem; }
+}
+
+.study-selection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 1rem;
+  flex-wrap: wrap;
+  margin: -.75rem 0 1rem;
+  font-weight: 800;
+  color: #ace7c6;
+}
+.study-selection button { color: #fffdf5; text-decoration: underline; text-underline-offset: .23em; min-height: 44px; }
+.study-note { color: var(--muted); align-self: center; font-size: .96rem; }
+@media (max-width: 480px) {
+  .study-selection { justify-content: center; gap: 0 .8rem; font-size: .9rem; margin-block: -.7rem .8rem; }
 }

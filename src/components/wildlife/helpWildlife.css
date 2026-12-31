@@ -1,0 +1,244 @@
+.wildlife-lesson {
+  --gap-section: clamp(2.6rem, 5vw, 4.4rem);
+  --habitat-ink: #103e34;
+}
+.wildlife-lesson h2 { font-weight: 730; text-wrap: balance; }
+.wildlife-lesson svg { flex-shrink: 0; }
+.habitat-challenge {
+  background: var(--habitat-ink);
+  color: #fffdf5;
+  position: relative;
+}
+.habitat-challenge :focus-visible { outline-color: var(--action); }
+.habitat-inner {
+  display: grid;
+  grid-template-columns: 47% 1fr;
+  padding-block: clamp(2rem, 3.2vw, 3.5rem) 1.3rem;
+}
+.habitat-photo {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 48%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8% 0 0 8% / 50% 0 0 50%;
+}
+.habitat-intro, .habitat-activity { grid-column: 1; }
+.habitat-intro h1 {
+  font-size: clamp(3rem, 5.4vw, 5.1rem);
+  font-weight: 770;
+  line-height: 1;
+}
+.habitat-progress {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  margin-block: 1rem 1.6rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.habitat-progress span { flex: 1; height: 6px; border-radius: 3px; background: #ffffff40; }
+.habitat-progress span:last-of-type { margin-right: .4rem; }
+.habitat-progress [data-step="current"] { background: var(--action); }
+.habitat-progress [data-step="complete"] { background: #9be5b3; }
+.habitat-activity { container-type: inline-size; }
+.habitat-activity h2 {
+  display: flex;
+  align-items: center;
+  gap: .45em;
+  font: 830 1.13rem/1.35 var(--font-body);
+  letter-spacing: normal;
+  color: var(--action);
+}
+.habitat-activity h2:focus { outline: none; }
+.habitat-activity h2 span { color: #d0e8d9; font-weight: 680; }
+.habitat-activity h2 svg { width: 1.45em; height: 1.45em; }
+#habitat-question {
+  margin-block: .7rem 1.1rem;
+  font: 640 clamp(1.37rem, 5.52cqw, 1.88rem)/1.18 var(--display);
+  letter-spacing: -.01em;
+  min-height: 3lh;
+  text-wrap: pretty;
+}
+.habitat-task {
+  display: flex;
+  flex-direction: column;
+  gap: .95rem;
+  min-height: 13.15rem;
+}
+.habitat-choices { display: grid; gap: .7rem; }
+.habitat-choices button, .habitat-project-list button {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  text-align: left;
+  border-radius: 16px;
+  min-height: 60px;
+  padding: .6rem 1rem;
+  font: 690 1.23rem/1.2 var(--display);
+  transition: background-color 170ms ease-out;
+}
+.habitat-choices button { background: #fffdf5; color: var(--habitat-ink); }
+.habitat-choices button span {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #d8efdc;
+  font: 900 1.07rem/1 var(--font-body);
+}
+.habitat-choices button[data-missed="true"] { background: #ffe3cf; }
+.habitat-choices [data-missed="true"] span { background: #8a3e24; color: white; }
+.habitat-hint { color: #daefdf; line-height: 1.37; font-size: 1.05rem; }
+#habitat-reason strong {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font-size: 1.45rem;
+  color: #a8f0be;
+}
+#habitat-reason svg { stroke-width: 3; }
+#habitat-reason p { margin-top: .6rem; font-size: 1.12rem; }
+.habitat-task .btn-pop { align-self: start; }
+.habitat-task .btn-pop:focus-visible { outline-color: white; }
+
+.habitat-projects, .habitat-watch .wrap {
+  display: grid;
+  grid-template-columns: 41% 52%;
+  align-items: start;
+  justify-content: space-between;
+  padding-block: var(--gap-section);
+}
+.habitat-projects > div > p, .habitat-watch dd {
+  color: var(--muted);
+  font-size: 1.12rem;
+}
+.habitat-projects > div > p { margin-block: .75rem 1.6rem; max-width: 38ch; }
+.habitat-project-list { display: grid; gap: .75rem; }
+.habitat-project-list button { padding: .8rem 1rem; background: var(--wash); }
+.habitat-project-list svg { font-size: 1.4rem; }
+.habitat-project-list svg:last-child { margin-left: auto; }
+.habitat-project-list [aria-pressed="true"] {
+  background: var(--action);
+  color: var(--on-action);
+}
+.habitat-project-list button:focus-visible { outline-color: var(--accent); }
+#project-sheet {
+  padding: clamp(1.35rem, 2.6vw, 2.5rem);
+  background: var(--wash);
+  border-radius: 24px;
+  font-size: 1.06rem;
+}
+#project-sheet h3 { font: 730 1.75rem/1.12 var(--display); letter-spacing: -.015em; }
+#project-sheet > p:first-of-type { margin-top: .5rem; color: var(--muted); }
+#project-sheet ol { border-block: 1px solid var(--line); margin-block: 1.1rem; }
+#project-sheet li + li { border-top: 1px solid var(--line); }
+#project-sheet label { display: flex; gap: .8rem; align-items: start; padding-block: .85rem; cursor: pointer; }
+#project-sheet input { accent-color: var(--accent); margin-top: .08rem; width: 1.4rem; height: 1.4rem; flex-shrink: 0; cursor: pointer; }
+.habitat-discuss { display: flex; gap: .8rem; font-weight: 800; }
+.habitat-discuss svg { margin-top: .08em; font-size: 1.38rem; color: var(--accent); }
+.habitat-project-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.45rem;
+}
+.habitat-project-tools span { font-weight: 800; color: var(--accent); font-size: .97rem; }
+.habitat-project-tools button { font-size: 1.07rem; padding-inline: 1.1em; }
+.habitat-print { display: none; }
+.habitat-watch { background: var(--wash); }
+.habitat-watch .wrap { align-items: center; }
+.habitat-watch img {
+  width: 100%;
+  height: 100%;
+  max-height: 28rem;
+  object-fit: cover;
+  object-position: 78%;
+  border-radius: 24px;
+}
+.habitat-watch dt { font: 730 1.36rem/1.2 var(--display); margin-block: 1.4rem .25rem; }
+.habitat-end { padding-block: var(--gap-section) 2rem; }
+.habitat-end > div { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.75rem; margin-bottom: 2.5rem; }
+.habitat-end h2 { margin-right: auto; }
+.habitat-end button:last-child { display: inline-flex; align-items: center; min-height: 46px; gap: .5rem; font-weight: 800; }
+.habitat-end button:last-child:hover, .habitat-end a { text-decoration: underline; text-underline-offset: .2rem; }
+.habitat-end details { border-top: 1px solid var(--line); }
+.habitat-end summary svg:first-child { color: var(--accent); }
+.habitat-end summary svg:last-child { margin-left: auto; }
+.habitat-end details[open] summary svg:first-child { transform: none; }
+.habitat-end li { color: var(--muted); padding-block: .48rem; }
+.habitat-end a { color: var(--ink); }
+
+@media (hover: hover) {
+  .habitat-choices button:hover { background: #ffea9e; }
+  .habitat-project-list [aria-pressed="false"]:hover { background: var(--color-base-300); }
+}
+@container (width < 24rem) {
+  #habitat-question { min-height: 4lh; }
+  .habitat-task { min-height: 14rem; }
+  .habitat-choices button { font-size: 1.1rem; gap: .65rem; padding: .5rem .7rem; }
+  #habitat-reason strong { font-size: 1.22rem; }
+  #habitat-reason p, .habitat-hint { font-size: 1rem; }
+}
+@media (max-width: 1020px) {
+  .habitat-projects, .habitat-watch .wrap { grid-template-columns: 42% 54%; }
+  .habitat-project-list button { font-size: 1.1rem; gap: .65rem; }
+  .habitat-end h2 { width: 100%; }
+}
+@media (max-width: 760px) {
+  .habitat-inner { display: flex; flex-direction: column; max-width: 520px; padding-block: 1.6rem .7rem; }
+  .habitat-photo { position: static; height: clamp(130px, 23svh, 226px); width: 100%; border-radius: 18px; }
+  .habitat-intro h1 { font-size: 2.65rem; }
+  .habitat-progress { margin-block: .4rem .85rem; font-size: .95rem; }
+  .habitat-activity { margin-top: 1rem; }
+  .habitat-activity h2 { font-size: 1rem; }
+  .habitat-choices button { min-height: 53px; }
+  .habitat-task { gap: .75rem; }
+  #habitat-question { margin-block: .5rem .85rem; font-size: clamp(1.25rem, 5.5cqw, 1.5rem); }
+  .habitat-projects, .habitat-watch .wrap { grid-template-columns: 1fr; max-width: 520px; gap: 1.7rem; }
+  .habitat-project-list button { min-height: 54px; }
+  .habitat-projects > div > p, .habitat-watch dd, #project-sheet { font-size: 1.02rem; }
+  #project-sheet { padding: 1.2rem; border-radius: 18px; }
+  #project-sheet h3 { font-size: 1.55rem; }
+  .habitat-watch img { height: auto; aspect-ratio: 1.9; border-radius: 18px; }
+  .habitat-end { max-width: 520px; }
+  .habitat-end > div { gap: 1rem; }
+  .habitat-end button.btn-pop { font-size: 1.05rem; padding-inline: 1.05em; }
+}
+@media (max-width: 385px) {
+  .habitat-project-tools { display: grid; }
+  .habitat-choices button { min-height: 58px; }
+  .habitat-end > div { flex-direction: column; }
+  .habitat-end h2 { text-align: center; }
+}
+@media print {
+  .wildlife-lesson { color: #111; --muted: #111; --accent: #111; --line: #888; font-size: 11pt; line-height: 1.3; }
+  .wildlife-lesson .wrap { width: 100%; max-width: none; }
+  .habitat-challenge, .habitat-projects > div, .habitat-project-tools, .habitat-watch img, .habitat-end { display: none; }
+  .habitat-projects, .habitat-watch .wrap { display: block; padding-block: 0; }
+  .habitat-watch, #project-sheet { background: white; }
+  #project-sheet { padding: 0; font-size: 12pt; }
+  #project-sheet h3 { font-size: 22pt; }
+  #project-sheet ol { margin-block: 8pt; }
+  #project-sheet label { padding-block: 5pt; gap: 8pt; break-inside: avoid; }
+  /* A fresh paper checklist even when the on-screen steps are complete. */
+  #project-sheet input, .habitat-discuss svg { display: none; }
+  #project-sheet label::before { content: ""; flex: none; width: 11pt; height: 11pt; border: 1pt solid; margin-top: 2pt; }
+  .habitat-print { display: block; font-weight: 800; break-inside: avoid; }
+  .habitat-print:first-child { font-size: 10pt; margin-bottom: 6pt; }
+  .habitat-sketch, .habitat-tally { margin-block: 5pt 8pt; border: 1px solid; height: 66mm; }
+  .habitat-tally { display: flex; height: 38mm; }
+  .habitat-tally div { flex: 1; padding: 6pt; }
+  .habitat-tally div + div { border-left: 1px solid; }
+  .habitat-discuss { display: block; break-inside: avoid; }
+  .habitat-discuss::after { content: ""; display: block; margin-top: 10mm; height: 10mm; border-block: 1px solid; }
+  .habitat-watch { margin-top: 12pt; break-inside: avoid; }
+  .habitat-watch h2 { font-size: 15pt; }
+  .habitat-watch dt { display: inline; margin-right: 4pt; font-size: 11pt; }
+  .habitat-watch dd { display: inline; font-size: 11pt; }
+  .habitat-watch dd::after { content: ""; display: block; margin-bottom: 3pt; }
+}
